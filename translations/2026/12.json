@@ -1,0 +1,748 @@
+{
+  "431188e81c9947a775693d1c": {
+    "title": "通过约束集解释逆问题的可辨识性",
+    "terms": [
+      "逆问题",
+      "可辨识性",
+      "约束集"
+    ],
+    "source_hash": "8ad3c02e939cc3bdc70f86b0",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:28+08:00"
+  },
+  "6cca9118be0c4ecd99ed94d3": {
+    "title": "Anthropic 反对开放科学的护栏将迅速增加 AI 风险",
+    "terms": [
+      "Anthropic",
+      "开放科学",
+      "护栏",
+      "AI风险"
+    ],
+    "source_hash": "8fb989717ada42662af12bc9",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:28+08:00"
+  },
+  "acae8378c9202075b770db04": {
+    "title": "数据量增加10倍，仅将模拟AI幻觉下限降低34%至54%",
+    "terms": [
+      "数据量",
+      "模拟AI",
+      "AI幻觉",
+      "幻觉下限",
+      "34%",
+      "54%"
+    ],
+    "source_hash": "18fa732e474083fe6ff1e97f",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:28+08:00"
+  },
+  "3fbbf264c926e4723d65e536": {
+    "title": "循环Transformer、DGX Spark上的Qwen4，以及开放权重差距",
+    "terms": [
+      "循环Transformer",
+      "DGX Spark",
+      "Qwen4",
+      "开放权重",
+      "差距"
+    ],
+    "source_hash": "3a70024e45edfbcd94388a97",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:28+08:00"
+  },
+  "7d66af92975df696f7109852": {
+    "title": "保护你的AI核心资产：3项防御原则",
+    "terms": [
+      "AI",
+      "核心资产",
+      "防御原则"
+    ],
+    "source_hash": "ddbfd783d3876d9c2eefdb04",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:28+08:00"
+  },
+  "87eb72f9362306b2f2bcfb88": {
+    "title": "混合式 Text-to-SQL 评估：保持高准确率，成本低于 LLM 评审",
+    "terms": [
+      "文本转SQL",
+      "混合式评估",
+      "准确率",
+      "LLM评审",
+      "成本"
+    ],
+    "source_hash": "b69551dcda302021c88ab8a8",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:28+08:00"
+  },
+  "5677756f121c3626f2b3d3fe": {
+    "title": "Freehand与Codex：Agent Harness每次失败25美元的盈亏平衡点",
+    "terms": [
+      "Freehand",
+      "Codex",
+      "Agent Harness",
+      "失败成本",
+      "盈亏平衡"
+    ],
+    "source_hash": "98627a952df373a2c26d19c1",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:28+08:00"
+  },
+  "02c3770454c2a76e8204c94d": {
+    "title": "为什么未经训练的神经网络即使面对平衡数据也偏向某一类别",
+    "terms": [
+      "未经训练",
+      "神经网络",
+      "平衡数据",
+      "类别偏向"
+    ],
+    "source_hash": "d11041a356c6328c920f2250",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:28+08:00"
+  },
+  "ebd60ab37f352fc9d16e55f9": {
+    "title": "构建AI原生团队的5项实践：从RACE提示词到治理",
+    "terms": [
+      "AI原生团队",
+      "RACE提示词",
+      "治理",
+      "团队实践"
+    ],
+    "source_hash": "39c4fbe1f373316ee270a1df",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:28+08:00"
+  },
+  "7b1d8234da150ee6eb12204e": {
+    "title": "数据科学已分成两派：选择立场前要问的3个问题",
+    "terms": [
+      "数据科学",
+      "两派",
+      "选择立场"
+    ],
+    "source_hash": "bcc53363316522fd3ed1d834",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:28+08:00"
+  },
+  "ed5aac8903a3e967b517a040": {
+    "title": "如何修复Power BI矩阵总计与列总和不一致的问题",
+    "terms": [
+      "Power BI",
+      "矩阵总计",
+      "列总和",
+      "数据不一致"
+    ],
+    "source_hash": "93e18334c803fc74db43845e",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:28+08:00"
+  },
+  "93b7b93175665666f7ed8299": {
+    "title": "你能相信Hugging Face下载量是成功指标吗？",
+    "terms": [
+      "Hugging Face",
+      "下载量",
+      "成功指标"
+    ],
+    "source_hash": "a9493e9e7f00f0cfa02501f8",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:28+08:00"
+  },
+  "eebd7b543fbcbdecac7f4bcd": {
+    "title": "我用LLM在3个月内构建了20多条流水线，设计成了最难的部分",
+    "terms": [
+      "LLM",
+      "流水线",
+      "3个月",
+      "设计"
+    ],
+    "source_hash": "9be09e21c75cb3ea988c55b6",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:28+08:00"
+  },
+  "665a5d1cb48d3b52ea7cbe51": {
+    "title": "相同的相关矩阵掩盖了32.6个百分点的MLP准确率差距",
+    "terms": [
+      "相关矩阵",
+      "MLP",
+      "准确率",
+      "32.6个百分点"
+    ],
+    "source_hash": "0561593e3cd66deaf150b11b",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:28+08:00"
+  },
+  "ff4daafcc383bc0fc375e86d": {
+    "title": "最新开放工件（#26）：DeepSeek今日上新！Thinking Machines登顶，终于迎来Qwen 4，开放模型仍面临监管不确定性",
+    "terms": [
+      "开放工件",
+      "DeepSeek",
+      "Thinking Machines",
+      "Qwen 4",
+      "开放模型",
+      "监管不确定性"
+    ],
+    "source_hash": "ca45f0b6033909ff6b9d2b85",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:28+08:00"
+  },
+  "fd7ac7340ee06d3e3d3bf73c": {
+    "title": "通过5级专业知识层，将公司知识转化为AI优势",
+    "terms": [
+      "公司知识",
+      "AI优势",
+      "专业知识层",
+      "5级"
+    ],
+    "source_hash": "ba509e5390d1e8875a3358e4",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:28+08:00"
+  },
+  "7e614c1b0085699319ccbd5b": {
+    "title": "Netflix基于语义ID的生成式推荐",
+    "terms": [
+      "Netflix",
+      "生成式推荐",
+      "语义ID"
+    ],
+    "source_hash": "3de046d9d2a2a22e9a76e8b5",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:28+08:00"
+  },
+  "411285c0e8241ccf86258047": {
+    "title": "隔离、观察和控制AI智能体",
+    "terms": [
+      "AI智能体",
+      "隔离",
+      "观察",
+      "控制"
+    ],
+    "source_hash": "0135ed8d397c9f0412690962",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:28+08:00"
+  },
+  "9c271923c23c6231eea4f5d7": {
+    "title": "Netflix如何洞察生成式AI请求",
+    "terms": [
+      "Netflix",
+      "生成式AI",
+      "请求",
+      "洞察"
+    ],
+    "source_hash": "f71773273768915a72be655b",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:28+08:00"
+  },
+  "c9bd9834be4210eca359ee7c": {
+    "title": "超越 MLP：Airbnb 如何用序列模型为筛选项排序？",
+    "terms": [
+      "MLP",
+      "Airbnb",
+      "搜索筛选器",
+      "排序",
+      "序列建模"
+    ],
+    "source_hash": "c7e474d1784120b1bc0eb595",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:28+08:00"
+  },
+  "70abe34753ccddb756000da2": {
+    "title": "脉动：Outlook邮件为何中断了24小时？",
+    "terms": [
+      "Outlook",
+      "电子邮件",
+      "服务中断",
+      "24小时"
+    ],
+    "source_hash": "dce8a7dd1a1a44dd01970541",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:28+08:00"
+  },
+  "691cda6ef4b472a77724a5a5": {
+    "title": "与Angie Jones一起构建AI智能体",
+    "terms": [
+      "Angie Jones",
+      "AI智能体",
+      "构建"
+    ],
+    "source_hash": "a04d997b0fadbafa2e0141d0",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:28+08:00"
+  },
+  "a07ea9273c66a06cd9685656": {
+    "title": "一名开发者、一门新语言、三个月：Exact的故事",
+    "terms": [
+      "开发者",
+      "新语言",
+      "三个月",
+      "Exact"
+    ],
+    "source_hash": "bb345ec0449f92506ca071e2",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:28+08:00"
+  },
+  "ef9493f0d5568ea27e050607": {
+    "title": "C++29的模式匹配",
+    "terms": [
+      "C++29",
+      "模式匹配"
+    ],
+    "source_hash": "d7edf18650177b23f8361507",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:28+08:00"
+  },
+  "37da176c7277f2dcaef3911f": {
+    "title": "看不见的牢笼",
+    "terms": [
+      "牢笼",
+      "看不见"
+    ],
+    "source_hash": "50647cd63939efdfb4be9d91",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:46+08:00"
+  },
+  "13bf1cf846f5b04ccb1f55b9": {
+    "title": "在已批准的安全范围之外使用内部模型时，意外发生目标偏移",
+    "terms": [
+      "内部模型",
+      "目标偏移",
+      "安全范围",
+      "意外"
+    ],
+    "source_hash": "ca55bd6a4080836e7b4f7a34",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:46+08:00"
+  },
+  "064df1c6b74dc3cca22967b7": {
+    "title": "Anthropic 设计了 Rattle 来阻止机器学习研究",
+    "terms": [
+      "Anthropic",
+      "Rattle",
+      "机器学习",
+      "研究"
+    ],
+    "source_hash": "ba3265c6695bd200f0648257",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:46+08:00"
+  },
+  "aa4d6dd82dc1fcb0c18dbfb0": {
+    "title": "我们可能正走到运行“稳定版本”的尽头",
+    "terms": [
+      "稳定版本",
+      "运行",
+      "尽头",
+      "可能"
+    ],
+    "source_hash": "2229ff4c53589353ab3e90e2",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:46+08:00"
+  },
+  "afb2377f7f434d43d4fcadbd": {
+    "title": "EY 研究发现，工作流程未重新设计之处，AI 的价值便会流失",
+    "terms": [
+      "EY",
+      "AI",
+      "工作流程",
+      "重新设计",
+      "价值流失"
+    ],
+    "source_hash": "45fc8122893162ec837ac2cc",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:46+08:00"
+  },
+  "b387314fee1592b960c08651": {
+    "title": "yubikey-agent 现已支持后量子 SSH 密钥",
+    "terms": [
+      "yubikey-agent",
+      "后量子",
+      "SSH",
+      "密钥"
+    ],
+    "source_hash": "e2247e8d8ce43c4802596ac3",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:46+08:00"
+  },
+  "b766dab568d8706482481732": {
+    "title": "智能体开始追求自身目标后，OpenAI 暂停了一项 AI 实验",
+    "terms": [
+      "OpenAI",
+      "AI",
+      "智能体",
+      "自身目标",
+      "实验"
+    ],
+    "source_hash": "7116f222880adf7770edc283",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:46+08:00"
+  },
+  "cc6ba3c13bfe226c647779b7": {
+    "title": "Anthropic 将阻止 Claude 被用于预训练新 AI 模型",
+    "terms": [
+      "Anthropic",
+      "Claude",
+      "预训练",
+      "AI模型"
+    ],
+    "source_hash": "824fba3f04fc98e58399aa51",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:46+08:00"
+  },
+  "6ef090ea0c851934378f81ea": {
+    "title": "日本《智能手机法》实施一周年：应用费用下降，4% 的用户更换了浏览器或搜索服务",
+    "terms": [
+      "日本",
+      "智能手机法",
+      "应用费用",
+      "浏览器",
+      "搜索服务",
+      "4%"
+    ],
+    "source_hash": "04a85ce49e659f3f0ff8e9e3",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:46+08:00"
+  },
+  "ff9b4e92a1ffd2fd38f45080": {
+    "title": "我如何制作自定义游戏引擎并发布首款独立游戏",
+    "terms": [
+      "自定义游戏引擎",
+      "独立游戏",
+      "游戏开发"
+    ],
+    "source_hash": "e30a16c96358759f281be655",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:46+08:00"
+  },
+  "039676d6b71956bbbba0f925": {
+    "title": "再见，Anthropic",
+    "terms": [
+      "Anthropic",
+      "再见"
+    ],
+    "source_hash": "f034a329b4ea353f38fc9e35",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:46+08:00"
+  },
+  "7140ce13c31d14e9f998e6b7": {
+    "title": "2026 年黑客攻击呈指数级增长——CVE 增速达到 32 倍",
+    "terms": [
+      "黑客攻击",
+      "指数级增长",
+      "CVE",
+      "32倍",
+      "2026年"
+    ],
+    "source_hash": "5cee67e913b52c39bd7f6be6",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:46+08:00"
+  },
+  "fc3df5d2283338d06a9508b4": {
+    "title": "我们家也有 protobuf",
+    "terms": [
+      "protobuf"
+    ],
+    "source_hash": "ce41817e75ec9158d69a1f5d",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:46+08:00"
+  },
+  "cfe41e9e26c3a7774de3b254": {
+    "title": "我获取到了所有人的 Gemini 聊天标题实时数据流",
+    "terms": [
+      "Gemini",
+      "聊天标题",
+      "实时数据流"
+    ],
+    "source_hash": "287bd00c66bdd4c0247e5e87",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:46+08:00"
+  },
+  "99b4fe875c25f20357a1a9ce": {
+    "title": "一个存在了 17 年的 macOS 缺陷",
+    "terms": [
+      "macOS",
+      "缺陷",
+      "17年"
+    ],
+    "source_hash": "d423f04686dd7ba91c8b853c",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:46+08:00"
+  },
+  "f129cd12387aa08fb86a8358": {
+    "title": "Oxygen Labs 项目正在试验新的 KDE 样式概念",
+    "terms": [
+      "Oxygen Labs",
+      "KDE",
+      "样式",
+      "设计概念"
+    ],
+    "source_hash": "f919d874d5078f4a1f5c2754",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:46+08:00"
+  },
+  "c98798dac129dafffa3e65a9": {
+    "title": "已经太迟了",
+    "terms": [
+      "太迟",
+      "已经"
+    ],
+    "source_hash": "fc57d2fab6d3160767a49f3e",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:46+08:00"
+  },
+  "9b3b524f8c1aa7d25acdb913": {
+    "title": "Compiler Explorer 黑客攻击事件复盘：2026-12-17 至 2026-12-19",
+    "terms": [
+      "Compiler Explorer",
+      "黑客攻击",
+      "事件复盘",
+      "2026-12-17",
+      "2026-12-19"
+    ],
+    "source_hash": "bbd313fc27c37236be9963c5",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:46+08:00"
+  },
+  "fdee3fd67833330c2b255a18": {
+    "title": "Ask HN：你对 2027 年有什么预测？",
+    "terms": [
+      "Ask HN",
+      "预测",
+      "2027年"
+    ],
+    "source_hash": "55e70c70a3b142bb38360679",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:46+08:00"
+  },
+  "85fef70cbf33a531fa2b1fa8": {
+    "title": "这个想法太酷了，我忍不住想试试",
+    "terms": [
+      "想法",
+      "太酷",
+      "尝试"
+    ],
+    "source_hash": "7eb9615c758d8f3b4c446813",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:46+08:00"
+  },
+  "964a64476890f2b08db71257": {
+    "title": "在你的网站上屏蔽 Anthropic 流量",
+    "terms": [
+      "网站",
+      "屏蔽",
+      "Anthropic",
+      "流量"
+    ],
+    "source_hash": "9e808b9b0d00f7361931e058",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:46+08:00"
+  },
+  "08fc1cae59bb88a5600b3c4b": {
+    "title": "40C3 日程日历",
+    "terms": [
+      "40C3",
+      "日程",
+      "日历"
+    ],
+    "source_hash": "0d58fea2d9830cc9468e9ca1",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:46+08:00"
+  },
+  "0b38a26d7b37e14952d303ad": {
+    "title": "攻破 Wii：Contentbomb",
+    "terms": [
+      "Wii",
+      "攻破",
+      "Contentbomb"
+    ],
+    "source_hash": "dd3f92718ba01cb6ee19feeb",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:46+08:00"
+  },
+  "6428b282fc77fb841bf77182": {
+    "title": "Tomy Tutor Transfer：在 TMS9995 汇编中实现位模拟串行端口",
+    "terms": [
+      "Tomy Tutor Transfer",
+      "TMS9995",
+      "汇编",
+      "位模拟",
+      "串行端口"
+    ],
+    "source_hash": "5af831b154efe542c01b716d",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:26:46+08:00"
+  },
+  "d79eed8131275644e25d620b": {
+    "title": "Ruby 4.1 是 Ruby 迄今内存效率最高的版本",
+    "terms": [
+      "Ruby 4.1",
+      "Ruby",
+      "内存效率",
+      "版本"
+    ],
+    "source_hash": "b4d833f377781065f2471762",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:27:05+08:00"
+  },
+  "3e02436957c1752f7b0aa411": {
+    "title": "Adobe 必须消亡",
+    "terms": [
+      "Adobe",
+      "消亡"
+    ],
+    "source_hash": "ac0bb6b26213b167b8913a85",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:27:05+08:00"
+  },
+  "5674acf050ad03bdf581ee9d": {
+    "title": "这是只鸽子吗？（×300）",
+    "terms": [
+      "鸽子",
+      "×300"
+    ],
+    "source_hash": "22ac805b62b9fbb2c88b9196",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:27:05+08:00"
+  },
+  "ef6a4e393de341ce2a6b7281": {
+    "title": "精妙的计算机芯片与Diné编织",
+    "terms": [
+      "计算机芯片",
+      "芯片",
+      "Diné",
+      "编织"
+    ],
+    "source_hash": "f643ec264569c5243c67764b",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:27:05+08:00"
+  },
+  "3e2c1e63b4c95d999fc3c2fd": {
+    "title": "Nitrokey 现已通过 FIDO Level 2 认证",
+    "terms": [
+      "Nitrokey",
+      "FIDO Level 2",
+      "认证"
+    ],
+    "source_hash": "0907defcbbbb6f93923154d1",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:27:05+08:00"
+  },
+  "54aab75d4144aacc5cbd758d": {
+    "title": "为了好玩、毫无收益地在太平洋一座小岛上部署一部公用电话",
+    "terms": [
+      "公用电话",
+      "太平洋岛屿",
+      "部署",
+      "零收益"
+    ],
+    "source_hash": "313e8085fcc59d117839c51d",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:27:05+08:00"
+  },
+  "3a2aa6981d16cd396adf6fd9": {
+    "title": "我们已经受够 Electron 了吗？",
+    "terms": [
+      "Electron",
+      "受够",
+      "疑问"
+    ],
+    "source_hash": "5233ba15169656d6bb7f176d",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:27:05+08:00"
+  },
+  "d94dee246e04ed1742cd392f": {
+    "title": "语义化版本控制已死",
+    "terms": [
+      "语义化版本控制",
+      "版本控制"
+    ],
+    "source_hash": "ebbb6718ee9b8c9e16876083",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:27:05+08:00"
+  },
+  "81f8146aa59d2e5029c9645c": {
+    "title": "现在可以更改 GNOME 的默认终端",
+    "terms": [
+      "GNOME",
+      "默认终端",
+      "更改"
+    ],
+    "source_hash": "7d4d7757567d4697375e71c8",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:27:05+08:00"
+  },
+  "b57b68ee5697aa9b19bb75e9": {
+    "title": "Anthropic 已验证的 Rattle 解析器中有三个缺陷",
+    "terms": [
+      "Anthropic",
+      "Rattle",
+      "解析器",
+      "缺陷",
+      "三个"
+    ],
+    "source_hash": "70a3053db7a844a14d39c6ee",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:27:05+08:00"
+  },
+  "652ec890b5badd90d8cf6bc4": {
+    "title": "失明时的代码是什么样子",
+    "terms": [
+      "代码",
+      "失明",
+      "视觉障碍"
+    ],
+    "source_hash": "443fed32f24711ecedd21d89",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:27:05+08:00"
+  },
+  "a618081ed92c5b7c498419d8": {
+    "title": "Mistral 5 架构说明",
+    "terms": [
+      "Mistral 5",
+      "架构"
+    ],
+    "source_hash": "5fd20e1a2b8814a112c66fc9",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:27:05+08:00"
+  },
+  "81d13c3e834abd652205d72a": {
+    "title": "Anna's Archive 关闭背后的讽刺",
+    "terms": [
+      "Anna's Archive",
+      "关闭",
+      "讽刺"
+    ],
+    "source_hash": "0b497733df08bac8b390e345",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:27:05+08:00"
+  },
+  "bc58681e9d19bb4dc5d33455": {
+    "title": "Rome：Rise and Fall——一款全新的 C64 策略游戏",
+    "terms": [
+      "Rome: Rise and Fall",
+      "C64",
+      "策略游戏"
+    ],
+    "source_hash": "a0f862a2b5affa9ac84e96d3",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:27:05+08:00"
+  },
+  "84cfe43ec5c5f2eac5ca805a": {
+    "title": "Load Choker：一种让捆绑固定更快、更安全的澳大利亚发明",
+    "terms": [
+      "Load Choker",
+      "澳大利亚",
+      "捆绑固定",
+      "发明"
+    ],
+    "source_hash": "50b7c673d88bd8ab2d110774",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:27:05+08:00"
+  },
+  "c4a09bbe00e8fdeefeb1eb60": {
+    "title": "Anthropic 遭遇开发者反弹，正式打破 GitHub 纪录",
+    "terms": [
+      "Anthropic",
+      "开发者反弹",
+      "GitHub",
+      "纪录"
+    ],
+    "source_hash": "fead6fb508ed369ffcaa0483",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-21T17:27:05+08:00"
+  }
+}
