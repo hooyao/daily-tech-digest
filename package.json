@@ -6,6 +6,8 @@
   "scripts": {
     "sync": "node scripts/fetch_feeds.mjs",
     "render": "node scripts/render_site.mjs",
+    "prototype": "node scripts/render_site.mjs --out data/morning --offline",
+    "enrich": "node scripts/enrich.mjs",
     "probe": "node scripts/probe_feeds.mjs",
     "test": "node --test"
   },

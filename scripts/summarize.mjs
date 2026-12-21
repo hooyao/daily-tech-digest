@@ -3,16 +3,12 @@ import { mkdtemp, readFile, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { readJSON } from './lib/common.mjs';
-import { itemsOf } from './build_digest.mjs';
 import config from '../config.json' with { type: 'json' };
 
 const settings = config.copilot;
 
-export async function summarize(candidates, prior) {
-  const already_published = prior ? itemsOf(prior).map(i => i.title_en) : [];
-  const input = candidates.items.map(({ id, source, kind, title_en, excerpt, quality, truncated }) =>
-    ({ id, source, kind, title_en, excerpt, quality, truncated }));
-  const prompt = await readFile('prompts/digest.md', 'utf8') + '\n' + JSON.stringify({ already_published, candidates: input });
+export async function summarize(input) {
+  const prompt = await readFile('prompts/digest.md', 'utf8') + '\n' + JSON.stringify(input);
   const dir = await mkdtemp(join(tmpdir(), 'digest-'));
   const usage = join(dir, 'usage.json');
   try {

@@ -2,23 +2,27 @@ name: Daily tech digest
 on:
   schedule:
     - cron: '0 0 * * *'
+    - cron: '25 0 * * *'
   workflow_dispatch:
     inputs:
       days:
-        description: Lookback days (1–90)
+        description: RSS lookback days (1–90)
         type: number
         default: 1
       mode:
-        description: Editorial mode (default uses repository variable DIGEST_MODE, otherwise rss)
+        description: Sync feeds or edit existing articles only
         type: choice
-        options: [default, rss, copilot]
-        default: default
+        options: [rss, copilot]
+        default: rss
+      date:
+        description: Copilot edition YYYY-MM-DD (blank for latest)
+        type: string
       dry_run:
-        description: Preview only, no database commit or deployment
+        description: Preview only, no archive or Pages changes
         type: boolean
         default: false
       rebuild_only:
-        description: Render SQLite without feeds or Copilot
+        description: Rebuild from JSON without feeds or Copilot
         type: boolean
         default: false
 
@@ -30,14 +34,15 @@ concurrency:
 
 jobs:
   build:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && (github.event.schedule != '25 0 * * *' || vars.DIGEST_MODE == 'copilot')
     runs-on: ubuntu-latest
     timeout-minutes: 12
     env:
-      DIGEST_MODE: ${{ inputs.mode != 'default' && inputs.mode || vars.DIGEST_MODE || 'rss' }}
+      MODE: ${{ inputs.rebuild_only && 'render' || (inputs.mode == 'copilot' || github.event.schedule == '25 0 * * *') && 'copilot' || 'rss' }}
     outputs:
-      ready: ${{ steps.pages.outputs.ready }}
+      ready: ${{ steps.publish.outputs.ready }}
       base: ${{ steps.history.outputs.base }}
+      mode: ${{ env.MODE }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -46,7 +51,7 @@ jobs:
         with:
           node-version: '24'
           package-manager-cache: false
-      - name: Load SQLite from archive
+      - name: Load archive at a known revision
         id: history
         env:
           GH_TOKEN: ${{ github.token }}
@@ -57,59 +62,67 @@ jobs:
           ref=$(git ls-remote origin refs/heads/archive)
           if [[ -n "$ref" ]]; then
             git fetch --no-tags --depth=1 origin refs/heads/archive
-            git show FETCH_HEAD:digest.sqlite > archive/digest.sqlite
-            test -s archive/digest.sqlite
+            git archive FETCH_HEAD | tar -x -C archive
+            test -s archive/state.json
             echo "base=$(git rev-parse FETCH_HEAD)" >> "$GITHUB_OUTPUT"
           fi
       - name: Install and test
-        if: ${{ !inputs.rebuild_only }}
+        if: env.MODE != 'render'
         run: |
           npm ci --ignore-scripts --no-audit --no-fund
           npm test
-      - name: Install pinned Copilot CLI
-        if: ${{ !inputs.rebuild_only && env.DIGEST_MODE == 'copilot' }}
-        run: |
-          npm install -g @github/copilot@1.0.124-3 --no-audit --no-fund
-          copilot --no-auto-update --version
-      - name: Sync feeds, update SQLite and render
+      - name: Sync RSS and render
         id: sync
-        if: ${{ !inputs.rebuild_only }}
+        if: env.MODE == 'rss'
         env:
           DAYS: ${{ inputs.days }}
           DRY_RUN: ${{ inputs.dry_run }}
-          COPILOT_GITHUB_TOKEN: ${{ env.DIGEST_MODE == 'copilot' && secrets.COPILOT_GITHUB_TOKEN || '' }}
         run: |
-          set -euo pipefail
-          if [[ "$DIGEST_MODE" == copilot && -z "$COPILOT_GITHUB_TOKEN" ]]; then
-            echo 'Missing COPILOT_GITHUB_TOKEN'; exit 1
-          fi
           args=(--out data/candidates.json)
           if [[ -n "$DAYS" ]]; then args+=(--days "$DAYS"); fi
           if [[ "$DRY_RUN" == true ]]; then args+=(--dry-run); fi
           node scripts/fetch_feeds.mjs "${args[@]}"
-      - name: Rebuild from database only
+      - name: Install pinned Copilot CLI
+        if: env.MODE == 'copilot'
+        run: |
+          npm install -g @github/copilot@1.0.124-3 --no-audit --no-fund
+          copilot --no-auto-update --version
+      - name: Edit annotations only and render
+        id: edit
+        if: env.MODE == 'copilot'
+        env:
+          COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_GITHUB_TOKEN }}
+          ISSUE: ${{ inputs.date }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          test -n "$COPILOT_GITHUB_TOKEN" || { echo 'Missing COPILOT_GITHUB_TOKEN'; exit 1; }
+          args=()
+          if [[ -n "$ISSUE" ]]; then args+=(--date "$ISSUE"); fi
+          if [[ "$DRY_RUN" == true ]]; then args+=(--dry-run); fi
+          node scripts/enrich.mjs "${args[@]}"
+      - name: Rebuild from JSON only
         id: rebuild
-        if: inputs.rebuild_only
+        if: env.MODE == 'render'
         run: npm run render
       - uses: actions/upload-artifact@v7
-        if: ${{ !inputs.dry_run && !inputs.rebuild_only }}
+        if: ${{ !inputs.dry_run && env.MODE != 'render' }}
         with:
           name: archive-update
-          path: archive/digest.sqlite
+          path: archive/
           if-no-files-found: error
           retention-days: 2
       - uses: actions/upload-pages-artifact@v5
-        if: ${{ !inputs.dry_run && (inputs.rebuild_only || steps.sync.outputs.ready == 'true') }}
+        if: ${{ !inputs.dry_run && steps.sync.outputs.ready != 'false' }}
         with:
           path: dist
           include-hidden-files: true
-      - id: pages
-        if: ${{ !inputs.dry_run && (inputs.rebuild_only || steps.sync.outputs.ready == 'true') }}
+      - id: publish
+        if: ${{ !inputs.dry_run && steps.sync.outputs.ready != 'false' }}
         run: echo 'ready=true' >> "$GITHUB_OUTPUT"
-      - name: Record non-sensitive diagnostics
+      - name: Record diagnostics
         if: failure() || inputs.dry_run
         env:
-          STEPS: 'history=${{ steps.history.outcome }} sync=${{ steps.sync.outcome }} rebuild=${{ steps.rebuild.outcome }}'
+          STEPS: 'history=${{ steps.history.outcome }} sync=${{ steps.sync.outcome }} edit=${{ steps.edit.outcome }} rebuild=${{ steps.rebuild.outcome }}'
         run: |
           mkdir -p data
           echo "Run $GITHUB_RUN_ID; step outcomes: $STEPS" > data/diagnostics.txt
@@ -136,13 +149,14 @@ jobs:
         with:
           name: archive-update
           path: update
-      - name: Commit only the database, without force-pushing
+      - name: Commit only the files owned by this job
         env:
           GH_TOKEN: ${{ github.token }}
           BASE: ${{ needs.build.outputs.base }}
+          MODE: ${{ needs.build.outputs.mode }}
         run: |
           set -euo pipefail
-          test -s update/digest.sqlite
+          test -s update/state.json
           gh auth setup-git
           git init -b archive history
           cd history
@@ -152,10 +166,19 @@ jobs:
             test "$(git rev-parse FETCH_HEAD)" = "$BASE"
             git checkout -B archive FETCH_HEAD
           fi
-          cp ../update/digest.sqlite .
-          git add -- digest.sqlite
+          case "$MODE" in
+            rss) paths=(cache status state.json) ;;
+            copilot) paths=(enrichment) ;;
+            *) exit 1 ;;
+          esac
+          for path in "${paths[@]}"; do
+            if [[ -e "../update/$path" ]]; then
+              cp -R "../update/$path" .
+              git add -- "$path"
+            fi
+          done
           if git diff --cached --quiet; then exit 0; fi
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Sync digest database, run $GITHUB_RUN_ID"
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Update $MODE, run $GITHUB_RUN_ID"
           git push origin HEAD:refs/heads/archive
 
   deploy:

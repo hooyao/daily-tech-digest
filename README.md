@@ -1,68 +1,53 @@
-# 晨间技术简报 · Daily Tech Digest
+# [技术晨报](https://hooyao.github.io/daily-tech-digest/)
 
-按日更新的技术链接黄页。**RSS / Atom / HN → SQLite → 静态站点**。默认不调用模型，不需要数据库服务、外部字体或前端框架。只取标题、链接和订阅源短摘要，不访问文章详情页。原始源实测见 [docs/probe.md](docs/probe.md)。
+订阅源只提供链接和短摘要，中文导读是独立的编辑层。浏览器打开同一份 HTML，根据日期读取月度 JSON。头版精选不影响全文目录中的链接收录。无外部 CDN、数据库服务或前端打包器。
 
-## 同步一次，反复改版
+## 本地阅读和改版
 
-在项目根目录使用 Node.js 24（建议最新补丁版）：
+Node.js 24，仓库根目录运行。新克隆建议先把线上归档取到本地空目录（以下用 Git Bash；已有本地数据先备份）。
 
 ```sh
 npm ci --ignore-scripts
-npm run sync -- --days 7     # 首次联网：去重入库 + 渲染 dist/
-npm run render               # 后续只读 SQLite，不抓取、不调用 AI
+npm test                            # 离线合成测试
+git fetch origin archive
+mkdir archive && git archive FETCH_HEAD | tar -x -C archive
+npm run prototype                   # 双击 data/morning/preview.html 可离线阅读
+npm run render                      # 从 JSON 重建 dist/，不调用模型或 RSS
 python -m http.server 8080 --bind 127.0.0.1 --directory dist
 ```
 
-打开 http://127.0.0.1:8080/ 。改 `templates/site.mjs`（页面结构）、`assets/style.css`（排版和主题）或 `assets/app.js`（交互）后，在另一终端运行 `npm run render` 并刷新。不要直接编辑 `dist/`。首页和历史固定链接共用模板；归档支持日期范围、分类及单篇多关键词搜索，筛选后直达原文。页头 ⓘ 显示过滤说明与源状态。
+打开 http://127.0.0.1:8080/ 。修改 `web/index.html`、`web/paper.css`、`web/paper.js` 后再执行 `npm run render`。线上改版推送 main 后运行 `gh workflow run daily-digest.yml -f rebuild_only=true`。旧 `archive/`、`digests/YYYY-MM-DD/` 路径会转到新入口。
 
-- `npm run sync`：按来源增量拉取，首次默认回看 7 天，之后至少回看 48 小时并保留 6 小时重叠。`--days 1` 至 `--days 90` 可覆盖。仅限 Feed 实际保留的数据；按收录日 UTC+8 归档，同日追加。
-- `npm run sync -- --dry-run --dist data/preview`：渲染预览并回滚数据库。`--out data/candidates.json` 可另存短候选用于诊断，不是渲染输入。
-- `npm run render -- --db archive/digest.sqlite --out data/preview`：只读指定数据库，换输出目录对比模板。`sync` 同样支持 `--db`。数据库不存在或没有可发布期数时，单独重建会明确失败。
-- `npm test`：离线合成测试。`npm run probe`：联网检查各源，不修改数据库。
+## 数据与权限
 
-## 数据与编辑
+`archive` 是独立无父分支。本地 `archive/` 为副本，**不要把它或密钥提交到 main**。源和仓库均公开。
 
-单文件 `archive/digest.sqlite` 使用 Node 内置 `node:sqlite`。`articles` 保存规范 URL、标题、来源、短摘要、社区讨论、收录日和可选编辑结果；`identities` 映射 URL 与源内 GUID；`issues` 保存每日元数据；`feed_cache` 保存 ETag、Last-Modified 和同步窗口。数据库是唯一持久数据源。修改 `feeds.json` 时保持来源 ID 稳定；`config.json` 配置窗口、短摘要上限（默认 320 字符）、类别与模型预算。
+| 文件 | 唯一写入者 | 内容 |
+| --- | --- | --- |
+| `cache/YYYY/MM.json` | RSS 同步 | 首次收录日、原文、来源、短摘要、讨论、去重标识 |
+| `status/YYYY/MM.json`、`state.json` | RSS 同步 | 当日来源状态与各源 HTTP 验证器、成功时间 |
+| `enrichment/YYYY/MM.json` | 编辑任务 | 按文章 ID 关联的中文标题、导读、选题、标签等；可缺省 |
+| `dist/manifest.json` 和带内容散列的月度文件 | 构建 | 最新一期、日期、可公开字段、预计算搜索索引；随时可重建 |
 
-同步以一个 SQLite 事务执行，直接从事务读取数据渲染。过半源失败、模型输出不合法或渲染失败时回滚。无新增不会创建空期。重复出现的文章只保留一次，后续收到的社区讨论可补回原条目。正式站点仅上传 `dist/`，数据库存于独立的 `archive` 分支根目录。**公开仓库的数据库也公开**，包括未入选链接，不存凭据或私密源。不要将数据库提交到 `main`。
+- **同步**：`npm run sync`。首次回看 7 天，之后按来源至少 48 小时并与上次成功时间重叠 6 小时。`--days 1` 至 `--days 90` 可覆盖。以 UTC+8 收录日归档，同日追加，按 URL 与源内 ID 跨月去重。忽略全文字段，不抓文章页，短摘要默认最多 320 字符。过半源失败时不提交。`npm run probe` 仅检查连通性；首次样本见 [docs/probe.md](docs/probe.md)。
+- **可选中文编辑**：`npm run enrich -- --date 2026-12-21`，默认最新一期。需已登录的 `@github/copilot@1.0.124-3`，会使用额度。只处理尚无注释的链接；预算不足的下次可继续，未推荐条目只在注释中记为跳过，不删除原文。模型或校验失败不修改月度文件。`feeds.json` 定义来源、配额和默认分类；`config.json` 定义模型、预算与窗口；`prompts/digest.md` 定义编辑要求。
+- **试跑**：`npm run sync -- --dry-run --dist data/preview`，`enrich` 同样支持。只生成预览，Copilot 试跑仍可能计费。`--archive` 指定本地归档目录；独立构建可用 `npm run render -- --out data/preview`。临时文件逐个原子替换，请勿并行写本地副本。
+- **迁移**：旧版 SQLite 已退役。需要从原版备份恢复时可用 `node scripts/migrate_sqlite.mjs old.sqlite empty-directory [--notes notes.json]`，只读原库，校验标识和 JSON 往返结果。不覆盖现有归档；不明确的收录日期会中止迁移。
 
-- `rss`（默认）：按 `feeds.json` 指定分类直接收录，显示来源原标题及短摘要，不伪造中文编辑内容。
-- `npm run sync -- --mode copilot`：需已登录的 `@github/copilot@1.0.124-3`，会消耗额度。仅对待处理链接按预算做中文筛选，已发布的链接不重复送审；预算暂缓项留在数据库，下次即使 HTTP 304 也可以处理。模型只返回候选 ID 和编辑内容，程序回填事实。失败不自动换模式。切换模式只影响新收录，不回写往期。
+## Actions 与 Pages
 
-## GitHub Actions
-
-个人 GitHub Free 账号使用公开仓库，Settings → Pages 选择 **GitHub Actions**。每日 UTC 00:00（北京时间 08:00）触发。`build` 读仓库、`persist` 仅提交 `digest.sqlite`、`deploy` 独占 Pages 和 OIDC 权限。首次无 `archive` 分支时创建无父提交的独立分支。线上以远端数据库为准，本地试验不会随 `main` 自动上传。
+GitHub Pages 选择 GitHub Actions。每天北京时间 08:00 独立同步 RSS。仓库变量 `DIGEST_MODE=copilot` 时，08:25 另开一次编辑任务，失败不影响已发布的 RSS。定时任务可能排队。`build` 只有读取权限，`persist` 检查基线后只提交对应目录，`deploy` 独占 Pages 和 OIDC 权限。归档更新使用单次非强制 push，工作流串行执行。
 
 ```sh
-gh workflow run daily-digest.yml -f days=7 -f mode=rss -f dry_run=true
+gh workflow run daily-digest.yml -f mode=rss -f days=7 -f dry_run=true
+gh workflow run daily-digest.yml -f mode=copilot -f dry_run=true
 gh run list --workflow daily-digest.yml --limit 3
 gh run watch RUN_ID --exit-status
 gh run download RUN_ID -n diagnostics -D data/diagnostics
-# 确认预览后首次发布
-gh workflow run daily-digest.yml -f days=7 -f mode=rss -f dry_run=false
-# 改版或部署失败重试：只读远端 SQLite，不更新归档
+# 核对预览后用相同参数去掉 dry_run，或只发布既有 JSON：
 gh workflow run daily-digest.yml -f rebuild_only=true
-gh api 'repos/{owner}/{repo}/contents/digest.sqlite?ref=archive' --jq .size
-gh api 'repos/{owner}/{repo}/pages' --jq .html_url
 ```
 
-本地需要线上数据时，确认不会覆盖自己的试验库，再从 `archive` 取回文件（在 Git Bash 下）：
+[专用 Fine-grained PAT](https://github.com/settings/personal-access-tokens/new?name=daily-tech-digest-copilot&description=Copilot+CLI+requests+for+Daily+Tech+Digest+Actions&target_name=hooyao&expires_in=90&user_copilot_requests=read)：[官方说明](https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/authenticate-copilot-cli)。选择个人 Resource owner、Account → Copilot requests，不加仓库写权限。轮换前先 `gh secret list`；确认后在本地终端用 `gh secret set COPILOT_GITHUB_TOKEN` 的隐藏提示输入。不要粘贴到聊天、文件或命令参数。验证新令牌后撤销旧令牌，按实际到期日前 7 天提醒。
 
-```sh
-git fetch origin archive
-mkdir -p archive
-git archive FETCH_HEAD digest.sqlite | tar -x -C archive
-npm run render
-```
-
-### 可选：启用或轮换 Copilot
-
-[创建专用 Fine-grained PAT](https://github.com/settings/personal-access-tokens/new?name=daily-tech-digest-copilot&description=Copilot+CLI+requests+for+Daily+Tech+Digest+Actions&target_name=hooyao&expires_in=90&user_copilot_requests=read)。按 [官方指南](https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/authenticate-copilot-cli) 选择个人 Resource owner，在 Account 下选择 **Copilot requests**（若仅有 Read-only，保留该选项）。不添加仓库写权限。先检查现有 Secret；确认新增或轮换后在 PowerShell 7 隐藏输入，不写入 `.env`、命令参数或日志。
-
-```powershell
-gh secret list
-Read-Host 'Copilot PAT' -AsSecureString | ConvertFrom-SecureString -AsPlainText | gh secret set COPILOT_GITHUB_TOKEN
-gh secret list
-```
-
-用 `-f mode=copilot -f dry_run=true` 验证；要让定时任务使用 AI，设置仓库变量 `DIGEST_MODE=copilot`，否则为 `rss`。到期前 7 天轮换（默认 90 天，以 GitHub 为准），确认成功后撤销旧令牌。迁移组织时一并迁移两分支，核查 Actions、PAT、Copilot 和 Pages 策略，重设 Secret、变量、请求 User-Agent 与 Pages，再重建并验证新项目路径。
+迁移组织时同步迁移两分支，确认 Actions、PAT、Copilot、Pages 套餐和环境审批策略；更新请求 User-Agent、预填链接、Secret 与变量，重建验证新项目路径。

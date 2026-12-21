@@ -1,14 +1,10 @@
 import { parseArgs } from 'node:util';
-import { existsSync } from 'node:fs';
-import { appendFile, mkdir } from 'node:fs/promises';
-import { dirname } from 'node:path';
+import { appendFile } from 'node:fs/promises';
 import feeds from '../feeds.json' with { type: 'json' };
 import config from '../config.json' with { type: 'json' };
 import { collectFeeds } from './lib/feeds.mjs';
 import { day, localTime, hash, canonical, webUrl, writeJSON } from './lib/common.mjs';
-import { defaultPath, openDatabase, loadCache, ingest, readIssue, saveIssue } from './lib/database.mjs';
-import { build } from './build_digest.mjs';
-import { summarize } from './summarize.mjs';
+import { load, saveFeeds, shard, validate } from './lib/archive.mjs';
 import { render } from './render_site.mjs';
 
 const limits = config.fetch;
@@ -70,52 +66,71 @@ export function prepare(results, previous, now, days) {
   return { date: generated_at.slice(0, 10), generated_at, sources, before, groups: [...groups.values()], cache };
 }
 
-export async function sync({ path = defaultPath, days, mode = 'rss', dryRun = false, out = 'dist',
-  diagnostics, collect = collectFeeds, edit = summarize, now = Date.now() } = {}) {
-  if (!['rss', 'copilot'].includes(mode)) throw new Error('Expected --mode rss or copilot');
+export function ingest(store, batch) {
+  const identities = validate(store);
+  const added = [];
+  for (const { keys, feed, item } of batch.groups) {
+    let row = keys.map(k => identities.get(k)).find(Boolean);
+    const { id, url, title_en:title, source, published_at, excerpt, quality, truncated, discussions } = item;
+    const facts = { feed_id:feed.id, source, title, published_at, excerpt, quality, truncated };
+    if (!row) {
+      row = { id, date:batch.date, ...facts, url, discussions:[], aliases:[] };
+      shard(store, batch.date.slice(0,7)).cache.push(row);
+      identities.set(id, row);
+      added.push(row);
+    } else {
+      // A later primary feed may supersede a community submission, never the reverse.
+      const previous = feeds.find(f => f.id === row.feed_id);
+      if (row.feed_id === feed.id || (feed.kind === 'primary' && previous?.kind !== 'primary') ||
+          (feed.kind !== 'community' && previous?.kind === 'community')) Object.assign(row, facts);
+    }
+    for (const key of keys) {
+      if (identities.has(key)) continue;
+      row.aliases.push(key);
+      identities.set(key, row);
+    }
+    const links = new Map(row.discussions.map(d => [d.url,d]));
+    for (const d of discussions) links.set(d.url,d);
+    row.discussions = [...links.values()];
+  }
+  Object.assign(store.feeds, batch.cache);
+  if (added.length) {
+    const { date, generated_at, sources, before } = batch;
+    shard(store,date.slice(0,7)).status[date] = { generated_at, sources,
+      overview:{ before, after:batch.groups.length, added:added.length } };
+  }
+  validate(store);
+  return added;
+}
+
+export async function sync({ path = 'archive', days, dryRun = false, out = 'dist',
+  diagnostics, collect = collectFeeds, now = Date.now() } = {}) {
   if (days !== undefined && (!Number.isInteger(days) || days < 1 || days > limits.keepDays)) throw new Error('days must be 1–90');
-  if (!dryRun) await mkdir(dirname(path), { recursive: true });
-  const db = openDatabase(dryRun && !existsSync(path) ? ':memory:' : path);
-  try {
-    // One writer; readers keep seeing the last complete edition until render succeeds.
-    db.exec('BEGIN IMMEDIATE');
-    const previous = loadCache(db);
-    const cache = Object.fromEntries(feeds.map(f => {
-      const saved = previous[f.id];
-      return [f.id, saved?.days === (days ?? null) ? saved : {}];
-    }));
-    const batch = prepare(await collect(feeds, cache), previous, now, days);
-    const candidates = ingest(db, batch, mode);
-    if (diagnostics) await writeJSON(diagnostics, candidates);
-    if (!batch.sources.length || batch.sources.filter(s => !s.error).length < batch.sources.length / 2) {
-      throw new Error('Too many failed feeds');
-    }
-    let issue = null;
-    if (candidates.items.length) {
-      const prior = readIssue(db, candidates.date);
-      const raw = mode === 'copilot' ? await edit(candidates, prior) : null;
-      if (mode === 'copilot' && typeof raw !== 'string') throw new Error('Missing Copilot response');
-      issue = build(candidates, raw, prior);
-      saveIssue(db, candidates, issue);
-    }
-    const ready = Boolean(db.prepare('SELECT 1 FROM issues LIMIT 1').get());
-    if (ready) await render(db, out);
-    db.exec(dryRun ? 'ROLLBACK' : 'COMMIT');
-    return { candidates, ready, added: issue?.overview.added ?? 0 };
-  } finally { db.close(); } // SQLite rolls back uncommitted writes on error.
+  const store = await load(path);
+  const cache = Object.fromEntries(feeds.map(f => {
+    const saved = store.feeds[f.id];
+    return [f.id, saved?.days === (days ?? null) ? saved : {}];
+  }));
+  const batch = prepare(await collect(feeds, cache), store.feeds, now, days);
+  if (diagnostics) await writeJSON(diagnostics, { date:batch.date, sources:batch.sources, items:batch.groups.map(g => g.item) });
+  if (!batch.sources.length || batch.sources.filter(s => !s.error).length < batch.sources.length / 2) throw new Error('Too many failed feeds');
+  const added = ingest(store,batch).length;
+  const ready = store.months.size > 0;
+  if (ready) await render(store, out);
+  if (!dryRun) await saveFeeds(path, store);
+  return { batch, ready, added };
 }
 
 if (import.meta.main) {
   const { values } = parseArgs({ options: {
-    days: { type: 'string' }, mode: { type: 'string', default: process.env.DIGEST_MODE || 'rss' },
-    db: { type: 'string' }, out: { type: 'string' }, dist: { type: 'string' },
+    days: { type: 'string' }, archive: { type: 'string' }, out: { type: 'string' }, dist: { type: 'string' },
     'no-mark-seen': { type: 'boolean' }, 'dry-run': { type: 'boolean' }
   }});
-  const { candidates: c, ready, added } = await sync({
-    days: values.days === undefined ? undefined : Number(values.days), mode: values.mode,
-    path: values.db, diagnostics: values.out, out: values.dist, dryRun: values['dry-run'] || values['no-mark-seen']
+  const { batch, ready, added } = await sync({
+    days: values.days === undefined ? undefined : Number(values.days),
+    path: values.archive, diagnostics: values.out, out: values.dist, dryRun: values['dry-run'] || values['no-mark-seen']
   });
-  console.table(c.sources.map(({ id, http, count, invalid, error }) => ({ id, http, count, invalid, error })));
-  console.log(`${values.mode}: ${c.before} in window → ${c.after} unique; ${c.seen} seen, ${c.deferred} deferred, ${added} published`);
+  console.table(batch.sources.map(({ id, http, count, invalid, error }) => ({ id, http, count, invalid, error })));
+  console.log(`${batch.before} in window → ${batch.groups.length} unique; ${added} added`);
   if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `ready=${ready}\n`);
 }

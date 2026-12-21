@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>技术晨报</title>
+  <script>try{const t=localStorage.getItem('theme');if(['dark','light'].includes(t))document.documentElement.dataset.theme=t}catch{}</script>
+  <link rel="stylesheet" href="./paper.css">
+  <script defer src="./paper.js"></script>
+</head>
+<body>
+  <header>
+    <a class="masthead" href="?" aria-label="技术晨报，最新一期">
+      <svg class="sun" viewBox="0 0 64 49" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+        <path d="M4 33h56M10 39h44M20 45h24M32 1v10M15 6l5 9M3 18l9 5M49 6l-5 9M61 18l-9 5"/>
+        <path d="M15 33a17 17 0 0 1 34 0" fill="currentColor"/>
+      </svg>
+      <span>技术晨报</span>
+    </a>
+    <time id="edition"></time>
+    <nav aria-label="阅读导航">
+      <a class="past" href="?view=archive">往期</a>
+      <a class="icon" href="?view=search" aria-label="搜索文章"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg></a>
+      <button class="icon" id="theme" aria-label="切换主题"><svg viewBox="0 0 24 24"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg></button>
+      <details id="info" hidden><summary class="icon" aria-label="本期来源与选编说明"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.7v.2"/></svg></summary><aside tabindex="0"></aside></details>
+    </nav>
+  </header>
+  <main><noscript>请启用 JavaScript 阅读本期内容。</noscript></main>
+  <footer><a href="?">技术晨报</a><a href="#top">回到页首 ↑</a></footer>
+</body>
+</html>
