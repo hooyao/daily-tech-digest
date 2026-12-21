@@ -56,11 +56,31 @@ test('separate indices and cache have independent content hashes; latest and dat
   assert.deepEqual(manifest.months['2026-11'],updated['manifest.json'].months['2026-11']);
   const row = updated[after.search].find(i=>i.id===id);
   assert.match(row.text,/short text.*c#/);
-  assert.match(row.text,/新导读/);
+  assert.equal(row.title,candidates[0].title);
+  assert.match(row.text,/标题 新导读/);
+  assert.deepEqual(updated['manifest.json'].topics[dates[1]],['formal']);
+  assert.deepEqual(updated['manifest.json'].topics[dates[2]],['systems']);
   assert.equal(row.category,'formal');
   assert.equal(updated[after.cache].some(i => i.aliases || i.slot || i.category),false);
   store.months.get('2026-12').enrichment[id].url = 'https://example.org/invented';
   assert.throws(()=>validate(store),/note fields/);
+});
+
+test('all edition and search rows use original titles, including articles with Chinese notes', () => {
+  const store = fixture();
+  const month = store.months.get('2026-12');
+  const exact = month.cache[0];
+  exact.title = 'One dev, a new language, three months: the story of Exact';
+  month.enrichment[exact.id] = { title:'一个开发者，一门新语言，三个月：Exact 的故事', tags:['编程语言'] };
+  const files = buildFiles(store);
+  const meta = files['manifest.json'].months['2026-12'];
+  const rows = files[meta.search];
+  assert.equal(rows.length, month.cache.length);
+  for (const item of month.cache) assert.equal(rows.find(r => r.id === item.id).title,item.title);
+  const hit = rows.find(r => r.text.includes('一个开发者') && r.text.includes('编程语言'));
+  assert.equal(hit.title,exact.title);
+  assert.equal(hit.url,exact.url);
+  assert.equal(files[meta.enrichment][exact.id].title,month.enrichment[exact.id].title);
 });
 
 test('offline preview escapes scripts, keeps legacy deep links, and includes all month assets', async t => {

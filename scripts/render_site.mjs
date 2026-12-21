@@ -13,12 +13,11 @@ const esc = s => s.replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt
 // Only publish reader fields. GUID aliases, HTTP validators and model bookkeeping stay out of Pages.
 export function buildFiles(store) {
   validate(store);
-  const dates = new Set(), months = {}, files = {};
+  const topics = {}, months = {}, files = {};
   for (const [month, data] of store.months) {
     const cache = [], enrichment = {}, status = {}, search = [];
     for (const row of data.cache) {
       const { id, date, source, title, url, published_at, discussions, excerpt } = row;
-      dates.add(date);
       const feed = byFeed.get(row.feed_id);
       cache.push({ id, date, feed_id:row.feed_id, source, title, url, published_at, discussions, excerpt });
       const note = data.enrichment[id];
@@ -29,7 +28,10 @@ export function buildFiles(store) {
       const copy = enrichment[id];
       const category = note?.category ?? feed?.category ?? 'community';
       const text = normalize([date, title, source, copy?.title, copy?.intro, excerpt, ...(note?.tags ?? [])].join(' '));
-      search.push({ date, id, category, title:copy?.title || title, source, url, text });
+      // Listings identify the linked article. Translated copy is searchable, not its display title.
+      search.push({ date, id, category, title, source, url, text });
+      const sections = topics[date] ??= [];
+      if (!sections.includes(category)) sections.push(category);
     }
     for (const [date, details] of Object.entries(data.status)) {
       status[date] = details.sources.map(({ id, http, count, error }) => ({ id, http, count, error }));
@@ -42,9 +44,9 @@ export function buildFiles(store) {
       months[month][key] = name;
     }
   }
-  const sorted = [...dates].sort().reverse();
+  const sorted = Object.keys(topics).sort().reverse();
   if (!sorted.length) throw new Error('No articles to publish');
-  files['manifest.json'] = { version:1, latest:sorted[0], dates:sorted, months, categories:config.categories,
+  files['manifest.json'] = { version:1, latest:sorted[0], dates:sorted, topics, months, categories:config.categories,
     primary:feeds.filter(f => f.kind === 'primary').map(f => f.id) };
   return files;
 }

@@ -58,9 +58,38 @@ function byline(item) {
   }
   return p;
 }
+function editionTabs(manifest, date, active) {
+  const nav = el('nav', 'sections');
+  nav.setAttribute('aria-label', '本期栏目');
+  const labels = { ai:'AI', systems:'系统', formal:'实践', industry:'行业', community:'社区' };
+  const names = { ai:'AI 与模型', systems:'系统工程', formal:'形式化与实践', industry:'行业观察', community:'社区热议' };
+  const issue = params.has('date') ? `&date=${date}` : '';
+  const tab = (key, title, href) => {
+    const a = link(href, title);
+    if (labels[key]) {
+      a.setAttribute('aria-label', title);
+      a.replaceChildren(el('span','wide',title), el('span','short',labels[key]));
+    }
+    if (active === key) a.setAttribute('aria-current', 'page');
+    nav.append(a);
+  };
+  tab('front', '推荐', issue ? `?date=${date}` : '?');
+  tab('all', '本期全部', `?view=all${issue}`);
+  for (const [key, name] of Object.entries(manifest.categories)) {
+    if (!manifest.topics || manifest.topics[date].includes(key)) tab(key, names[key] || name, `?view=all${issue}&category=${encodeURIComponent(key)}`);
+  }
+  requestAnimationFrame(() => {
+    const current = nav.querySelector('[aria-current]');
+    if (current) nav.scrollLeft = current.offsetLeft - (nav.clientWidth - current.offsetWidth) / 2;
+  });
+  return nav;
+}
+
 function front(items, manifest) {
   const featured = items.filter(i => i.slot !== 'index');
-  const pool = featured.length ? featured : items;
+  // Keep the editorial page in one language; the complete directory always includes every original.
+  const translated = featured.filter(i => i.translated);
+  const pool = translated.length ? translated : featured.length ? featured : items;
   const lead = pool.find(i => i.slot === 'lead') ?? pool.find(i => i.slot === 'read' && i.intro)
     ?? pool.find(i => i.translated && i.primary && i.intro) ?? pool.find(i => i.translated && i.intro)
     ?? pool.find(i => i.primary && i.intro) ?? pool.find(i => i.intro) ?? pool[0];
@@ -89,16 +118,15 @@ function front(items, manifest) {
   }
   const i = manifest.dates.indexOf(lead.date);
   const prev = manifest.dates[i+1], next = manifest.dates[i-1];
-  return [hero, columns, el('div','all',prev && link(`?date=${prev}`, '上一期'),
-    link(`?view=search&date=${lead.date}`, '翻阅本期全部文章  →'), next && link(`?date=${next}`, '下一期'))];
+  return [editionTabs(manifest, lead.date, 'front'), hero, columns, el('div','all',prev && link(`?date=${prev}`, '上一期'),
+    link(`?view=all&date=${lead.date}`, '翻阅本期全部文章  →'), next && link(`?date=${next}`, '下一期'))];
 }
 
 async function directory(manifest, date) {
-  const daily = params.has('date');
-  const title = daily ? '本期目录' : params.get('view') === 'search' ? '搜索晨报' : '往期晨报';
+  const daily = params.get('view') === 'all' || params.has('date');
+  const title = daily ? '本期全部' : params.get('view') === 'search' ? '搜索晨报' : '往期晨报';
   document.title = `${title} · 技术晨报`;
-  const heading = el('h1','',title);
-  const form = el('form','');
+  const form = el('form',daily ? 'issue-search' : '');
   const field = (type, name, label) => {
     const input = el('input','');
     input.type = type; input.name = name; input.setAttribute('aria-label',label);
@@ -112,11 +140,10 @@ async function directory(manifest, date) {
   category.name = 'category'; category.setAttribute('aria-label','分类');
   for (const [key, value] of Object.entries(manifest.categories)) category.add(new Option(value,key));
   category.value = params.get('category') || '';
-  const filters = daily
-    ? el('div','filters',category, link(`?date=${date}`, '返回头版'))
-    : el('div','filters',from, el('span','','至'), to, category, link('?view=archive','重置'));
-  form.append(q, filters);
+  form.append(q);
+  if (!daily) form.append(el('div','filters',from, el('span','','至'), to, category, link('?view=archive','重置')));
   const list = el('div','directory');
+  const heading = daily ? editionTabs(manifest, date, category.value || 'all') : el('h1','',title);
   main.replaceChildren(heading, form, list);
   if (params.get('view') === 'search' && !daily) q.focus();
   let request = 0;
