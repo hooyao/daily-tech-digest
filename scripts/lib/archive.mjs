@@ -7,7 +7,7 @@ import config from '../../config.json' with { type: 'json' };
 export const archive = () => ({ feeds: {}, months: new Map() });
 export function shard(store, month) {
   if (!/^\d{4}-(0[1-9]|1[0-2])$/.test(month)) throw new Error('Invalid month');
-  if (!store.months.has(month)) store.months.set(month, { cache: [], enrichment: {}, status: {} });
+  if (!store.months.has(month)) store.months.set(month, { cache: [], enrichment: {}, translations: {}, status: {} });
   return store.months.get(month);
 }
 const file = (root, kind, month) => join(root, kind, month.slice(0,4), `${month.slice(5)}.json`);
@@ -27,11 +27,18 @@ export function validateNote(note) {
   if ('art' in note) check(note.art === 'coast.png', 'art');
 }
 
+export function validateTranslation(t) {
+  check(obj(t) && Object.keys(t).every(k => ['title','terms','model','source_hash','generated_at'].includes(k)), 'translation fields');
+  check(str(t.title, 500) && /\p{Script=Han}/u.test(t.title), 'Chinese title');
+  check(Array.isArray(t.terms) && t.terms.length >= 1 && t.terms.length <= 10 && t.terms.every(w => str(w, 80)), 'title terms');
+  check(key(t.source_hash) && str(t.model, 100) && str(t.generated_at, 50) && Number.isFinite(Date.parse(t.generated_at)), 'translation metadata');
+}
+
 // Reconstruct the permanent URL/GUID lookup from the shards instead of maintaining a second database.
 export function validate(store) {
   const ids = new Map();
-  for (const [month, { cache, enrichment, status }] of store.months) {
-    check(Array.isArray(cache) && obj(enrichment) && obj(status), 'month');
+  for (const [month, { cache, enrichment, translations, status }] of store.months) {
+    check(Array.isArray(cache) && obj(enrichment) && obj(translations) && obj(status), 'month');
     const inMonth = new Set();
     for (const row of cache) {
       check(validDate(row.date) && row.date.startsWith(month) && Object.hasOwn(status, row.date), 'issue date');
@@ -53,6 +60,10 @@ export function validate(store) {
     for (const [id, note] of Object.entries(enrichment)) {
       check(inMonth.has(id), 'unknown note ID');
       validateNote(note);
+    }
+    for (const [id, translation] of Object.entries(translations)) {
+      check(inMonth.has(id), 'unknown translation ID');
+      validateTranslation(translation);
     }
     for (const [date, details] of Object.entries(status)) {
       check(validDate(date) && date.startsWith(month) && Array.isArray(details.sources), 'source status');
@@ -78,6 +89,7 @@ export async function load(root = 'archive') {
       data.cache = await readJSON(file(root,'cache',month));
       data.status = await readJSON(file(root,'status',month));
       data.enrichment = await readJSON(file(root,'enrichment',month), {});
+      data.translations = await readJSON(file(root,'translations',month), {});
     }
   }
   validate(store);
@@ -101,6 +113,12 @@ export async function saveFeeds(root, store) {
     await replace(file(root,'cache',month), data.cache);
   }
   await replace(join(root,'state.json'), { version:1, feeds:store.feeds });
+}
+export async function saveTranslations(root, store) {
+  validate(store);
+  for (const [month, data] of store.months) {
+    if (Object.keys(data.translations).length) await replace(file(root,'translations',month), data.translations);
+  }
 }
 export async function saveNotes(root, store) {
   validate(store);

@@ -44,10 +44,17 @@ function showInfo(sources) {
   document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
 }
 
-function headline(item, tag) {
+function articleLink(item) {
   const a = link(item.url, item.title);
-  if (item.title !== item.original) a.title = item.original;
-  return el(tag, '', a);
+  if (item.original && item.original !== item.title) {
+    const subtitle = el('span','subtitle',item.original);
+    subtitle.lang = 'en';
+    a.append(subtitle);
+  }
+  return a;
+}
+function headline(item, tag) {
+  return el(tag, '', articleLink(item));
 }
 function byline(item) {
   const source = item.discussions.length ? new URL(item.url).hostname.replace(/^www\./,'') : item.source;
@@ -175,7 +182,7 @@ async function directory(manifest, date) {
       for (const [key, label] of Object.entries(manifest.categories)) {
         const items = matches.filter(row => row.category === key);
         if (!items.length) continue;
-        const entries = items.map(row => el('article','story',link(row.url,row.title),el('small','',row.source)));
+        const entries = items.map(row => el('article','story',articleLink(row),el('small','',row.source)));
         sections.push(el('section','',el('h2','', label), ...entries));
       }
       list.replaceChildren(...sections);
@@ -185,7 +192,7 @@ async function directory(manifest, date) {
       const more = el('button','more','继续阅读');
       more.onclick = () => {
         more.remove();
-        for (const row of matches.slice(offset, offset + 50)) list.append(el('article','',link(row.url,row.title),
+        for (const row of matches.slice(offset, offset + 50)) list.append(el('article','',articleLink(row),
           el('small','',row.source,'  ·  ',link(`?date=${row.date}`,row.date))));
         offset += 50;
         if (offset < matches.length) list.append(more);
@@ -218,12 +225,16 @@ async function openPaper() {
   if (['view','q','category','from','to'].some(k => params.has(k))) return directory(manifest, date);
   document.title = `技术晨报 · ${date}`;
   const meta = manifest.months[date.slice(0,7)];
-  const [cache, notes] = await Promise.all([read(meta.cache), read(meta.enrichment).catch(() => ({}))]);
+  const [cache, notes, translations] = await Promise.all([
+    read(meta.cache), read(meta.enrichment).catch(() => ({})),
+    meta.translations ? read(meta.translations).catch(() => ({})) : {}
+  ]);
   if (token !== route) return;
   const items = cache.filter(i => i.date === date).map(row => {
     const note = notes[row.id] || {};
-    return { ...row, original: row.title, title: note.title || row.title, intro: note.intro || row.excerpt,
-      primary: manifest.primary.includes(row.feed_id), translated:Boolean(note.title), art: note.art, slot:note.slot, order:note.order ?? Infinity };
+    const title = translations[row.id] || (!meta.translations && note.title) || row.title;
+    return { ...row, original:row.title, title, intro:note.intro || row.excerpt,
+      primary:manifest.primary.includes(row.feed_id), translated:title !== row.title, art:note.art, slot:note.slot, order:note.order ?? Infinity };
   }).sort((a, b) => a.order - b.order || Number(b.primary) - Number(a.primary) || b.published_at.localeCompare(a.published_at));
   main.replaceChildren(...front(items, manifest));
   read(meta.status).then(status => { if (token === route) showInfo(status[date]); }).catch(() => {});

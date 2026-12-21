@@ -3,7 +3,7 @@ import config from '../config.json' with { type:'json' };
 import feeds from '../feeds.json' with { type:'json' };
 import { load, saveNotes, validateNote } from './lib/archive.mjs';
 import { localTime } from './lib/common.mjs';
-import { summarize } from './summarize.mjs';
+import { summarize, resolveLuna } from './summarize.mjs';
 import { render } from './render_site.mjs';
 
 const byFeed = new Map(feeds.map(f => [f.id, f]));
@@ -36,13 +36,13 @@ export function select(store, day) {
 
 // Only short batch references cross the model boundary. Long-lived keys never come from the model.
 const ref = index => `A${String(index + 1).padStart(2,'0')}`;
-export function parseNotes(raw, candidates, generated_at, offset = 0) {
+export function parseNotes(raw, candidates, generated_at, offset = 0, model) {
   let obj;
   try { obj = JSON.parse(raw.trim().replace(/^```(?:json)?\s*\n([\s\S]*?)\n```$/i, '$1')); }
   catch { throw new Error('Invalid Copilot JSON'); }
   if (!Array.isArray(obj?.items) || Object.keys(obj).length !== 1) throw new Error('Invalid Copilot response');
   const pending = new Map(candidates.map((i,index) => [ref(index), i]));
-  const meta = { model:config.copilot.model, prompt_version:4, generated_at };
+  const meta = { model, prompt_version:4, generated_at };
   const notes = {};
   for (const [order, item] of obj.items.entries()) {
     if (!item || Object.keys(item).sort().join(',') !== 'category,id,intro,tags,title') throw new Error('Invalid editorial fields');
@@ -63,13 +63,15 @@ export function parseNotes(raw, candidates, generated_at, offset = 0) {
   return notes;
 }
 
-export async function enrich({ path = 'archive', out = 'dist', date, edit = summarize, dryRun = false } = {}) {
+export async function enrich({ path = 'archive', out = 'dist', date, edit = summarize, resolve = resolveLuna, dryRun = false } = {}) {
   const store = await load(path);
   const input = select(store, date);
   if (input.candidates.length) {
     const candidates = input.candidates.map((item,index) => ({ ...item, id:ref(index) }));
-    const raw = await edit({ ...input, candidates });
-    const notes = parseNotes(raw, input.candidates, localTime(Date.now()), input.already_published.length);
+    const model = await resolve();
+    console.log(`${model}: editing ${candidates.length} candidates`);
+    const raw = await edit({ ...input, candidates }, model);
+    const notes = parseNotes(raw, input.candidates, localTime(Date.now()), input.already_published.length, model);
     Object.assign(store.months.get(input.date.slice(0,7)).enrichment, notes);
   }
   await render(store, out);

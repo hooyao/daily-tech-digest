@@ -8,6 +8,7 @@ import feeds from '../feeds.json' with { type: 'json' };
 
 const byFeed = new Map(feeds.map(f => [f.id,f]));
 const normalize = s => s.normalize('NFKC').toLowerCase();
+const spaceTitle = title => title.replace(/(\p{Script=Han})([A-Za-z0-9])/gu,'$1 $2').replace(/([A-Za-z0-9])(\p{Script=Han})/gu,'$1 $2');
 const esc = s => s.replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' })[c]);
 
 // Only publish reader fields. GUID aliases, HTTP validators and model bookkeeping stay out of Pages.
@@ -15,7 +16,9 @@ export function buildFiles(store) {
   validate(store);
   const topics = {}, months = {}, files = {};
   for (const [month, data] of store.months) {
-    const cache = [], enrichment = {}, status = {}, search = [];
+    const cache = [], enrichment = {}, translations = {}, status = {}, search = [];
+    // While a new link is awaiting translation, keep that edition consistently in the original language.
+    const incomplete = new Set(data.cache.filter(row => data.translations[row.id]?.source_hash !== hash(row.title)).map(row => row.date));
     for (const row of data.cache) {
       const { id, date, source, title, url, published_at, discussions, excerpt } = row;
       const feed = byFeed.get(row.feed_id);
@@ -27,9 +30,11 @@ export function buildFiles(store) {
       } else if (note?.skip) enrichment[id] = { slot:'index' };
       const copy = enrichment[id];
       const category = note?.category ?? feed?.category ?? 'community';
-      const text = normalize([date, title, source, copy?.title, copy?.intro, excerpt, ...(note?.tags ?? [])].join(' '));
-      // Listings identify the linked article. Translated copy is searchable, not its display title.
-      search.push({ date, id, category, title, source, url, text });
+      const translation = incomplete.has(date) ? null : data.translations[id];
+      if (translation) translations[id] = spaceTitle(translation.title);
+      const text = normalize([...new Set([date, title, translations[id], translation?.title, ...(translation?.terms ?? []),
+        source, copy?.title, copy?.intro, excerpt, ...(note?.tags ?? [])])].filter(Boolean).join(' '));
+      search.push({ date, id, category, title:translations[id] ?? title, original:title, source, url, text });
       const sections = topics[date] ??= [];
       if (!sections.includes(category)) sections.push(category);
     }
@@ -38,7 +43,7 @@ export function buildFiles(store) {
     }
     search.sort((a,b) => b.date.localeCompare(a.date));
     months[month] = {};
-    for (const [key, value] of Object.entries({ cache, enrichment, status, search })) {
+    for (const [key, value] of Object.entries({ cache, enrichment, translations, status, search })) {
       const name = `${key}/${month}.${hash(JSON.stringify(value)).slice(0, 12)}.json`;
       files[name] = value;
       months[month][key] = name;
@@ -61,7 +66,7 @@ export async function render(src = 'archive', out = 'dist', offline = false) {
   const { dates, latest, months } = files['manifest.json'];
   const batch = months[latest.slice(0,7)];
   const links = files[batch.search].filter(row => row.date === latest)
-    .map(r => `<li><a href="${esc(r.url)}">${esc(r.title)}</a></li>`).join('');
+    .map(r => `<li><a href="${esc(r.url)}">${esc(r.title)}${r.original !== r.title ? `<span class="subtitle" lang="en">${esc(r.original)}</span>` : ''}</a></li>`).join('');
   await mkdir(out, { recursive:true });
   const loadAsset = (path, encoding = 'utf8') => readFile(new URL('../web/' + path, import.meta.url), encoding);
   const [template, css, js] = await Promise.all(['index.html','paper.css','paper.js'].map(name => loadAsset(name)));

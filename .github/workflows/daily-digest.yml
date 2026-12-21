@@ -2,6 +2,7 @@ name: Daily tech digest
 on:
   schedule:
     - cron: '0 0 * * *'
+    - cron: '10 0 * * *'
     - cron: '25 0 * * *'
   workflow_dispatch:
     inputs:
@@ -10,12 +11,12 @@ on:
         type: number
         default: 1
       mode:
-        description: Sync feeds or edit existing articles only
+        description: Sync feeds, translate all missing titles, or curate the front page
         type: choice
-        options: [rss, copilot]
+        options: [rss, translate, copilot]
         default: rss
       date:
-        description: Copilot edition YYYY-MM-DD (blank for latest)
+        description: YYYY-MM-DD (blank translates the archive or curates the latest issue)
         type: string
       dry_run:
         description: Preview only, no archive or Pages changes
@@ -34,11 +35,14 @@ concurrency:
 
 jobs:
   build:
-    if: github.ref == 'refs/heads/main' && (github.event.schedule != '25 0 * * *' || vars.DIGEST_MODE == 'copilot')
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.schedule == '0 0 * * *' || vars.DIGEST_MODE == 'copilot')
     runs-on: ubuntu-latest
     timeout-minutes: 12
     env:
-      MODE: ${{ inputs.rebuild_only && 'render' || (inputs.mode == 'copilot' || github.event.schedule == '25 0 * * *') && 'copilot' || 'rss' }}
+      MODE: >-
+        ${{ inputs.rebuild_only && 'render' || inputs.mode ||
+            github.event.schedule == '10 0 * * *' && 'translate' ||
+            github.event.schedule == '25 0 * * *' && 'copilot' || 'rss' }}
     outputs:
       ready: ${{ steps.publish.outputs.ready }}
       base: ${{ steps.history.outputs.base }}
@@ -82,14 +86,14 @@ jobs:
           if [[ -n "$DAYS" ]]; then args+=(--days "$DAYS"); fi
           if [[ "$DRY_RUN" == true ]]; then args+=(--dry-run); fi
           node scripts/fetch_feeds.mjs "${args[@]}"
-      - name: Install pinned Copilot CLI
-        if: env.MODE == 'copilot'
+      - name: Install Copilot CLI (Luna version resolved at runtime)
+        if: env.MODE == 'copilot' || env.MODE == 'translate'
         run: |
           npm install -g @github/copilot@1.0.124-3 --no-audit --no-fund
           copilot --no-auto-update --version
-      - name: Edit annotations only and render
+      - name: Generate title translations or editorial notes, then render
         id: edit
-        if: env.MODE == 'copilot'
+        if: env.MODE == 'copilot' || env.MODE == 'translate'
         env:
           COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_GITHUB_TOKEN }}
           ISSUE: ${{ inputs.date }}
@@ -99,7 +103,11 @@ jobs:
           args=()
           if [[ -n "$ISSUE" ]]; then args+=(--date "$ISSUE"); fi
           if [[ "$DRY_RUN" == true ]]; then args+=(--dry-run); fi
-          node scripts/enrich.mjs "${args[@]}"
+          if [[ "$MODE" == translate ]]; then
+            node scripts/translate.mjs "${args[@]}"
+          else
+            node scripts/enrich.mjs "${args[@]}"
+          fi
       - name: Rebuild from JSON only
         id: rebuild
         if: env.MODE == 'render'
@@ -168,6 +176,7 @@ jobs:
           fi
           case "$MODE" in
             rss) paths=(cache status state.json) ;;
+            translate) paths=(translations) ;;
             copilot) paths=(enrichment) ;;
             *) exit 1 ;;
           esac

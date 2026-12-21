@@ -66,7 +66,7 @@ test('separate indices and cache have independent content hashes; latest and dat
   assert.throws(()=>validate(store),/note fields/);
 });
 
-test('all edition and search rows use original titles, including articles with Chinese notes', () => {
+test('without translations the original title is displayed and editorial notes remain searchable', () => {
   const store = fixture();
   const month = store.months.get('2026-12');
   const exact = month.cache[0];
