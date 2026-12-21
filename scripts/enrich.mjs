@@ -34,28 +34,31 @@ export function select(store, day) {
   return { date, already_published, candidates };
 }
 
-export function parseNotes(raw, candidates, generated_at) {
+// Only short batch references cross the model boundary. Long-lived keys never come from the model.
+const ref = index => `A${String(index + 1).padStart(2,'0')}`;
+export function parseNotes(raw, candidates, generated_at, offset = 0) {
   let obj;
   try { obj = JSON.parse(raw.trim().replace(/^```(?:json)?\s*\n([\s\S]*?)\n```$/i, '$1')); }
   catch { throw new Error('Invalid Copilot JSON'); }
   if (!Array.isArray(obj?.items) || Object.keys(obj).length !== 1) throw new Error('Invalid Copilot response');
-  const pending = new Map(candidates.map(i => [i.id, i]));
-  const meta = { model:config.copilot.model, prompt_version:2, generated_at };
+  const pending = new Map(candidates.map((i,index) => [ref(index), i]));
+  const meta = { model:config.copilot.model, prompt_version:3, generated_at };
   const notes = {};
   for (const [order, item] of obj.items.entries()) {
     if (!item || Object.keys(item).sort().join(',') !== 'category,id,intro,slot,tags,title') throw new Error('Invalid editorial fields');
     const { id, title, intro, category, tags, slot } = item;
-    if (!pending.has(id)) throw new Error('Unknown or duplicate candidate ID');
+    const candidate = pending.get(id);
+    if (!candidate) throw new Error(`Unknown or duplicate candidate ID at position ${order + 1}`);
     if (typeof intro !== 'string' || !Array.isArray(tags) || !tags.length) throw new Error('Invalid editorial copy');
-    const hasExcerpt = pending.get(id).quality !== 'title_only';
-    const note = { title, category, tags, slot, order, ...meta };
+    const hasExcerpt = candidate.quality !== 'title_only';
+    const note = { title, category, tags, slot, order:offset + order, ...meta };
     if (hasExcerpt && intro.trim()) note.intro = intro;
     validateNote(note);
-    notes[id] = note;
+    notes[candidate.id] = note;
     pending.delete(id);
   }
   // Negative decisions are annotations too; the original article remains searchable.
-  for (const id of pending.keys()) notes[id] = { skip:true, ...meta };
+  for (const {id} of pending.values()) notes[id] = { skip:true, ...meta };
   return notes;
 }
 
@@ -63,8 +66,9 @@ export async function enrich({ path = 'archive', out = 'dist', date, edit = summ
   const store = await load(path);
   const input = select(store, date);
   if (input.candidates.length) {
-    const raw = await edit(input);
-    const notes = parseNotes(raw, input.candidates, localTime(Date.now()));
+    const candidates = input.candidates.map((item,index) => ({ ...item, id:ref(index) }));
+    const raw = await edit({ ...input, candidates });
+    const notes = parseNotes(raw, input.candidates, localTime(Date.now()), input.already_published.length);
     Object.assign(store.months.get(input.date.slice(0,7)).enrichment, notes);
   }
   await render(store, out);
