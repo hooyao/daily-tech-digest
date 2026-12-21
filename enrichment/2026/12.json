@@ -1,0 +1,88 @@
+{
+  "c9bd9834be4210eca359ee7c": {
+    "slot": "lead",
+    "title": "在 Airbnb 上找房，哪些筛选项排在前面？",
+    "intro": "Airbnb 用多任务 Transformer 取代两层感知机，根据每位旅客过去的搜索和预订记录，推荐这次找房可能用上的筛选条件。",
+    "art": "coast.png",
+    "order": 0
+  },
+  "691cda6ef4b472a77724a5a5": {
+    "slot": "read",
+    "title": "几乎人人都用上了 AI，交付为何没变快？",
+    "intro": "Block 的 AI 使用率接近 95%，交付速度却几乎没变。Angie Jones 回顾了这段经历，也谈了工程师如何搭建和测试自己的智能体。",
+    "order": 1
+  },
+  "3fbbf264c926e4723d65e536": {
+    "slot": "read",
+    "title": "十二月模型札记：循环 Transformer 与 Qwen4",
+    "intro": "开放权重模型还差多远？Sebastian Raschka 在本月的研究回顾中讨论了这个问题，也谈到如何在 DGX Spark 上运行 Qwen4。",
+    "order": 2
+  },
+  "665a5d1cb48d3b52ea7cbe51": {
+    "slot": "read",
+    "title": "相关矩阵相同，准确率却差了 32.6 个百分点",
+    "intro": "几组数据有相同的皮尔逊相关矩阵。多层感知机在高斯数据上的准确率是 66.33%，换成类似异或的数据，达到了 98.96%。",
+    "order": 3
+  },
+  "ef9493f0d5568ea27e050607": {
+    "slot": "brief",
+    "title": "C++29 中的模式匹配",
+    "order": 4
+  },
+  "a618081ed92c5b7c498419d8": {
+    "slot": "brief",
+    "title": "Mistral 5 架构笔记",
+    "order": 5
+  },
+  "99b4fe875c25f20357a1a9ce": {
+    "slot": "brief",
+    "title": "一个藏了 17 年的 macOS 缺陷",
+    "order": 6
+  },
+  "54aab75d4144aacc5cbd758d": {
+    "slot": "brief",
+    "title": "在太平洋小岛上装一部公用电话",
+    "order": 7
+  },
+  "652ec890b5badd90d8cf6bc4": {
+    "slot": "brief",
+    "title": "看不见时，代码是什么样的？",
+    "order": 8
+  },
+  "7e614c1b0085699319ccbd5b": {
+    "title": "Netflix 如何用语义 ID 做生成式推荐",
+    "order": 9
+  },
+  "411285c0e8241ccf86258047": {
+    "title": "隔离、观测与控制 AI 智能体",
+    "order": 10
+  },
+  "9c271923c23c6231eea4f5d7": {
+    "title": "Netflix 如何观察生成式 AI 请求的内部细节",
+    "order": 11
+  },
+  "70abe34753ccddb756000da2": {
+    "title": "Outlook 邮件为什么中断了 24 小时？",
+    "order": 12
+  },
+  "d79eed8131275644e25d620b": {
+    "title": "Ruby 4.1 的内存效率",
+    "order": 13
+  },
+  "fdee3fd67833330c2b255a18": {
+    "title": "Ask HN：你对 2027 年有哪些预测？",
+    "order": 14
+  },
+  "87eb72f9362306b2f2bcfb88": {
+    "title": "怎样降低 Text-to-SQL 评估成本？",
+    "order": 15
+  },
+  "a07ea9273c66a06cd9685656": {
+    "title": "一个开发者，一门新语言，三个月：Exact 的故事",
+    "order": 16
+  },
+  "93b7b93175665666f7ed8299": {
+    "title": "Hugging Face 下载量能衡量模型的成功吗？",
+    "order": 17
+  }
+}

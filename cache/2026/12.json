@@ -1,0 +1,1297 @@
+[
+  {
+    "id": "431188e81c9947a775693d1c",
+    "date": "2026-12-21",
+    "feed_id": "tds",
+    "source": "Towards Data Science",
+    "title": "Inverse Problem Identifiability, Explained Through Constraint Sets",
+    "url": "https://towardsdatascience.com/inverse-problem-identifiability-explained-through-constraint-sets/",
+    "published_at": "2026-12-20T13:00:00.000Z",
+    "excerpt": "A Hessian determinant test for local identifiability, plus a two-parameter toy model where the intersection angle sets loss conditioning. The post Inverse Problem Identifiability, Explained Through Constraint Sets appeared first on Towards Data Science.",
+    "quality": "excerpt",
+    "truncated": false,
+    "discussions": [],
+    "aliases": [
+      "70ec0b843b3c4f4beb6c4460"
+    ]
+  },
+  {
+    "id": "6cca9118be0c4ecd99ed94d3",
+    "date": "2026-12-21",
+    "feed_id": "interconnects",
+    "source": "Interconnects",
+    "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+    "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+    "published_at": "2026-12-19T14:24:43.000Z",
+    "excerpt": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
+    "quality": "excerpt",
+    "truncated": false,
+    "discussions": [],
+    "aliases": [
+      "cc8fffc9757973904d71f7dc"
+    ]
+  },
+  {
+    "id": "acae8378c9202075b770db04",
+    "date": "2026-12-21",
+    "feed_id": "tds",
+    "source": "Towards Data Science",
+    "title": "10x More Data Cut a Simulated AI Hallucination Floor by Just 34% to 54%",
+    "url": "https://towardsdatascience.com/10x-more-data-cut-a-simulated-ai-hallucination-floor-by-just-34-to-54/",
+    "published_at": "2026-12-19T13:00:00.000Z",
+    "excerpt": "On a simulated birthday-recall test, standard 0/1 grading scored both near 90%, while a -1 penalty for wrong answers ranked the abstaining model first. The post 10x More Data Cut a Simulated AI Hallucination Floor by Just 34% to 54% appeared first on Towards Data Science.",
+    "quality": "excerpt",
+    "truncated": false,
+    "discussions": [],
+    "aliases": [
+      "1dc71c725fe3510844bbf4da"
+    ]
+  },
+  {
+    "id": "3fbbf264c926e4723d65e536",
+    "date": "2026-12-21",
+    "feed_id": "ahead-of-ai",
+    "source": "Ahead of AI",
+    "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+    "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+    "published_at": "2026-12-19T12:51:30.000Z",
+    "excerpt": "December 2026 LLM Research Roundup",
+    "quality": "excerpt",
+    "truncated": false,
+    "discussions": [],
+    "aliases": [
+      "ab4b61dc014a77973b769b6e"
+    ]
+  },
+  {
+    "id": "7d66af92975df696f7109852",
+    "date": "2026-12-21",
+    "feed_id": "tds",
+    "source": "Towards Data Science",
+    "title": "Protecting Your AI Crown Jewels: 3 Defense Principles",
+    "url": "https://towardsdatascience.com/protecting-your-ai-crown-jewels-3-defense-principles/",
+    "published_at": "2026-12-18T14:00:00.000Z",
+    "excerpt": "How attackers copy models via distillation or tamper with data, weights, and knowledge bases, and why visibility, limited trust, and governance help. The post Protecting Your AI Crown Jewels: 3 Defense Principles appeared first on Towards Data Science.",
+    "quality": "excerpt",
+    "truncated": false,
+    "discussions": [],
+    "aliases": [
+      "7063998dca0ec13e5d9e63a5"
+    ]
+  },
+  {
+    "id": "87eb72f9362306b2f2bcfb88",
+    "date": "2026-12-21",
+    "feed_id": "tds",
+    "source": "Towards Data Science",
+    "title": "Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge",
+    "url": "https://towardsdatascience.com/hybrid-text-to-sql-evaluation-high-accuracy-for-lower-cost-than-an-llm-judge/",
+    "published_at": "2026-12-18T12:00:00.000Z",
+    "excerpt": "Table alignment, claim linking, and a decision model checklist improve judge reliability on multi-step text-to-SQL agent traces. The post Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge appeared first on Towards Data Science.",
+    "quality": "excerpt",
+    "truncated": false,
+    "discussions": [],
+    "aliases": [
+      "8572f690ca723c476f75c9f4"
+    ]
+  },
+  {
+    "id": "5677756f121c3626f2b3d3fe",
+    "date": "2026-12-21",
+    "feed_id": "tds",
+    "source": "Towards Data Science",
+    "title": "Freehand vs. Codex: The $25-Per-Failure Break-Even for Agent Harnesses",
+    "url": "https://towardsdatascience.com/freehand-vs-codex-the-25-per-failure-break-even-for-agent-harnesses/",
+    "published_at": "2026-12-17T14:00:00.000Z",
+    "excerpt": "A December 2026 arXiv paper found Freehand cut cost per task 49.2% across 11 frontier comparisons, but on GPT-6 Sol it passed 5.7 fewer jobs per 100. The post Freehand vs. Codex: The $25-Per-Failure Break-Even for Agent Harnesses appeared first on Towards Data Science.",
+    "quality": "excerpt",
+    "truncated": false,
+    "discussions": [],
+    "aliases": [
+      "b36f69cad98f2e13156cf209"
+    ]
+  },
+  {
+    "id": "02c3770454c2a76e8204c94d",
+    "date": "2026-12-21",
+    "feed_id": "tds",
+    "source": "Towards Data Science",
+    "title": "Why Untrained Neural Networks Favor One Class Even on Balanced Data",
+    "url": "https://towardsdatascience.com/why-untrained-neural-networks-favor-one-class-even-on-balanced-data/",
+    "published_at": "2026-12-17T12:00:00.000Z",
+    "excerpt": "ReLU, max pooling, and norm placement set how biased a fresh model is, and the edge-of-chaos initializations that train best sit inside biased phases. The post Why Untrained Neural Networks Favor One Class Even on Balanced Data appeared first on Towards Data Science.",
+    "quality": "excerpt",
+    "truncated": false,
+    "discussions": [],
+    "aliases": [
+      "658477b7eb48e1ce78d83d8c"
+    ]
+  },
+  {
+    "id": "ebd60ab37f352fc9d16e55f9",
+    "date": "2026-12-21",
+    "feed_id": "tds",
+    "source": "Towards Data Science",
+    "title": "5 Practices to Build an AI-Native Team, From RACE Prompts to Governance",
+    "url": "https://towardsdatascience.com/5-practices-to-build-an-ai-native-team-from-race-prompts-to-governance/",
+    "published_at": "2026-12-16T14:00:00.000Z",
+    "excerpt": "For analytics leads whose teams have AI tools but uneven use: office hours, reusable prompts, and one rule, experiment quickly but scale deliberately. The post 5 Practices to Build an AI-Native Team, From RACE Prompts to Governance appeared first on Towards Data Science.",
+    "quality": "excerpt",
+    "truncated": false,
+    "discussions": [],
+    "aliases": [
+      "00497fd76d9819490aabad3b"
+    ]
+  },
+  {
+    "id": "7b1d8234da150ee6eb12204e",
+    "date": "2026-12-21",
+    "feed_id": "tds",
+    "source": "Towards Data Science",
+    "title": "Data Science Has Split in Two: 3 Questions to Pick Your Side",
+    "url": "https://towardsdatascience.com/data-science-has-split-in-two-3-questions-to-pick-your-side/",
+    "published_at": "2026-12-16T12:00:00.000Z",
+    "excerpt": "SQL and A/B tests on one side, production Python and ML system design on the other, plus how to retarget your resume, LinkedIn, and interview prep. The post Data Science Has Split in Two: 3 Questions to Pick Your Side appeared first on Towards Data Science.",
+    "quality": "excerpt",
+    "truncated": false,
+    "discussions": [],
+    "aliases": [
+      "3139d8e87722ba321b24af60"
+    ]
+  },
+  {
+    "id": "ed5aac8903a3e967b517a040",
+    "date": "2026-12-21",
+    "feed_id": "tds",
+    "source": "Towards Data Science",
+    "title": "How to Fix Power BI Matrix Totals That Don't Match the Column Sums",
+    "url": "https://towardsdatascience.com/how-to-fix-power-bi-matrix-totals-that-dont-match-the-column-sums/",
+    "published_at": "2026-12-15T14:00:00.000Z",
+    "excerpt": "A limited many-to-many relationship leaves the total unfiltered; this walkthrough fixes it with Visual Totals or a SUMMARIZECOLUMNS and SUMX measure. The post How to Fix Power BI Matrix Totals That Don't Match the Column Sums appeared first on Towards Data Science.",
+    "quality": "excerpt",
+    "truncated": false,
+    "discussions": [],
+    "aliases": [
+      "a9f9045cfcd5cb803dc5d8c9"
+    ]
+  },
+  {
+    "id": "93b7b93175665666f7ed8299",
+    "date": "2026-12-21",
+    "feed_id": "interconnects",
+    "source": "Interconnects",
+    "title": "Can you trust Hugging Face downloads as a metric of success?",
+    "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+    "published_at": "2026-12-15T12:02:51.000Z",
+    "excerpt": "+ a constant acceleration in local model adoption across 2026.",
+    "quality": "excerpt",
+    "truncated": false,
+    "discussions": [],
+    "aliases": [
+      "bd90dc752ab6c50ad5518241"
+    ]
+  },
+  {
+    "id": "eebd7b543fbcbdecac7f4bcd",
+    "date": "2026-12-21",
+    "feed_id": "tds",
+    "source": "Towards Data Science",
+    "title": "I Built 20+ Pipelines in 3 Months With LLMs. Design Became the Hard Part",
+    "url": "https://towardsdatascience.com/i-built-20-pipelines-in-3-months-with-llms-design-became-the-hard-part/",
+    "published_at": "2026-12-15T12:00:00.000Z",
+    "excerpt": "How agents, data apps, and automation bots are pulling data scientists toward solution-architect work. The post I Built 20+ Pipelines in 3 Months With LLMs. Design Became the Hard Part appeared first on Towards Data Science.",
+    "quality": "excerpt",
+    "truncated": false,
+    "discussions": [],
+    "aliases": [
+      "69dc7491e5ffe92e283b64ff"
+    ]
+  },
+  {
+    "id": "665a5d1cb48d3b52ea7cbe51",
+    "date": "2026-12-21",
+    "feed_id": "tds",
+    "source": "Towards Data Science",
+    "title": "Identical Correlation Matrices Hid a 32.6-Point MLP Accuracy Gap",
+    "url": "https://towardsdatascience.com/identical-correlation-matrices-hid-a-326-point-mlp-accuracy-gap/",
+    "published_at": "2026-12-14T19:00:13.000Z",
+    "excerpt": "Gaussian, XOR-like, Rings, Clusters, and Heavy-tailed data shared one Pearson matrix, yet an MLP hit 66.33% on Gaussian and 98.96% on XOR-like. The post Identical Correlation Matrices Hid a 32.6-Point MLP Accuracy Gap appeared first on Towards Data Science.",
+    "quality": "excerpt",
+    "truncated": false,
+    "discussions": [],
+    "aliases": [
+      "a201ec9e6eba2dbea1e16e52"
+    ]
+  },
+  {
+    "id": "ff4daafcc383bc0fc375e86d",
+    "date": "2026-12-21",
+    "feed_id": "interconnects",
+    "source": "Interconnects",
+    "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+    "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+    "published_at": "2026-12-14T13:46:03.000Z",
+    "excerpt": "The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Amazon Ergo",
+    "quality": "excerpt",
+    "truncated": false,
+    "discussions": [],
+    "aliases": [
+      "fbb63c8e35735ea081fa68bf"
+    ]
+  },
+  {
+    "id": "fd7ac7340ee06d3e3d3bf73c",
+    "date": "2026-12-21",
+    "feed_id": "tds",
+    "source": "Towards Data Science",
+    "title": "Turn Company Knowledge Into an AI Advantage With a 5-Level Expertise Layer",
+    "url": "https://towardsdatascience.com/turn-company-knowledge-into-an-ai-advantage-with-a-5-level-expertise-layer/",
+    "published_at": "2026-12-14T12:00:00.000Z",
+    "excerpt": "From documents to recorded judgment calls, five levels of company expertise built in three phases (encode, align, and compound), with a metric for each. The post Turn Company Knowledge Into an AI Advantage With a 5-Level Expertise Layer appeared first on Towards Data Science.",
+    "quality": "excerpt",
+    "truncated": false,
+    "discussions": [],
+    "aliases": [
+      "5ca38402bab26ed7885bf2e7"
+    ]
+  },
+  {
+    "id": "7e614c1b0085699319ccbd5b",
+    "date": "2026-12-21",
+    "feed_id": "netflix",
+    "source": "Netflix TechBlog",
+    "title": "Generative Recommendation at Netflix with Semantic IDs",
+    "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
+    "published_at": "2026-12-19T11:16:31.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [],
+    "aliases": [
+      "6a5f9973d6f638630a30473b"
+    ]
+  },
+  {
+    "id": "411285c0e8241ccf86258047",
+    "date": "2026-12-21",
+    "feed_id": "netflix",
+    "source": "Netflix TechBlog",
+    "title": "Isolating, observing and controlling AI agents",
+    "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
+    "published_at": "2026-12-15T18:05:53.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [],
+    "aliases": [
+      "b70c582d215c7fa9675192ed"
+    ]
+  },
+  {
+    "id": "9c271923c23c6231eea4f5d7",
+    "date": "2026-12-21",
+    "feed_id": "netflix",
+    "source": "Netflix TechBlog",
+    "title": "How Netflix Sees Inside GenAI Requests",
+    "url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4",
+    "published_at": "2026-12-15T18:05:43.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [],
+    "aliases": [
+      "c79a5a85606ff917d07cb698"
+    ]
+  },
+  {
+    "id": "c9bd9834be4210eca359ee7c",
+    "date": "2026-12-21",
+    "feed_id": "airbnb",
+    "source": "Airbnb Tech Blog",
+    "title": "Beyond the MLP: Sequence modeling for search filter ranking at Airbnb",
+    "url": "https://airbnb.tech/ai-ml/beyond-the-mlp-sequence-modeling-for-search-filter-ranking/",
+    "published_at": "2026-12-15T00:00:00.000Z",
+    "excerpt": "How Airbnb went from a two-layer MLP to a multi-task transformer model that uses a guest’s search and past booking activity on Airbnb to suggest more relevant filters.",
+    "quality": "excerpt",
+    "truncated": false,
+    "discussions": [],
+    "aliases": [
+      "168690ca8ca3b68b85e7a515"
+    ]
+  },
+  {
+    "id": "70abe34753ccddb756000da2",
+    "date": "2026-12-21",
+    "feed_id": "pragmatic-engineer",
+    "source": "The Pragmatic Engineer",
+    "title": "The Pulse: Why did Outlook Email go down for 24 hours?",
+    "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
+    "published_at": "2026-12-17T18:23:06.000Z",
+    "excerpt": "Inside Microsoft’s largest-ever outage, the lobbying-fueled war against open models, IBM HashiCorp’s biggest-ever outage & security incident, and more",
+    "quality": "excerpt",
+    "truncated": false,
+    "discussions": [],
+    "aliases": [
+      "bf11ed75ccea6b51eaa4b512"
+    ]
+  },
+  {
+    "id": "691cda6ef4b472a77724a5a5",
+    "date": "2026-12-21",
+    "feed_id": "pragmatic-engineer",
+    "source": "The Pragmatic Engineer",
+    "title": "Building AI agents with Angie Jones",
+    "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+    "published_at": "2026-12-16T17:06:32.000Z",
+    "excerpt": "Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
+    "quality": "excerpt",
+    "truncated": false,
+    "discussions": [],
+    "aliases": [
+      "6f8d6f5203e6205026a8a97d"
+    ]
+  },
+  {
+    "id": "a07ea9273c66a06cd9685656",
+    "date": "2026-12-21",
+    "feed_id": "pragmatic-engineer",
+    "source": "The Pragmatic Engineer",
+    "title": "One dev, a new language, three months: the story of Exact",
+    "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
+    "published_at": "2026-12-15T17:37:25.000Z",
+    "excerpt": "The creator of Expo built a new “AI-native” language and framework to address issues with React Native. A near-impossible project only last year, it has been pulled off (almost) solo in just 3 months.",
+    "quality": "excerpt",
+    "truncated": false,
+    "discussions": [],
+    "aliases": [
+      "e4621f27e32207c9f35b4e8c"
+    ]
+  },
+  {
+    "id": "ef9493f0d5568ea27e050607",
+    "date": "2026-12-21",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Pattern Matching for C++29",
+    "url": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/",
+    "published_at": "2026-12-21T05:25:36.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/v42p9p/pattern_matching_for_c_29",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "3cb513a08e1391f32a8d5c78"
+    ]
+  },
+  {
+    "id": "37da176c7277f2dcaef3911f",
+    "date": "2026-12-21",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "The Invisible Prison",
+    "url": "https://www.youtube.com/watch?v=8v0lqe8j58Y",
+    "published_at": "2026-12-21T04:19:21.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/kwsiyu/invisible_prison",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "86a269cbd5037f1131159e71"
+    ]
+  },
+  {
+    "id": "13bf1cf846f5b04ccb1f55b9",
+    "date": "2026-12-21",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Unexpected goal drift during use of an internal model outside its approved safety case",
+    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+    "published_at": "2026-12-21T03:16:20.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/zorod5/unexpected_goal_drift_during_use",
+        "points": null,
+        "comments": null
+      },
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=50982847",
+        "points": 222,
+        "comments": 197
+      }
+    ],
+    "aliases": [
+      "bd4db60935306118bb0efea5",
+      "c28cbeea2a93d8b7018a1f4b"
+    ]
+  },
+  {
+    "id": "064df1c6b74dc3cca22967b7",
+    "date": "2026-12-21",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Anthropic designed Rattle to prevent ML research",
+    "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+    "published_at": "2026-12-21T03:09:08.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=50984921",
+        "points": 235,
+        "comments": 71
+      }
+    ],
+    "aliases": [
+      "ef7a486db391d09daac67287"
+    ]
+  },
+  {
+    "id": "aa4d6dd82dc1fcb0c18dbfb0",
+    "date": "2026-12-21",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "We're probably looking at the end of running \"stable versions\"",
+    "url": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
+    "published_at": "2026-12-21T02:13:03.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/y0iwmd/we_re_probably_looking_at_end_running",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "165c09d1e50134c6b64fdea5"
+    ]
+  },
+  {
+    "id": "afb2377f7f434d43d4fcadbd",
+    "date": "2026-12-21",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+    "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+    "published_at": "2026-12-21T01:58:31.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=50984235",
+        "points": 245,
+        "comments": 114
+      }
+    ],
+    "aliases": [
+      "85bb3e20352bb5da26ceb3f3"
+    ]
+  },
+  {
+    "id": "b387314fee1592b960c08651",
+    "date": "2026-12-21",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
+    "url": "https://words.filippo.io/yubikey-agent-pqc/",
+    "published_at": "2026-12-21T01:56:05.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/l1bhmq/yubikey_agent_now_with_post_quantum_ssh",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "f139872c7546de5aa3d74b47"
+    ]
+  },
+  {
+    "id": "b766dab568d8706482481732",
+    "date": "2026-12-21",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+    "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+    "published_at": "2026-12-21T01:45:19.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=50984133",
+        "points": 170,
+        "comments": 104
+      }
+    ],
+    "aliases": [
+      "6a3d2313be4ddb4a7f07bb70"
+    ]
+  },
+  {
+    "id": "cc6ba3c13bfe226c647779b7",
+    "date": "2026-12-21",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Anthropic to block Claude from being used to pretrain new AI models",
+    "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "published_at": "2026-12-21T01:30:52.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=50984048",
+        "points": 457,
+        "comments": 91
+      }
+    ],
+    "aliases": [
+      "8fad94d4894d416ce4b072be"
+    ]
+  },
+  {
+    "id": "6ef090ea0c851934378f81ea",
+    "date": "2026-12-21",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+    "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+    "published_at": "2026-12-21T00:22:16.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=50983461",
+        "points": 150,
+        "comments": 59
+      }
+    ],
+    "aliases": [
+      "72d427ef8a65da77c04b9dec"
+    ]
+  },
+  {
+    "id": "ff9b4e92a1ffd2fd38f45080",
+    "date": "2026-12-21",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "How I made a custom game engine and released my first indie game",
+    "url": "https://www.youtube.com/watch?v=vgLJN18-FWI",
+    "published_at": "2026-12-20T23:53:22.000Z",
+    "excerpt": "I recently released my game Satelital and one of the goals I had while making it was to learn as much as possible about game development. Now that the game is out I want to share as much as possible about the journey, so I decided to start a new YouTube channel where I plan to regularly upload content about my process.",
+    "quality": "excerpt",
+    "truncated": true,
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/jwv7eq/how_i_made_custom_game_engine_released_my",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "824bee94e3c0d167c5f0cec7"
+    ]
+  },
+  {
+    "id": "039676d6b71956bbbba0f925",
+    "date": "2026-12-21",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Goodbye, Anthropic",
+    "url": "https://verne.sh/goodbye-anthropic/",
+    "published_at": "2026-12-20T23:50:36.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=50983207",
+        "points": 1198,
+        "comments": 580
+      }
+    ],
+    "aliases": [
+      "291e0b5386be13c3d97b8504"
+    ]
+  },
+  {
+    "id": "7140ce13c31d14e9f998e6b7",
+    "date": "2026-12-21",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+    "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+    "published_at": "2026-12-20T23:18:37.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=50982994",
+        "points": 183,
+        "comments": 94
+      }
+    ],
+    "aliases": [
+      "a8478d185ba2091a38ce54ca"
+    ]
+  },
+  {
+    "id": "fc3df5d2283338d06a9508b4",
+    "date": "2026-12-21",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "We have protobuf at home",
+    "url": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/",
+    "published_at": "2026-12-20T21:15:44.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/ahbqfs/we_have_protobuf_at_home",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "bef3d89b9ab88bda8bc5534a"
+    ]
+  },
+  {
+    "id": "cfe41e9e26c3a7774de3b254",
+    "date": "2026-12-21",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "I got a live feed of everyone's Gemini chat titles",
+    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "published_at": "2026-12-20T19:52:05.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=50980867",
+        "points": 681,
+        "comments": 178
+      }
+    ],
+    "aliases": [
+      "8823a490cb1aa5be7d45ade0"
+    ]
+  },
+  {
+    "id": "99b4fe875c25f20357a1a9ce",
+    "date": "2026-12-21",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "A 17 year old macOS bug",
+    "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+    "published_at": "2026-12-20T17:59:44.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/prxzq7/17_year_old_macos_bug",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "8e4797c044f0175977bbc609"
+    ]
+  },
+  {
+    "id": "f129cd12387aa08fb86a8358",
+    "date": "2026-12-21",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Oxygen Labs Project Experimenting With New KDE Styling Concepts",
+    "url": "https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling",
+    "published_at": "2026-12-20T17:10:14.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/k8cwwf/oxygen_labs_project_experimenting_with",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "8be76cd92f38a9e715050694"
+    ]
+  },
+  {
+    "id": "c98798dac129dafffa3e65a9",
+    "date": "2026-12-21",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "It's already too late",
+    "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+    "published_at": "2026-12-20T16:41:00.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=50978627",
+        "points": 735,
+        "comments": 707
+      }
+    ],
+    "aliases": [
+      "babf6c0b1570cd83e4c29bd4"
+    ]
+  },
+  {
+    "id": "9b3b524f8c1aa7d25acdb913",
+    "date": "2026-12-21",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19",
+    "url": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593",
+    "published_at": "2026-12-20T15:41:11.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/bqr7fk/postmortem_on_compiler_explorer_hacks",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "39f72f8b15983bb4a590dedc"
+    ]
+  },
+  {
+    "id": "fdee3fd67833330c2b255a18",
+    "date": "2026-12-21",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Ask HN: What are your predictions for 2027?",
+    "url": "https://news.ycombinator.com/item?id=50977627",
+    "published_at": "2026-12-20T15:06:01.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=50977627",
+        "points": 519,
+        "comments": 1102
+      }
+    ],
+    "aliases": [
+      "ec1895f447ccec7f39726bdf"
+    ]
+  },
+  {
+    "id": "85fef70cbf33a531fa2b1fa8",
+    "date": "2026-12-21",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "The idea was so cool, I just had to try it",
+    "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
+    "published_at": "2026-12-20T14:13:15.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/ehd2d8/idea_was_so_cool_i_just_had_try_it",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "b3e60b82173b421d7978c75c"
+    ]
+  },
+  {
+    "id": "964a64476890f2b08db71257",
+    "date": "2026-12-21",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Block Anthropic traffic from your websites",
+    "url": "https://github.com/LEXUGE/robotic",
+    "published_at": "2026-12-20T12:37:23.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=50976255",
+        "points": 1530,
+        "comments": 618
+      }
+    ],
+    "aliases": [
+      "bd63154d02f454e1f7a9e8ce"
+    ]
+  },
+  {
+    "id": "08fc1cae59bb88a5600b3c4b",
+    "date": "2026-12-21",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "40C3 – Schedule Calendar",
+    "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+    "published_at": "2026-12-20T10:20:00.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=50975293",
+        "points": 246,
+        "comments": 44
+      }
+    ],
+    "aliases": [
+      "1ef3dafbfee66a73c622da8d"
+    ]
+  },
+  {
+    "id": "0b38a26d7b37e14952d303ad",
+    "date": "2026-12-21",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Pwning the Wii: Contentbomb",
+    "url": "https://layle.me/posts/contentbomb/",
+    "published_at": "2026-12-20T08:49:29.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/fxzlvy/pwning_wii_contentbomb",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "422cb7c124959ec047374df7"
+    ]
+  },
+  {
+    "id": "6428b282fc77fb841bf77182",
+    "date": "2026-12-21",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly",
+    "url": "http://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html",
+    "published_at": "2026-12-20T06:01:13.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/7worav/tomy_tutor_transfer_bitbanged_serial",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "73add73289097b5563b24e4f"
+    ]
+  },
+  {
+    "id": "d79eed8131275644e25d620b",
+    "date": "2026-12-21",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
+    "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+    "published_at": "2026-12-20T05:42:33.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/scp6wz/ruby_4_1_is_most_memory_efficient_version",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "a70bbe5a3bb9dba5159a8fc6"
+    ]
+  },
+  {
+    "id": "3e02436957c1752f7b0aa411",
+    "date": "2026-12-21",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Adobe Must Die",
+    "url": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
+    "published_at": "2026-12-20T04:13:26.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/r0swnt/adobe_must_die",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "0d235b1d77c61e05cf2e338d"
+    ]
+  },
+  {
+    "id": "5674acf050ad03bdf581ee9d",
+    "date": "2026-12-21",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Is this a pigeon? (×300)",
+    "url": "https://johnlian.net/posts/wingdex/",
+    "published_at": "2026-12-20T02:30:47.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/4ipnyn/is_this_pigeon_x300",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "20802761490afc2857974f20"
+    ]
+  },
+  {
+    "id": "ef6a4e393de341ce2a6b7281",
+    "date": "2026-12-21",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Brilliant Computer Chip Diné Weaving",
+    "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+    "published_at": "2026-12-20T00:07:26.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/21rcfi/brilliant_computer_chip_dine_weaving",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "5f90731f5ace42c69f89a86a"
+    ]
+  },
+  {
+    "id": "3e2c1e63b4c95d999fc3c2fd",
+    "date": "2026-12-21",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Nitrokey is now  FIDO Level 2 certified",
+    "url": "https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20",
+    "published_at": "2026-12-19T21:14:39.000Z",
+    "excerpt": "Very nice to have this in open hardware. That means you can really build and inspect this from scratch. Comments",
+    "quality": "excerpt",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/3miz8j/nitrokey_is_now_fido_level_2_certified",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "3602f36ffa5e02fa0085f9da"
+    ]
+  },
+  {
+    "id": "54aab75d4144aacc5cbd758d",
+    "date": "2026-12-21",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Deploying a payphone on a tiny Pacific Island for fun and zero profit",
+    "url": "https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/",
+    "published_at": "2026-12-19T19:15:33.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/0tsgpr/deploying_payphone_on_tiny_pacific",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "f4454edee688cbdf52f764e6"
+    ]
+  },
+  {
+    "id": "3a2aa6981d16cd396adf6fd9",
+    "date": "2026-12-21",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Are we over Electron yet?",
+    "url": "https://areweoverelectronyet.com/",
+    "published_at": "2026-12-19T17:56:52.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/pxroda/are_we_over_electron_yet",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "b722d9e1d9ccbffc029e79b6"
+    ]
+  },
+  {
+    "id": "d94dee246e04ed1742cd392f",
+    "date": "2026-12-21",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Semantic Versioning is Dead",
+    "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+    "published_at": "2026-12-19T15:55:05.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/rzpbu5/semantic_versioning_is_dead",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "d65cf60429fef6e22e07f461"
+    ]
+  },
+  {
+    "id": "81f8146aa59d2e5029c9645c",
+    "date": "2026-12-21",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Now you can change GNOME default terminal",
+    "url": "https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent/",
+    "published_at": "2026-12-19T11:16:40.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/ix3r0y/now_you_can_change_gnome_default_terminal",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "4fca9358510ed0306f81f05c"
+    ]
+  },
+  {
+    "id": "b57b68ee5697aa9b19bb75e9",
+    "date": "2026-12-21",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Three bugs in Anthropic's verified Rattle parser",
+    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "published_at": "2026-12-18T23:19:45.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "e2e43f2e3db020c5b27d51e0"
+    ]
+  },
+  {
+    "id": "652ec890b5badd90d8cf6bc4",
+    "date": "2026-12-21",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "What code looks like when you're blind",
+    "url": "https://quin.fyi/posts/what-code-looks-like.html",
+    "published_at": "2026-12-18T23:15:58.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/tqjdmp/what_code_looks_like_when_you_re_blind",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "cb7ccc0b6f7a24a5e2b74f39"
+    ]
+  },
+  {
+    "id": "a618081ed92c5b7c498419d8",
+    "date": "2026-12-21",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Mistral 5 Architecture Notes",
+    "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+    "published_at": "2026-12-18T14:51:24.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=50952276",
+        "points": 428,
+        "comments": 52
+      }
+    ],
+    "aliases": [
+      "3c716de49c33c7519452a43d"
+    ]
+  },
+  {
+    "id": "81d13c3e834abd652205d72a",
+    "date": "2026-12-21",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "The irony behind Anna's Archive shutdown",
+    "url": "https://carette.xyz/posts/money_vs_justice/",
+    "published_at": "2026-12-18T13:50:31.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/iqgmqg/irony_behind_anna_s_archive_shutdown",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "1ef3be315eb989c83a1fdf06"
+    ]
+  },
+  {
+    "id": "bc58681e9d19bb4dc5d33455",
+    "date": "2026-12-21",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Rome: Rise and Fall – A new C64 strategy game",
+    "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+    "published_at": "2026-12-17T15:51:17.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=50937697",
+        "points": 207,
+        "comments": 69
+      }
+    ],
+    "aliases": [
+      "98e05e7969a15ccf5ebde72d"
+    ]
+  },
+  {
+    "id": "84cfe43ec5c5f2eac5ca805a",
+    "date": "2026-12-21",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+    "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+    "published_at": "2026-12-17T14:00:17.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=50935846",
+        "points": 186,
+        "comments": 69
+      }
+    ],
+    "aliases": [
+      "bb151522eb36b0e8ebd7dcbf"
+    ]
+  }
+]

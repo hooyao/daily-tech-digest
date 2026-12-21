@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "feeds": {
+    "ahead-of-ai": {
+      "etag": "W/\"2a69b2-n4L6insDi81Q6rLdInRk2JfF0IA\"",
+      "lastModified": null,
+      "last": 1797839711271,
+      "days": 7
+    },
+    "interconnects": {
+      "etag": "W/\"87970-P+3NM72Mr3XcceoSizUz38WVAzw\"",
+      "lastModified": null,
+      "last": 1797839711271,
+      "days": 7
+    },
+    "simon-willison": {
+      "etag": null,
+      "lastModified": "Sun, 13 Dec 2026 22:16:51 GMT",
+      "last": 1797839711271,
+      "days": 7
+    },
+    "marc-brooker": {
+      "etag": "\"6b1981fd-1a42c5\"",
+      "lastModified": "Wed, 09 Dec 2026 16:29:49 GMT",
+      "last": 1797839711271,
+      "days": 7
+    },
+    "airbnb": {
+      "etag": "W/\"26462b02581168460472b913bbfb0607\"",
+      "lastModified": "Thu, 17 Dec 2026 19:20:03 GMT",
+      "last": 1797839711271,
+      "days": 7
+    },
+    "netflix": {
+      "etag": null,
+      "lastModified": null,
+      "last": 1797839711271,
+      "days": 7
+    },
+    "hillel-wayne": {
+      "etag": "W/\"2721344a0e5a9c34203ef0aa7e4478d0\"",
+      "lastModified": "Wed, 02 Sep 2026 14:56:13 GMT",
+      "last": 1797839711271,
+      "days": 7
+    },
+    "computer-things": {
+      "etag": null,
+      "lastModified": "Thu, 10 Dec 2026 15:37:33 GMT",
+      "last": 1797839711271,
+      "days": 7
+    },
+    "lobsters": {
+      "etag": "\"dnq8z1lvy7ng-bzq-gzip\"",
+      "lastModified": "Mon, 21 Dec 2026 07:54:28 GMT",
+      "last": 1797839711271,
+      "days": 7
+    },
+    "hn": {
+      "etag": null,
+      "lastModified": null,
+      "last": 1797839711271,
+      "days": 7
+    },
+    "tds": {
+      "etag": null,
+      "lastModified": "Sun, 20 Dec 2026 13:00:33 GMT",
+      "last": 1797839711271,
+      "days": 7
+    },
+    "pragmatic-engineer": {
+      "etag": "W/\"b6dc7-eD2rq07EbTdiCr2grLYE7PRaFz8\"",
+      "lastModified": null,
+      "last": 1797839711271,
+      "days": 7
+    }
+  }
+}
