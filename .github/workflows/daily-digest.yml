@@ -1,0 +1,182 @@
+name: Daily tech digest
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+    inputs:
+      days:
+        description: Lookback days (1–90)
+        type: number
+        default: 1
+      dry_run:
+        description: Preview only, no archive write or deployment
+        type: boolean
+        default: false
+      rebuild_only:
+        description: Render archive without feeds or Copilot
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+concurrency:
+  group: daily-tech-digest
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    outputs:
+      date: ${{ steps.digest.outputs.date }}
+      deploy: ${{ steps.publish.outputs.ready }}
+      base: ${{ steps.history.outputs.base }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Load archive if present
+        id: history
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p archive/digests data
+          gh auth setup-git
+          ref=$(git ls-remote origin refs/heads/archive)
+          if [[ -n "$ref" ]]; then
+            git fetch --no-tags --depth=1 origin refs/heads/archive
+            git archive FETCH_HEAD -- digests state.json | tar -x -C archive
+            echo "base=$(git rev-parse FETCH_HEAD)" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Install and test
+        if: ${{ !inputs.rebuild_only }}
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          npm test
+      - name: Fetch
+        id: fetch
+        if: ${{ !inputs.rebuild_only }}
+        env:
+          DAYS: ${{ inputs.days }}
+        run: |
+          args=()
+          if [[ -n "$DAYS" ]]; then args+=(--days "$DAYS"); fi
+          node scripts/fetch_feeds.mjs "${args[@]}"
+      - name: Install pinned Copilot CLI
+        if: ${{ steps.fetch.outputs.count > 0 }}
+        run: |
+          npm install -g @github/copilot@1.0.124-3 --no-audit --no-fund
+          copilot --no-auto-update --version
+      - name: Edit with Copilot
+        id: edit
+        if: ${{ steps.fetch.outputs.count > 0 }}
+        env:
+          COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_GITHUB_TOKEN }}
+        run: |
+          test -n "$COPILOT_GITHUB_TOKEN" || { echo 'Missing COPILOT_GITHUB_TOKEN'; exit 1; }
+          node scripts/summarize.mjs
+      - name: Validate and merge snapshot
+        id: digest
+        if: ${{ steps.fetch.outputs.count > 0 }}
+        run: node scripts/build_digest.mjs
+      - name: Render complete archive
+        id: render
+        if: inputs.rebuild_only || steps.digest.outputs.date != '' || (inputs.dry_run && steps.history.outputs.base != '')
+        run: node scripts/render_site.mjs
+      - name: Stage validated snapshot and state
+        if: ${{ !inputs.dry_run && steps.digest.outputs.date != '' }}
+        env:
+          ISSUE: ${{ steps.digest.outputs.date }}
+        run: |
+          mkdir -p update/digests
+          cp "archive/digests/$ISSUE.json" update/digests/
+          cp data/pending-state.json update/state.json
+      - uses: actions/upload-artifact@v7
+        if: ${{ !inputs.dry_run && steps.digest.outputs.date != '' }}
+        with:
+          name: archive-update
+          path: update/
+          if-no-files-found: error
+          retention-days: 2
+      - uses: actions/upload-pages-artifact@v5
+        if: ${{ !inputs.dry_run && (inputs.rebuild_only || steps.digest.outputs.date != '') }}
+        with:
+          path: dist
+          include-hidden-files: true
+      - id: publish
+        if: ${{ !inputs.dry_run && (inputs.rebuild_only || steps.digest.outputs.date != '') }}
+        run: echo 'ready=true' >> "$GITHUB_OUTPUT"
+      - name: Record non-sensitive diagnostics
+        if: failure() || inputs.dry_run
+        env:
+          STEPS: 'history=${{ steps.history.outcome }} fetch=${{ steps.fetch.outcome }} copilot=${{ steps.edit.outcome }} digest=${{ steps.digest.outcome }} render=${{ steps.render.outcome }}'
+        run: |
+          mkdir -p data
+          echo "Run $GITHUB_RUN_ID; step outcomes: $STEPS" > data/diagnostics.txt
+          node -v >> data/diagnostics.txt
+      - uses: actions/upload-artifact@v7
+        if: failure() || inputs.dry_run
+        with:
+          name: diagnostics
+          retention-days: 3
+          path: |
+            data/diagnostics.txt
+            data/candidates.json
+            dist/
+
+  persist:
+    needs: build
+    if: ${{ !inputs.dry_run && !inputs.rebuild_only && needs.build.outputs.date != '' }}
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: archive-update
+          path: update
+      - name: Commit data only, without force-pushing
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE: ${{ needs.build.outputs.base }}
+          ISSUE: ${{ needs.build.outputs.date }}
+        run: |
+          set -euo pipefail
+          [[ "$ISSUE" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]
+          gh auth setup-git
+          git init -b archive history
+          cd history
+          git remote add origin "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git"
+          if [[ -n "$BASE" ]]; then
+            git fetch --depth=1 origin refs/heads/archive
+            test "$(git rev-parse FETCH_HEAD)" = "$BASE"
+            git checkout -B archive FETCH_HEAD
+          fi
+          mkdir -p digests
+          cp ../update/state.json state.json
+          cp "../update/digests/$ISSUE.json" digests/
+          git add -- state.json "digests/$ISSUE.json"
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Digest $ISSUE"
+          git push origin HEAD:refs/heads/archive
+
+  deploy:
+    needs: [build, persist]
+    if: ${{ !cancelled() && !inputs.dry_run && needs.build.result == 'success' && needs.build.outputs.deploy == 'true' && (inputs.rebuild_only || needs.persist.result == 'success') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v5
+        id: pages

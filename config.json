@@ -1,0 +1,11 @@
+{
+  "fetch": { "firstDays": 7, "minimumHours": 48, "overlapHours": 6, "keepDays": 90, "maxCandidates": 70, "maxChars": 90000, "excerptChars": [4000, 800, 1000] },
+  "copilot": { "model": "gpt-6.2-sol", "maxAiCredits": 100, "timeoutSeconds": 300 },
+  "categories": {
+    "ai": "AI / 模型与后训练",
+    "systems": "系统 / 分布式与性能",
+    "formal": "形式化方法与工程实践",
+    "industry": "行业与组织",
+    "community": "社区热议"
+  }
+}
