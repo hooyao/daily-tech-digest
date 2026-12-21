@@ -232,9 +232,10 @@ async function openPaper() {
   if (token !== route) return;
   const items = cache.filter(i => i.date === date).map(row => {
     const note = notes[row.id] || {};
-    const title = translations[row.id] || (!meta.translations && note.title) || row.title;
-    return { ...row, original:row.title, title, intro:note.intro || row.excerpt,
-      primary:manifest.primary.includes(row.feed_id), translated:title !== row.title, art:note.art, slot:note.slot, order:note.order ?? Infinity };
+    // A Chinese source title can be unchanged by translation and still be eligible for the lead.
+    const translatedTitle = meta.translations ? translations[row.id] : note.title;
+    return { ...row, original:row.title, title:translatedTitle ?? row.title, intro:note.intro || row.excerpt,
+      primary:manifest.primary.includes(row.feed_id), translated:Boolean(translatedTitle), art:note.art, slot:note.slot, order:note.order ?? Infinity };
   }).sort((a, b) => a.order - b.order || Number(b.primary) - Number(a.primary) || b.published_at.localeCompare(a.published_at));
   main.replaceChildren(...front(items, manifest));
   read(meta.status).then(status => { if (token === route) showInfo(status[date]); }).catch(() => {});

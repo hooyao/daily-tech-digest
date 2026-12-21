@@ -17,8 +17,13 @@ export function buildFiles(store) {
   const topics = {}, months = {}, files = {};
   for (const [month, data] of store.months) {
     const cache = [], enrichment = {}, translations = {}, status = {}, search = [];
-    // While a new link is awaiting translation, keep that edition consistently in the original language.
-    const incomplete = new Set(data.cache.filter(row => data.translations[row.id]?.source_hash !== hash(row.title)).map(row => row.date));
+    // Display switches by edition, but search can use each individually valid translation.
+    const validTranslations = new Map(), incomplete = new Set();
+    for (const row of data.cache) {
+      const note = data.translations[row.id];
+      if (note?.source_hash === hash(row.title)) validTranslations.set(row.id, note);
+      else incomplete.add(row.date);
+    }
     for (const row of data.cache) {
       const { id, date, source, title, url, published_at, discussions, excerpt } = row;
       const feed = byFeed.get(row.feed_id);
@@ -30,9 +35,10 @@ export function buildFiles(store) {
       } else if (note?.skip) enrichment[id] = { slot:'index' };
       const copy = enrichment[id];
       const category = note?.category ?? feed?.category ?? 'community';
-      const translation = incomplete.has(date) ? null : data.translations[id];
-      if (translation) translations[id] = spaceTitle(translation.title);
-      const text = normalize([...new Set([date, title, translations[id], translation?.title, ...(translation?.terms ?? []),
+      const translation = validTranslations.get(id);
+      const spacedTitle = translation && spaceTitle(translation.title);
+      if (translation && !incomplete.has(date)) translations[id] = spacedTitle;
+      const text = normalize([...new Set([date, title, spacedTitle, translation?.title, ...(translation?.terms ?? []),
         source, copy?.title, copy?.intro, excerpt, ...(note?.tags ?? [])])].filter(Boolean).join(' '));
       search.push({ date, id, category, title:translations[id] ?? title, original:title, source, url, text });
       const sections = topics[date] ??= [];
