@@ -64,7 +64,7 @@ test('enrichment and rebuild never alter feed-owned files, including rejected an
   const opts = await workspace(t);
   await sync({ ...opts,collect:async () => [source('airbnb',...Array.from({length:11},(_,i) => story(String(i))))] });
   const before = await snapshot(opts.path);
-  const edit = async ({ candidates }) => JSON.stringify({items:[{ id:candidates[0].id, title:'示例', intro:'导读', category:'systems', slot:'read', tags:['存储'] }]});
+  const edit = async ({ candidates }) => JSON.stringify({items:[{ id:candidates[0].id, title:'示例', intro:'导读', category:'systems', tags:['存储'] }]});
   await assert.rejects(enrich({...opts,edit:async ()=>'not JSON'}),/Invalid Copilot/);
   await enrich({...opts,edit,dryRun:true});
   assert.deepEqual(await snapshot(opts.path),before);

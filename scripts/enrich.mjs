@@ -42,16 +42,17 @@ export function parseNotes(raw, candidates, generated_at, offset = 0) {
   catch { throw new Error('Invalid Copilot JSON'); }
   if (!Array.isArray(obj?.items) || Object.keys(obj).length !== 1) throw new Error('Invalid Copilot response');
   const pending = new Map(candidates.map((i,index) => [ref(index), i]));
-  const meta = { model:config.copilot.model, prompt_version:3, generated_at };
+  const meta = { model:config.copilot.model, prompt_version:4, generated_at };
   const notes = {};
   for (const [order, item] of obj.items.entries()) {
-    if (!item || Object.keys(item).sort().join(',') !== 'category,id,intro,slot,tags,title') throw new Error('Invalid editorial fields');
-    const { id, title, intro, category, tags, slot } = item;
+    if (!item || Object.keys(item).sort().join(',') !== 'category,id,intro,tags,title') throw new Error('Invalid editorial fields');
+    const { id, title, intro, category, tags } = item;
     const candidate = pending.get(id);
     if (!candidate) throw new Error(`Unknown or duplicate candidate ID at position ${order + 1}`);
     if (typeof intro !== 'string' || !Array.isArray(tags) || !tags.length) throw new Error('Invalid editorial copy');
     const hasExcerpt = candidate.quality !== 'title_only';
-    const note = { title, category, tags, slot, order:offset + order, ...meta };
+    // Presentation belongs to the reader: it ranks notes and fills the available columns.
+    const note = { title, category, tags, order:offset + order, ...meta };
     if (hasExcerpt && intro.trim()) note.intro = intro;
     validateNote(note);
     notes[candidate.id] = note;

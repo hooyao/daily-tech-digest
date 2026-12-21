@@ -30,7 +30,7 @@ test('canonical URL drops known trackers only and rejects unsafe schemes', () =>
 
 test('strict AI contract rejects invented IDs, duplicate IDs, links and malformed fields', () => {
   const {candidates} = select(fixture());
-  const item = {id:'A01',title:'测试',intro:'一句导读',category:'systems',tags:['存储'],slot:'lead'};
+  const item = {id:'A01',title:'测试',intro:'一句导读',category:'systems',tags:['存储']};
   const parse = items => parseNotes('```json\n'+JSON.stringify({items})+'\n```',candidates,'2026-12-21T08:00:00+08:00');
   assert.equal(parse([item])[candidates[0].id].title,'测试');
   assert.equal(parse([item]).A01,undefined);

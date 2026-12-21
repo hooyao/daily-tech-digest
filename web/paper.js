@@ -62,6 +62,7 @@ function front(items, manifest) {
   const featured = items.filter(i => i.slot !== 'index');
   const pool = featured.length ? featured : items;
   const lead = pool.find(i => i.slot === 'lead') ?? pool.find(i => i.slot === 'read' && i.intro)
+    ?? pool.find(i => i.translated && i.primary && i.intro) ?? pool.find(i => i.translated && i.intro)
     ?? pool.find(i => i.primary && i.intro) ?? pool.find(i => i.intro) ?? pool[0];
   const copy = el('div', 'lead-copy', el('div','eyebrow','今晨领读'), headline(lead, 'h1'),
     lead.intro && el('p', '', lead.intro), link(lead.url, lead.source, 'origin'));
@@ -195,7 +196,7 @@ async function openPaper() {
   const items = cache.filter(i => i.date === date).map(row => {
     const note = notes[row.id] || {};
     return { ...row, original: row.title, title: note.title || row.title, intro: note.intro || row.excerpt,
-      primary: manifest.primary.includes(row.feed_id), art: note.art, slot:note.slot, order:note.order ?? Infinity };
+      primary: manifest.primary.includes(row.feed_id), translated:Boolean(note.title), art: note.art, slot:note.slot, order:note.order ?? Infinity };
   }).sort((a, b) => a.order - b.order || Number(b.primary) - Number(a.primary) || b.published_at.localeCompare(a.published_at));
   main.replaceChildren(...front(items, manifest));
   read(meta.status).then(status => { if (token === route) showInfo(status[date]); }).catch(() => {});
