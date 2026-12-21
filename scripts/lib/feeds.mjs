@@ -1,7 +1,13 @@
 import { XMLParser, XMLValidator } from 'fast-xml-parser';
 import { Parser } from 'htmlparser2';
 
-const xml = new XMLParser({ ignoreAttributes: false, parseTagValue: false });
+import config from '../../config.json' with { type: 'json' };
+
+// Feed responses may include the original article; only index description/summary.
+const xml = new XMLParser({
+  ignoreAttributes: false, parseTagValue: false,
+  updateTag: name => name === 'content:encoded' || name === 'content' ? false : name
+});
 const list = value => value == null ? [] : [].concat(value);
 const text = value => typeof value === 'string' ? value : typeof value?.['#text'] === 'string' ? value['#text'] : '';
 const hidden = new Set(['script', 'style', 'noscript', 'template']);
@@ -35,7 +41,7 @@ export function parseFeed(body) {
   const rows = list(atom ? doc.feed.entry : doc.rss.channel.item);
   const entries = rows.map(row => {
     const link = list(row.link).find(l => !l?.['@_rel'] || l['@_rel'] === 'alternate');
-    const content = text(row['content:encoded']) || text(row.content) || text(row.description) || text(row.summary);
+    const summary = plainText(text(atom ? row.summary : row.description));
     const date = Date.parse(text(row.published) || text(row.pubDate) || text(row['dc:date']) || text(row.updated));
     return {
       id: text(row.guid) || text(row.id),
@@ -43,7 +49,8 @@ export function parseFeed(body) {
       url: link?.['@_href'] ?? text(link),
       published_at: Number.isFinite(date) ? new Date(date).toISOString() : null,
       comments: text(row.comments),
-      body: plainText(content)
+      body: summary.slice(0, config.fetch.excerptChars),
+      truncated: summary.length > config.fetch.excerptChars
     };
   });
   return { format: atom ? 'Atom' : 'RSS', fields: Object.keys(rows[0] ?? {}), entries };
@@ -64,7 +71,7 @@ export function parseHackerNews(body, feed) {
     entries.push({
       id: hit.objectID, title: hit.title, url: hit.url || comments, comments,
       points: hit.points, commentCount: hit.num_comments,
-      published_at: new Date(hit.created_at).toISOString(), body: plainText(hit.story_text || '')
+      published_at: new Date(hit.created_at).toISOString(), body: ''
     });
   }
   return { format: 'HN JSON', fields: Object.keys(hits[0] ?? {}), entries, received: hits.length, available: nbHits };

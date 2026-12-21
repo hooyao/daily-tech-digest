@@ -1,5 +1,5 @@
 {
-  "fetch": { "firstDays": 7, "minimumHours": 48, "overlapHours": 6, "keepDays": 90, "maxCandidates": 70, "maxChars": 90000, "excerptChars": [4000, 800, 1000] },
+  "fetch": { "firstDays": 7, "minimumHours": 48, "overlapHours": 6, "keepDays": 90, "maxCandidates": 70, "maxChars": 90000, "excerptChars": 320 },
   "copilot": { "model": "gpt-6.2-sol", "maxAiCredits": 100, "timeoutSeconds": 300 },
   "categories": {
     "ai": "AI / 模型与后训练",

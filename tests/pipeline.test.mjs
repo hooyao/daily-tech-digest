@@ -3,10 +3,12 @@ import assert from 'node:assert/strict';
 import { mkdtemp, readFile, rm, stat } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { canonical, writeJSON } from '../scripts/lib/common.mjs';
-import { select } from '../scripts/fetch_feeds.mjs';
+import { canonical } from '../scripts/lib/common.mjs';
+import { prepare, sync } from '../scripts/fetch_feeds.mjs';
+import { openDatabase, ingest, saveIssue, readIssue } from '../scripts/lib/database.mjs';
 import { build, validate } from '../scripts/build_digest.mjs';
 import { render } from '../scripts/render_site.mjs';
+import { createSearch } from '../assets/archive.js';
 
 const dates = ['2026-11-30', '2026-12-01', '2026-12-21'];
 function sample(date, slug = 'original') {
@@ -16,12 +18,14 @@ function sample(date, slug = 'original') {
   const results = [source('hn', { comments: 'https://news.ycombinator.com/item?id=123', points: 150, commentCount: 30 }),
     source('lobsters', { comments: 'https://lobste.rs/s/test', body: 'Comments' }), source('airbnb', { url: `https://example.org/${slug}?id=1` })];
   const now = Date.parse(published_at);
-  const { candidates, state } = select(results, {}, now, 7);
+  const db = openDatabase(':memory:');
+  const candidates = ingest(db, prepare(results, {}, now, 7), 'copilot');
+  db.close();
   const decision = { id: candidates.items[0].id, category: 'systems', top_pick: true, tags: ['DB', 'C#'],
     title_zh: `测试 ${date} <script>`, summary_zh: '正文包含 & 和 <script>。不能执行。', worth_reading_reason: '测试链接。' };
   const summary = { items: [decision], dropped_summary: '无' };
   const digest = build(candidates, '```json\n' + JSON.stringify(summary) + '\n```');
-  return { results, candidates, now, state, decision, summary, digest };
+  return { results, candidates, now, decision, summary, digest };
 }
 
 test('URL identity removes known trackers, preserves business arguments and refuses unsafe schemes', () => {
@@ -30,8 +34,8 @@ test('URL identity removes known trackers, preserves business arguments and refu
   for (const url of ['javascript:alert(1)', 'data:text/html,foo', '//example.org', 'https://user@example.org']) assert.throws(() => canonical(url));
 });
 
-test('three sources merge into a primary article with two discussions; pending state suppresses reruns', () => {
-  const { results, candidates, now, state, digest } = sample(dates[0]);
+test('three sources merge into a primary article with two discussions; SQLite suppresses reruns', () => {
+  const { results, candidates, now, digest } = sample(dates[0]);
   assert.equal(candidates.before, 3);
   assert.equal(candidates.after, 1);
   const item = digest.top_picks[0];
@@ -41,8 +45,12 @@ test('three sources merge into a primary article with two discussions; pending s
   assert.equal(item.discussions[1].points, null);
   assert.equal(item.truncated, true);
   assert.ok(!('excerpt' in item));
-  assert.equal(select(results, state, now, 7).candidates.items.length, 0);
-  assert.equal(select(results, {}, now, 7).candidates.items.length, 1);
+  const db = openDatabase(':memory:');
+  const batch = prepare(results, {}, now, 7);
+  saveIssue(db, ingest(db, batch, 'copilot'), digest);
+  assert.equal(ingest(db, batch, 'copilot').items.length, 0);
+  assert.deepEqual(readIssue(db, dates[0]), digest);
+  db.close();
 });
 
 test('same-day run retains prior selections and empty editorial result skips publication', () => {
@@ -68,23 +76,44 @@ test('reject malformed output, invented links, unknown or duplicate IDs and inco
   }
 });
 
+test('search requires all keywords and category to match one link, not merely one issue', () => {
+  const a = { date: dates[1], category: 'ai', title: '模型', source: 'Blog', text: '训练 LLM' };
+  const b = { date: dates[1], category: 'systems', title: '缓存', source: 'Forum', text: '存储' };
+  const search = createSearch([a, b]);
+  assert.deepEqual(search({ query: '模型 缓存' }), []);
+  assert.deepEqual(search({ query: '训练', category: 'systems' }), []);
+  assert.deepEqual(search({ query: '模型 ＬＬＭ', category: 'ai' }), [a]);
+});
+
 test('single issue and cross-month archive have complete, safe project-relative navigation', async t => {
   const dir = await mkdtemp(join(tmpdir(), 'daily-test-'));
   t.after(() => rm(dir, { recursive: true, force: true }));
-  const src = join(dir,'src'), out = join(dir,'dist');
+  const src = join(dir,'digest.sqlite'), out = join(dir,'dist');
   const page = path => readFile(join(out,path,'index.html'),'utf8');
   for (const date of dates) {
-    await writeJSON(join(src,date + '.json'), sample(date).digest);
-    await render(src,out);
+    const { now, results, summary } = sample(date, date);
+    await sync({ path: src, out, now, mode: 'copilot', collect: async () => results, edit: async () => JSON.stringify(summary) });
+    await render(src, out);
     if (date === dates[0]) assert.doesNotMatch(await page(''), /← 上一期|下一期 →/);
   }
   const home = await page('');
   assert.match(home, /测试 2026-12-21 &lt;script&gt;/);
   assert.match(home, /摘要截断/);
+  assert.match(home, /<header>[\s\S]*<details id="info">[\s\S]*过滤说明[\s\S]*源状态[\s\S]*<\/header>/);
+  assert.doesNotMatch(home.split('<main>')[1], /过滤说明|源状态|源正常|<table>/);
   assert.doesNotMatch(home, /<script>alert|refresh/i);
   const archive = await page('archive');
   assert.deepEqual([...archive.matchAll(/data-date="([^"]+)"/g)].map(m => m[1]), dates.toReversed());
   assert.equal((archive.match(/class="month"/g) ?? []).length, 2);
+  assert.doesNotMatch(archive, /测试 2026|<strong>|id="info"/);
+  const rows = JSON.parse(await readFile(join(out, 'archive/index.json'), 'utf8'));
+  assert.ok(!JSON.stringify(rows).includes('ZZZZ'));
+  assert.equal(rows[0].url, `https://example.org/${dates[2]}?id=1`);
+  const search = createSearch(rows);
+  assert.deepEqual(search({ from: dates[1], to: dates[1], query: '不能执行 Airbnb c#', category: 'systems' }), [rows[1]]);
+  assert.deepEqual(search({ from: dates[1] }).map(r => r.date), dates.slice(1).reverse());
+  assert.deepEqual(search({ to: dates[0] }), [rows[2]]);
+  assert.equal(search({ category: 'ai' }).length, 0);
   const middle = await page('digests/2026-12-01');
   assert.match(middle, /2026-11-30\/">← 上一期/);
   assert.match(middle, /2026-12-21\/">下一期 →/);
@@ -97,9 +126,9 @@ test('single issue and cross-month archive have complete, safe project-relative 
       await stat(join(out, url.pathname.slice(9), url.pathname.endsWith('/') ? 'index.html' : ''));
     }
   }
-  const corrupt = sample(dates[2]).digest;
-  corrupt.top_picks[0].url = 'javascript:alert(1)';
-  await writeJSON(join(src,dates[2]+'.json'), corrupt);
+  const db = openDatabase(src);
+  db.prepare('UPDATE articles SET url=? WHERE issue_date=?').run('javascript:alert(1)', dates[2]);
+  db.close();
   await assert.rejects(render(src,out));
   assert.equal(await page(''),home);
 });

@@ -1,12 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import config from '../config.json' with { type: 'json' };
 import feeds from '../feeds.json' with { type: 'json' };
 import { parseFeed, parseHackerNews, requestFeed, collectFeeds } from '../scripts/lib/feeds.mjs';
 
 const rss = `<rss><channel><item><title>R&amp;D</title><guid>001</guid>
   <link>https://example.org/p?a=1&amp;b=2</link><pubDate>Sat, 01 Feb 2025 10:00:00 +0800</pubDate>
-  <description>excerpt only</description><content:encoded><![CDATA[<style>css</style>
-  <p>One <em>&amp;</em> two</p><script>alert(1)</script><p>Three</p>]]></content:encoded>
+  <description><![CDATA[<style>css</style><p>One <em>&amp;</em> two</p><script>alert(1)</script><p>Three</p>]]></description>
+  <content:encoded><![CDATA[<p>Full article</p>]]></content:encoded>
   <comments>https://lobste.rs/s/example</comments></item></channel></rss>`;
 
 test('source IDs are stable and each endpoint is requested only once', () => {
@@ -17,22 +18,31 @@ test('source IDs are stable and each endpoint is requested only once', () => {
   for (const feed of feeds) assert.equal(new URL(feed.url).protocol, 'https:');
 });
 
-test('RSS prefers full CDATA, cleans HTML and retains discussion metadata', () => {
+test('RSS ignores full content, cleans the description and retains discussion metadata', () => {
   const { format, entries } = parseFeed(rss);
   assert.equal(format, 'RSS');
   assert.deepEqual(entries, [{ id: '001', title: 'R&D', url: 'https://example.org/p?a=1&b=2',
-    published_at: '2025-02-01T02:00:00.000Z', comments: 'https://lobste.rs/s/example', body: 'One & two Three' }]);
+    published_at: '2025-02-01T02:00:00.000Z', comments: 'https://lobste.rs/s/example', body: 'One & two Three', truncated: false }]);
 });
 
 test('Atom picks alternate URL, original publication time and HTML summary', () => {
   const { format, entries } = parseFeed(`<feed xmlns="http://www.w3.org/2005/Atom"><entry><id>tag:1</id>
     <title>Example</title><link rel="self" href="https://example.org/feed"/><link rel="alternate" href="https://example.org/post"/>
     <published>2025-02-01T00:00:00Z</published><updated>2025-03-01T00:00:00Z</updated>
-    <summary type="html">&lt;p&gt;Text&lt;/p&gt;</summary></entry></feed>`);
+    <summary type="html">&lt;p&gt;Text&lt;/p&gt;</summary><content>Full article</content></entry></feed>`);
   assert.equal(format, 'Atom');
   assert.equal(entries[0].published_at, '2025-02-01T00:00:00.000Z');
   assert.equal(entries[0].url, 'https://example.org/post');
   assert.equal(entries[0].body, 'Text');
+});
+
+test('no fallback to full content, even when summary is missing; descriptions are bounded', () => {
+  const { entries } = parseFeed(`<rss><channel><item><content:encoded>Full text</content:encoded></item>
+    <item><description>${'A'.repeat(5000)}</description></item></channel></rss>`);
+  assert.equal(entries[0].body, '');
+  assert.equal(entries[1].body.length, config.fetch.excerptChars);
+  assert.equal(entries[1].truncated, true);
+  assert.equal(parseFeed('<feed><entry><content>Body</content></entry></feed>').entries[0].body, '');
 });
 
 test('rejects HTML, DTDs and broken XML', () => {
@@ -43,7 +53,7 @@ test('rejects HTML, DTDs and broken XML', () => {
 
 test('HN enforces both thresholds, keeps discussion and never invents article content', () => {
   const feed = feeds.find(f => f.id === 'hn');
-  const story = { objectID: '42', title: 'Post', created_at: '2025-02-01T00:00:00Z', points: 100, num_comments: 25 };
+  const story = { objectID: '42', title: 'Post', story_text: 'Do not import article text', created_at: '2025-02-01T00:00:00Z', points: 100, num_comments: 25 };
   const hits = [story, { ...story, points: 99 }, { ...story, num_comments: 24 }];
   const { entries, received } = parseHackerNews(JSON.stringify({ hits }), feed);
   assert.equal(received, 3);

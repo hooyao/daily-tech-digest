@@ -1,6 +1,6 @@
-import { readFile, appendFile } from 'node:fs/promises';
 import config from '../config.json' with { type: 'json' };
-import { readJSON, writeJSON, webUrl } from './lib/common.mjs';
+import feeds from '../feeds.json' with { type: 'json' };
+import { webUrl } from './lib/common.mjs';
 
 const assert = (ok, field) => { if (!ok) throw new Error(`Invalid ${field}`); };
 const str = (v, limit = 2000) => typeof v === 'string' && v.trim() && v.length <= limit;
@@ -22,7 +22,10 @@ export function validate(d) {
   const items = itemsOf(d);
   assert(items.length > 0 && new Set(items.map(i => i.id)).size === items.length, 'empty or duplicate items');
   for (const i of items) {
-    validateText(i);
+    if (i.rss === true) {
+      assert(str(i.id, 64) && typeof i.excerpt === 'string' && i.excerpt.length <= 2000 &&
+        Array.isArray(i.tags) && Object.hasOwn(config.categories, i.category), 'RSS entry');
+    } else validateText(i);
     assert(str(i.title_en, 500) && str(i.source) && str(i.published_at) && Number.isFinite(Date.parse(i.published_at)), 'article metadata');
     assert(['title_only', 'paywalled', 'excerpt'].includes(i.quality) && typeof i.truncated === 'boolean', 'quality');
     webUrl(i.url);
@@ -41,27 +44,40 @@ export function validate(d) {
   const o = d.overview;
   assert(record(o) && ['before','after','selected','dropped','success','failed','seen','deferred','added'].every(k => number(o[k])), 'overview');
   assert(o.success + o.failed === d.sources.length && o.failed === d.sources.filter(s => s.error).length &&
-    o.after <= o.before && o.after === o.seen + o.deferred + o.dropped + o.added && o.added <= o.selected &&
+    o.after <= o.before && number(o.carried ?? 0) && o.after + (o.carried ?? 0) === o.seen + o.deferred + o.dropped + o.added && o.added <= o.selected &&
     o.selected === items.length && str(o.since) && str(d.dropped_summary), 'stats');
   return d;
 }
 
-export function build(c, raw, prior = null) {
+function decisions(raw) {
   const text = raw.trim().replace(/^```(?:json)?\s*\n([\s\S]*?)\n```$/i, '$1');
   let summary;
   try { summary = JSON.parse(text); } catch { throw new Error('Invalid Copilot JSON'); }
   assert(keys(summary, 'dropped_summary items') && Array.isArray(summary.items) && str(summary.dropped_summary), 'model response');
+  return summary;
+}
+
+// In RSS mode, publish the source's own title and snippet, not synthetic translations.
+export function build(c, raw, prior = null) {
+  const rss = raw === null;
+  const summary = rss ? { items: c.items, dropped_summary: '按订阅源分类，合并重复链接，未使用 AI 筛选。' } : decisions(raw);
   const byId = new Map(c.items.map(i => [i.id, i]));
   if (prior) { validate(prior); assert(prior.date === c.date, 'prior date'); }
   const used = new Set(prior ? itemsOf(prior).map(i => i.id) : []);
   const categories = prior ? structuredClone(prior.categories) : Object.fromEntries(Object.keys(config.categories).map(k => [k, []]));
   const top_picks = prior ? [...prior.top_picks] : [];
   for (const decision of summary.items) {
-    assert(keys(decision, 'category id summary_zh tags title_zh top_pick worth_reading_reason') && typeof decision.top_pick === 'boolean', 'decision');
-    validateText(decision);
     assert(byId.has(decision.id) && !used.has(decision.id), 'unknown or duplicate candidate ID');
     used.add(decision.id);
-    const { excerpt, kind, ...facts } = byId.get(decision.id);
+    const { excerpt, kind, feed_id, ...facts } = byId.get(decision.id);
+    if (rss) {
+      const category = feeds.find(f => f.id === feed_id)?.category;
+      assert(Object.hasOwn(categories, category), 'feed category');
+      categories[category].push({ ...facts, rss: true, excerpt, category, tags: [] });
+      continue;
+    }
+    assert(keys(decision, 'category id summary_zh tags title_zh top_pick worth_reading_reason') && typeof decision.top_pick === 'boolean', 'decision');
+    validateText(decision);
     const { top_pick, ...copy } = decision;
     const target = top_pick && kind === 'primary' && facts.quality === 'excerpt' && top_picks.length < 5 ? top_picks : categories[decision.category];
     target.push({ ...copy, ...facts });
@@ -69,18 +85,8 @@ export function build(c, raw, prior = null) {
   if (!summary.items.length) return null;
   const failed = c.sources.filter(s => s.error).length;
   const overview = { since: c.sources.map(s => s.since).sort()[0], success: c.sources.length - failed, failed,
-    before: c.before, after: c.after, seen: c.seen, deferred: c.deferred, added: summary.items.length,
+    before: c.before, after: c.after, seen: c.seen, carried: c.carried ?? 0, deferred: c.deferred, added: summary.items.length,
     selected: used.size, dropped: c.items.length - summary.items.length };
   return validate({ schema_version: 1, date: c.date, generated_at: c.generated_at, overview,
     top_picks, categories, dropped_summary: summary.dropped_summary, sources: c.sources });
-}
-
-if (import.meta.main) {
-  const c = await readJSON('data/candidates.json');
-  assert(/^\d{4}-\d\d-\d\d$/.test(c.date), 'date');
-  const path = `archive/digests/${c.date}.json`;
-  const snapshot = build(c, await readFile('data/summary.json', 'utf8'), await readJSON(path, null));
-  if (snapshot) await writeJSON(path, snapshot);
-  else console.log('No editorial selections; keeping prior archive intact.');
-  if (process.env.GITHUB_OUTPUT && snapshot) await appendFile(process.env.GITHUB_OUTPUT, `date=${snapshot.date}\n`);
 }

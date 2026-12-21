@@ -4,6 +4,8 @@
   "type": "module",
   "engines": { "node": ">=24" },
   "scripts": {
+    "sync": "node scripts/fetch_feeds.mjs",
+    "render": "node scripts/render_site.mjs",
     "probe": "node scripts/probe_feeds.mjs",
     "test": "node --test"
   },
