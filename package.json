@@ -7,6 +7,7 @@
     "sync": "node scripts/fetch_feeds.mjs",
     "render": "node scripts/render_site.mjs",
     "prototype": "node scripts/render_site.mjs --out data/morning --offline",
+    "translate": "node scripts/translate.mjs",
     "enrich": "node scripts/enrich.mjs",
     "probe": "node scripts/probe_feeds.mjs",
     "test": "node --test"

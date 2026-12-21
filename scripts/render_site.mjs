@@ -8,17 +8,24 @@ import feeds from '../feeds.json' with { type: 'json' };
 
 const byFeed = new Map(feeds.map(f => [f.id,f]));
 const normalize = s => s.normalize('NFKC').toLowerCase();
+const spaceTitle = title => title.replace(/(\p{Script=Han})([A-Za-z0-9])/gu,'$1 $2').replace(/([A-Za-z0-9])(\p{Script=Han})/gu,'$1 $2');
 const esc = s => s.replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' })[c]);
 
 // Only publish reader fields. GUID aliases, HTTP validators and model bookkeeping stay out of Pages.
 export function buildFiles(store) {
   validate(store);
-  const dates = new Set(), months = {}, files = {};
+  const topics = {}, months = {}, files = {};
   for (const [month, data] of store.months) {
-    const cache = [], enrichment = {}, status = {}, search = [];
+    const cache = [], enrichment = {}, translations = {}, status = {}, search = [];
+    // Display switches by edition, but search can use each individually valid translation.
+    const validTranslations = new Map(), incomplete = new Set();
+    for (const row of data.cache) {
+      const note = data.translations[row.id];
+      if (note?.source_hash === hash(row.title)) validTranslations.set(row.id, note);
+      else incomplete.add(row.date);
+    }
     for (const row of data.cache) {
       const { id, date, source, title, url, published_at, discussions, excerpt } = row;
-      dates.add(date);
       const feed = byFeed.get(row.feed_id);
       cache.push({ id, date, feed_id:row.feed_id, source, title, url, published_at, discussions, excerpt });
       const note = data.enrichment[id];
@@ -28,23 +35,29 @@ export function buildFiles(store) {
       } else if (note?.skip) enrichment[id] = { slot:'index' };
       const copy = enrichment[id];
       const category = note?.category ?? feed?.category ?? 'community';
-      const text = normalize([date, title, source, copy?.title, copy?.intro, excerpt, ...(note?.tags ?? [])].join(' '));
-      search.push({ date, id, category, title:copy?.title || title, source, url, text });
+      const translation = validTranslations.get(id);
+      const spacedTitle = translation && spaceTitle(translation.title);
+      if (translation && !incomplete.has(date)) translations[id] = spacedTitle;
+      const text = normalize([...new Set([date, title, spacedTitle, translation?.title, ...(translation?.terms ?? []),
+        source, copy?.title, copy?.intro, excerpt, ...(note?.tags ?? [])])].filter(Boolean).join(' '));
+      search.push({ date, id, category, title:translations[id] ?? title, original:title, source, url, text });
+      const sections = topics[date] ??= [];
+      if (!sections.includes(category)) sections.push(category);
     }
     for (const [date, details] of Object.entries(data.status)) {
       status[date] = details.sources.map(({ id, http, count, error }) => ({ id, http, count, error }));
     }
     search.sort((a,b) => b.date.localeCompare(a.date));
     months[month] = {};
-    for (const [key, value] of Object.entries({ cache, enrichment, status, search })) {
+    for (const [key, value] of Object.entries({ cache, enrichment, translations, status, search })) {
       const name = `${key}/${month}.${hash(JSON.stringify(value)).slice(0, 12)}.json`;
       files[name] = value;
       months[month][key] = name;
     }
   }
-  const sorted = [...dates].sort().reverse();
+  const sorted = Object.keys(topics).sort().reverse();
   if (!sorted.length) throw new Error('No articles to publish');
-  files['manifest.json'] = { version:1, latest:sorted[0], dates:sorted, months, categories:config.categories,
+  files['manifest.json'] = { version:1, latest:sorted[0], dates:sorted, topics, months, categories:config.categories,
     primary:feeds.filter(f => f.kind === 'primary').map(f => f.id) };
   return files;
 }
@@ -59,7 +72,7 @@ export async function render(src = 'archive', out = 'dist', offline = false) {
   const { dates, latest, months } = files['manifest.json'];
   const batch = months[latest.slice(0,7)];
   const links = files[batch.search].filter(row => row.date === latest)
-    .map(r => `<li><a href="${esc(r.url)}">${esc(r.title)}</a></li>`).join('');
+    .map(r => `<li><a href="${esc(r.url)}">${esc(r.title)}${r.original !== r.title ? `<span class="subtitle" lang="en">${esc(r.original)}</span>` : ''}</a></li>`).join('');
   await mkdir(out, { recursive:true });
   const loadAsset = (path, encoding = 'utf8') => readFile(new URL('../web/' + path, import.meta.url), encoding);
   const [template, css, js] = await Promise.all(['index.html','paper.css','paper.js'].map(name => loadAsset(name)));
