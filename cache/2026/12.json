@@ -434,8 +434,8 @@
       {
         "platform": "hn",
         "url": "https://news.ycombinator.com/item?id=50982847",
-        "points": 222,
-        "comments": 197
+        "points": 254,
+        "comments": 215
       }
     ],
     "aliases": [
@@ -504,8 +504,8 @@
       {
         "platform": "hn",
         "url": "https://news.ycombinator.com/item?id=50984235",
-        "points": 245,
-        "comments": 114
+        "points": 253,
+        "comments": 124
       }
     ],
     "aliases": [
@@ -573,8 +573,8 @@
       {
         "platform": "hn",
         "url": "https://news.ycombinator.com/item?id=50984048",
-        "points": 457,
-        "comments": 91
+        "points": 513,
+        "comments": 101
       }
     ],
     "aliases": [
@@ -596,8 +596,8 @@
       {
         "platform": "hn",
         "url": "https://news.ycombinator.com/item?id=50983461",
-        "points": 150,
-        "comments": 59
+        "points": 170,
+        "comments": 64
       }
     ],
     "aliases": [
@@ -642,8 +642,8 @@
       {
         "platform": "hn",
         "url": "https://news.ycombinator.com/item?id=50983207",
-        "points": 1198,
-        "comments": 580
+        "points": 1248,
+        "comments": 602
       }
     ],
     "aliases": [
@@ -665,8 +665,8 @@
       {
         "platform": "hn",
         "url": "https://news.ycombinator.com/item?id=50982994",
-        "points": 183,
-        "comments": 94
+        "points": 188,
+        "comments": 96
       }
     ],
     "aliases": [
@@ -711,8 +711,8 @@
       {
         "platform": "hn",
         "url": "https://news.ycombinator.com/item?id=50980867",
-        "points": 681,
-        "comments": 178
+        "points": 732,
+        "comments": 184
       }
     ],
     "aliases": [
@@ -780,8 +780,8 @@
       {
         "platform": "hn",
         "url": "https://news.ycombinator.com/item?id=50978627",
-        "points": 735,
-        "comments": 707
+        "points": 757,
+        "comments": 713
       }
     ],
     "aliases": [
@@ -826,8 +826,8 @@
       {
         "platform": "hn",
         "url": "https://news.ycombinator.com/item?id=50977627",
-        "points": 519,
-        "comments": 1102
+        "points": 542,
+        "comments": 1134
       }
     ],
     "aliases": [
@@ -872,8 +872,8 @@
       {
         "platform": "hn",
         "url": "https://news.ycombinator.com/item?id=50976255",
-        "points": 1530,
-        "comments": 618
+        "points": 1540,
+        "comments": 619
       }
     ],
     "aliases": [
@@ -895,8 +895,8 @@
       {
         "platform": "hn",
         "url": "https://news.ycombinator.com/item?id=50975293",
-        "points": 246,
-        "comments": 44
+        "points": 249,
+        "comments": 48
       }
     ],
     "aliases": [
@@ -1217,7 +1217,7 @@
       {
         "platform": "hn",
         "url": "https://news.ycombinator.com/item?id=50952276",
-        "points": 428,
+        "points": 441,
         "comments": 52
       }
     ],
@@ -1263,8 +1263,8 @@
       {
         "platform": "hn",
         "url": "https://news.ycombinator.com/item?id=50937697",
-        "points": 207,
-        "comments": 69
+        "points": 212,
+        "comments": 74
       }
     ],
     "aliases": [
@@ -1286,12 +1286,35 @@
       {
         "platform": "hn",
         "url": "https://news.ycombinator.com/item?id=50935846",
-        "points": 186,
+        "points": 195,
         "comments": 69
       }
     ],
     "aliases": [
       "bb151522eb36b0e8ebd7dcbf"
+    ]
+  },
+  {
+    "id": "c4a09bbe00e8fdeefeb1eb60",
+    "date": "2026-12-21",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Anthropic's developer backlash has officially broken a GitHub record",
+    "published_at": "2026-12-21T00:50:08.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=50983734",
+        "points": 481,
+        "comments": 210
+      }
+    ],
+    "aliases": [
+      "84aad4cc0d8ff77eb8cdf220"
     ]
   }
 ]

@@ -1,54 +1,49 @@
 {
   "2026-12-21": {
-    "generated_at": "2026-12-21T15:55:11+08:00",
+    "generated_at": "2026-12-21T16:33:54+08:00",
     "sources": [
       {
         "id": "ahead-of-ai",
-        "http": 200,
+        "http": 304,
         "redirects": [],
-        "format": "RSS",
-        "count": 20,
-        "since": "2026-12-14T15:55:11+08:00",
+        "count": 0,
+        "since": "2026-12-14T16:33:54+08:00",
         "invalid": 0,
         "paywall": false
       },
       {
         "id": "interconnects",
-        "http": 200,
+        "http": 304,
         "redirects": [],
-        "format": "RSS",
-        "count": 20,
-        "since": "2026-12-14T15:55:11+08:00",
+        "count": 0,
+        "since": "2026-12-14T16:33:54+08:00",
         "invalid": 0,
         "paywall": false
       },
       {
         "id": "simon-willison",
-        "http": 200,
+        "http": 304,
         "redirects": [],
-        "format": "Atom",
-        "count": 15,
-        "since": "2026-12-14T15:55:11+08:00",
+        "count": 0,
+        "since": "2026-12-14T16:33:54+08:00",
         "invalid": 0,
         "paywall": false
       },
       {
         "id": "marc-brooker",
-        "http": 200,
+        "http": 304,
         "redirects": [],
-        "format": "RSS",
-        "count": 170,
-        "since": "2026-12-14T15:55:11+08:00",
+        "count": 0,
+        "since": "2026-12-14T16:33:54+08:00",
         "invalid": 0,
         "paywall": false
       },
       {
         "id": "airbnb",
-        "http": 200,
+        "http": 304,
         "redirects": [],
-        "format": "RSS",
-        "count": 89,
-        "since": "2026-12-14T15:55:11+08:00",
+        "count": 0,
+        "since": "2026-12-14T16:33:54+08:00",
         "invalid": 0,
         "paywall": false
       },
@@ -58,27 +53,25 @@
         "redirects": [],
         "format": "RSS",
         "count": 10,
-        "since": "2026-12-14T15:55:11+08:00",
+        "since": "2026-12-14T16:33:54+08:00",
         "invalid": 0,
         "paywall": false
       },
       {
         "id": "hillel-wayne",
-        "http": 200,
+        "http": 304,
         "redirects": [],
-        "format": "RSS",
-        "count": 17,
-        "since": "2026-12-14T15:55:11+08:00",
+        "count": 0,
+        "since": "2026-12-14T16:33:54+08:00",
         "invalid": 0,
         "paywall": false
       },
       {
         "id": "computer-things",
-        "http": 200,
+        "http": 304,
         "redirects": [],
-        "format": "RSS",
-        "count": 30,
-        "since": "2026-12-14T15:55:11+08:00",
+        "count": 0,
+        "since": "2026-12-14T16:33:54+08:00",
         "invalid": 0,
         "paywall": false
       },
@@ -88,7 +81,7 @@
         "redirects": [],
         "format": "RSS",
         "count": 25,
-        "since": "2026-12-14T15:55:11+08:00",
+        "since": "2026-12-14T16:33:54+08:00",
         "invalid": 0,
         "paywall": false
       },
@@ -97,20 +90,19 @@
         "http": 200,
         "redirects": [],
         "format": "HN JSON",
-        "count": 16,
+        "count": 15,
         "received": 20,
         "available": 30,
-        "since": "2026-12-14T15:55:11+08:00",
+        "since": "2026-12-14T16:33:54+08:00",
         "invalid": 0,
         "paywall": false
       },
       {
         "id": "tds",
-        "http": 200,
+        "http": 304,
         "redirects": [],
-        "format": "RSS",
-        "count": 20,
-        "since": "2026-12-14T15:55:11+08:00",
+        "count": 0,
+        "since": "2026-12-14T16:33:54+08:00",
         "invalid": 0,
         "paywall": false
       },
@@ -120,23 +112,15 @@
         "redirects": [],
         "format": "RSS",
         "count": 20,
-        "since": "2026-12-14T15:55:11+08:00",
+        "since": "2026-12-14T16:33:54+08:00",
         "invalid": 0,
         "paywall": false
       }
     ],
     "overview": {
-      "since": "2026-12-14T15:55:11+08:00",
-      "success": 12,
-      "failed": 0,
-      "before": 64,
-      "after": 63,
-      "seen": 0,
-      "carried": 0,
-      "deferred": 0,
-      "added": 63,
-      "selected": 63,
-      "dropped": 0
+      "before": 46,
+      "after": 45,
+      "added": 1
     }
   }
 }
