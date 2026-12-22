@@ -1316,5 +1316,944 @@
     "aliases": [
       "84aad4cc0d8ff77eb8cdf220"
     ]
+  },
+  {
+    "id": "1afe433fb07a4c8ddd93a69c",
+    "date": "2026-12-22",
+    "feed_id": "ahead-of-ai",
+    "source": "Ahead of AI",
+    "title": "Is It Still Worth Learning to Code in the Age of AI?",
+    "published_at": "2026-12-21T23:10:40.000Z",
+    "excerpt": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+    "discussions": [],
+    "aliases": [
+      "a5dd47e486061dbb837a7200"
+    ]
+  },
+  {
+    "id": "1a072e66fbee39d71945c67e",
+    "date": "2026-12-22",
+    "feed_id": "ahead-of-ai",
+    "source": "Ahead of AI",
+    "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+    "published_at": "2026-12-21T22:53:28.000Z",
+    "excerpt": "Hi, I’m Sebastian Raschka.",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+    "discussions": [],
+    "aliases": [
+      "8fd132adb49be854ccd66fc3"
+    ]
+  },
+  {
+    "id": "c4be88a329f7690ab5c3b1b0",
+    "date": "2026-12-22",
+    "feed_id": "simon-willison",
+    "source": "Simon Willison's Weblog",
+    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "published_at": "2026-12-21T23:47:39.000Z",
+    "excerpt": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use du",
+    "quality": "excerpt",
+    "truncated": true,
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=50999634",
+        "points": 243,
+        "comments": 44
+      }
+    ],
+    "aliases": [
+      "9560c4edae8186f28e51a7cb",
+      "566798a25b5d61d28e3011ec"
+    ]
+  },
+  {
+    "id": "544996e1773809cfcddf2087",
+    "date": "2026-12-22",
+    "feed_id": "netflix",
+    "source": "Netflix TechBlog",
+    "title": "Building a Real-Time Ads Entity Graph",
+    "published_at": "2026-12-21T18:20:37.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
+    "discussions": [],
+    "aliases": [
+      "bb2de9e23689899f2a0f9d10"
+    ]
+  },
+  {
+    "id": "083b1e7fff293914b4bf4141",
+    "date": "2026-12-22",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "I want to write good documentation, how do I become a better technical writer?",
+    "published_at": "2026-12-21T10:44:11.000Z",
+    "excerpt": "As so many other developers, I am not good at writing documentation at all nor is it particularly good when I end up writing it. I'd like to improve however and I hope some of you know of any good tutorials, books, or courses for learning how to write better?",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "7d76d6afe29486d8b88bcc2c"
+    ]
+  },
+  {
+    "id": "32597749e512183717a5d029",
+    "date": "2026-12-22",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Working on Servo and improving the web platform for everyone",
+    "published_at": "2026-12-21T10:14:58.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/widi4g/working_on_servo_improving_web_platform",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "24d25d0d6c1cfa49a0cbbb69"
+    ]
+  },
+  {
+    "id": "501251be32fd17e0e8a5907a",
+    "date": "2026-12-22",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Lockfree Programming: A Mental Model (2023)",
+    "published_at": "2026-12-21T21:50:17.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/raco1t/lockfree_programming_mental_model_2023",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "cfaed44ca22bb20c621df0af"
+    ]
+  },
+  {
+    "id": "97a4c44464d37f9602435172",
+    "date": "2026-12-22",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "The Death of Flash",
+    "published_at": "2026-12-21T23:11:01.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/e5wpnr/death_flash",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "bcd9f0470c31b325e8462a13"
+    ]
+  },
+  {
+    "id": "1afa28373c1323a3d1f8b49d",
+    "date": "2026-12-22",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Apple has a private CSS property to add Liquid Glass effects to web content",
+    "published_at": "2026-12-22T00:26:47.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/xl2iuk/apple_has_private_css_property_add_liquid",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "15306af4218633b136069336"
+    ]
+  },
+  {
+    "id": "1fca7861f84a7c2aff53b8d6",
+    "date": "2026-12-22",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Guix deployed on Top-500 supercomputer Adastra",
+    "published_at": "2026-12-21T10:47:39.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/vz2uyr/guix_deployed_on_top_500_supercomputer",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "6fad50840e786772d3829bc0"
+    ]
+  },
+  {
+    "id": "60d2db6567f53f8be90579bf",
+    "date": "2026-12-22",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "How well does your favorite database simplify a WHERE filter?",
+    "published_at": "2026-12-21T14:10:09.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/fi3g6k/how_well_does_your_favorite_database",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "3c9692b50e818932ebdc1641"
+    ]
+  },
+  {
+    "id": "95127457eb7d09a87a58f444",
+    "date": "2026-12-22",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "More Permissive Assignment Expression Grammar",
+    "published_at": "2026-12-22T02:30:02.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://ziglang.org/devlog/2026/?2026-12-21",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/ipqvkv/more_permissive_assignment_expression",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "76a26ef3dbb11e833fa6d2bc"
+    ]
+  },
+  {
+    "id": "db01cf9ad4823af01c2f6c9e",
+    "date": "2026-12-22",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "OpenWrt 25.12.7 - Service Release",
+    "published_at": "2026-12-21T18:36:17.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://openwrt.org/releases/25.12/notes-25.12.7",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/pnzhai/openwrt_25_12_7_service_release",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "c92ef85f4ffb7e323fd6eefe"
+    ]
+  },
+  {
+    "id": "af5d009aa8c8d0438f98860e",
+    "date": "2026-12-22",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "rammux: Why We Wrote Our Own TCP Multiplexer",
+    "published_at": "2026-12-22T04:54:52.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://metalbear.com/blog/rammux/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/b5710m/rammux_why_we_wrote_our_own_tcp",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "6bdb2dae41dd6af68fb8f377"
+    ]
+  },
+  {
+    "id": "a9da4103bed90ac152a364ab",
+    "date": "2026-12-22",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "The NetBSD Underneath Xen, NVMM and ZFS",
+    "published_at": "2026-12-21T16:32:04.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/lzkvgs/netbsd_underneath_xen_nvmm_zfs",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "d81a7e9ae41c06dd063fc50e"
+    ]
+  },
+  {
+    "id": "f8cc2260538922067f2c41d2",
+    "date": "2026-12-22",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "What are you doing this week?",
+    "published_at": "2026-12-21T10:33:52.000Z",
+    "excerpt": "What are you doing this week? Feel free to share! Keep in mind it’s OK to do nothing at all, too.",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://lobste.rs/s/pp8kbt/what_are_you_doing_this_week",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/pp8kbt/what_are_you_doing_this_week",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "9bb538299975ab37f9a55dc5"
+    ]
+  },
+  {
+    "id": "8a91a0729169c0a427dff115",
+    "date": "2026-12-22",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Migrating from HCP Terraform to OpenTofu: What We Learned",
+    "published_at": "2026-12-21T09:56:42.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://blog.dnsimple.com/2026/12/hcp-terraform-to-opentofu-migration/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/vcymlg/migrating_from_hcp_terraform_opentofu",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "a9994e0aa0119a3045b541a7"
+    ]
+  },
+  {
+    "id": "da63d3008a5d6e54b6a19a45",
+    "date": "2026-12-22",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Curl 2026 unwrapped with graphs",
+    "published_at": "2026-12-22T04:35:02.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/xplxoo/curl_2026_unwrapped_with_graphs",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "692ba217031db2cc03f199f9"
+    ]
+  },
+  {
+    "id": "07b384c36d0f53ac2539ca71",
+    "date": "2026-12-22",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Temporal v1.0: temporal_rs is now temporal",
+    "published_at": "2026-12-21T12:20:06.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://boajs.dev/blog/2026/12/21/temporal-release-1-0",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/cjqfr9/temporal_v1_0_temporal_rs_is_now_temporal",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "a8e003460b8ec262aa19c9d7"
+    ]
+  },
+  {
+    "id": "58c090ac39ef9db66bd25fc5",
+    "date": "2026-12-22",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "C Appreciation: curl",
+    "published_at": "2026-12-22T02:51:18.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://aartaka.me/curl.html",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/m8pr2h/c_appreciation_curl",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "82399c16541476707b39bb0b"
+    ]
+  },
+  {
+    "id": "8e8fbe7ca882a307d1fc11f7",
+    "date": "2026-12-22",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "GitHub Apps now trust Actions workflows as credentials",
+    "published_at": "2026-12-21T12:23:37.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/ov89nc/github_apps_now_trust_actions_workflows",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "78544a3da6fc0d5ca6b359d9"
+    ]
+  },
+  {
+    "id": "48857fa8de9b8c021da70159",
+    "date": "2026-12-22",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Highlights from Git 2.98",
+    "published_at": "2026-12-21T21:44:53.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/ywqqj1/highlights_from_git_2_98",
+        "points": null,
+        "comments": null
+      },
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=50994523",
+        "points": 168,
+        "comments": 54
+      }
+    ],
+    "aliases": [
+      "cf426744ff0badca743b665d",
+      "e4a80be7da5a08d321d34759"
+    ]
+  },
+  {
+    "id": "dddb47cfb9befdde06702ce4",
+    "date": "2026-12-22",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Piloting a speed limit on AI self-improvement",
+    "published_at": "2026-12-22T03:54:11.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/6k4pys/piloting_speed_limit_on_ai_self",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "90247445c9ef4ab01cef6cdd"
+    ]
+  },
+  {
+    "id": "2d83cc92713d29fbca219ec1",
+    "date": "2026-12-22",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "\"I can't give you that tokenizer\"",
+    "published_at": "2026-12-21T23:34:20.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=50999227",
+        "points": 1396,
+        "comments": 433
+      }
+    ],
+    "aliases": [
+      "81f0031db90a5344c14ba96a"
+    ]
+  },
+  {
+    "id": "5685e97eef09b169923c7dd9",
+    "date": "2026-12-22",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Opus 5.6 and Sonnet 5.6",
+    "published_at": "2026-12-21T19:36:02.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=50995718",
+        "points": 1087,
+        "comments": 1231
+      }
+    ],
+    "aliases": [
+      "5bea9792807ae2a329735a67"
+    ]
+  },
+  {
+    "id": "5cc96a65f76fa24294d003f5",
+    "date": "2026-12-22",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Pi Roam",
+    "published_at": "2026-12-21T17:05:56.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://pi.dev/roam",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=50993391",
+        "points": 750,
+        "comments": 215
+      }
+    ],
+    "aliases": [
+      "b65cda9d82a21d36fdd21897"
+    ]
+  },
+  {
+    "id": "fa3810a23f369f11a8f929b1",
+    "date": "2026-12-22",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Upload your agent logs to accelerate open-source LLM research",
+    "published_at": "2026-12-21T19:52:37.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://commontraces.org/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=50996047",
+        "points": 592,
+        "comments": 230
+      }
+    ],
+    "aliases": [
+      "db5d51fa357b76bc398b77e6"
+    ]
+  },
+  {
+    "id": "b285b7b2d59b1061f852f6d6",
+    "date": "2026-12-22",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "OpenAI Voyager",
+    "published_at": "2026-12-21T13:58:01.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://openai.com/index/voyager/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=50990681",
+        "points": 589,
+        "comments": 401
+      }
+    ],
+    "aliases": [
+      "808c22305ad7116396320c9e"
+    ]
+  },
+  {
+    "id": "3fc99634c5c67d06b0521e58",
+    "date": "2026-12-22",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Google Antigravity on Android and iOS",
+    "published_at": "2026-12-21T17:48:14.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://antigravity.google/blog/antigravity-mobile/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=50994007",
+        "points": 432,
+        "comments": 147
+      }
+    ],
+    "aliases": [
+      "035701662894a430280260cb"
+    ]
+  },
+  {
+    "id": "268ed2e6b60f4ecd2dae4d24",
+    "date": "2026-12-22",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+    "published_at": "2026-12-21T13:56:21.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://openai.com/index/gpt-ada-physics/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=50990663",
+        "points": 354,
+        "comments": 163
+      }
+    ],
+    "aliases": [
+      "b671f595940d72f990d753e8"
+    ]
+  },
+  {
+    "id": "4ac5b262c4fe0017cb35fcc6",
+    "date": "2026-12-22",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Kimi K3.2 Flash",
+    "published_at": "2026-12-22T02:10:43.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51000756",
+        "points": 333,
+        "comments": 81
+      }
+    ],
+    "aliases": [
+      "337ec62e99f3c83a8ed0aea4"
+    ]
+  },
+  {
+    "id": "4c1c715b4d630bf66b26edf7",
+    "date": "2026-12-22",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+    "published_at": "2026-12-21T23:59:00.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://twitter.com/littmath/status/2135122318204526837",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=50999499",
+        "points": 310,
+        "comments": 72
+      }
+    ],
+    "aliases": [
+      "29cd168adee716c08e5ec6aa"
+    ]
+  },
+  {
+    "id": "75d5d63c041b7053bfa96b02",
+    "date": "2026-12-22",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+    "published_at": "2026-12-21T15:50:02.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=50992330",
+        "points": 297,
+        "comments": 88
+      }
+    ],
+    "aliases": [
+      "3898ad8b2888de7534a899a4"
+    ]
+  },
+  {
+    "id": "ec72f50c0de598244bfef97d",
+    "date": "2026-12-22",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Darktable 5.8",
+    "published_at": "2026-12-21T14:25:54.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=50991037",
+        "points": 291,
+        "comments": 70
+      }
+    ],
+    "aliases": [
+      "8dab3c8cabfbdc6bff2a1e4c"
+    ]
+  },
+  {
+    "id": "fa68a83edd6526f18fd8e437",
+    "date": "2026-12-22",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+    "published_at": "2026-12-22T02:18:16.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51000839",
+        "points": 287,
+        "comments": 121
+      }
+    ],
+    "aliases": [
+      "59601d44fb1ee3f741da9a2c"
+    ]
+  },
+  {
+    "id": "e64e90ec67fe8191ed3224e1",
+    "date": "2026-12-22",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Apple Container (2025)",
+    "published_at": "2026-12-21T23:42:42.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://github.com/apple/container",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=50999318",
+        "points": 171,
+        "comments": 31
+      }
+    ],
+    "aliases": [
+      "1ddfd5532c065fe0790108f4"
+    ]
+  },
+  {
+    "id": "b102de6a02d4fa01beb87f4d",
+    "date": "2026-12-22",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Sitting Congress members have ties to Anthropic",
+    "published_at": "2026-12-22T03:33:41.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51001448",
+        "points": 153,
+        "comments": 41
+      }
+    ],
+    "aliases": [
+      "78d15ad25b24fba326db9e1b"
+    ]
+  },
+  {
+    "id": "8d01f4ba37d21199954519ab",
+    "date": "2026-12-22",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+    "published_at": "2026-12-21T19:10:16.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=50995231",
+        "points": 148,
+        "comments": 90
+      }
+    ],
+    "aliases": [
+      "1c725951bf7559ce9b945a4f"
+    ]
+  },
+  {
+    "id": "713f7e188f17eb3e10a957cd",
+    "date": "2026-12-22",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "macOS Golden Gate 27.3.1 Released",
+    "published_at": "2026-12-21T20:56:46.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://support.apple.com/en-us/150285",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=50997263",
+        "points": 143,
+        "comments": 82
+      }
+    ],
+    "aliases": [
+      "466bc8a4caa12c62bc4f54eb"
+    ]
+  },
+  {
+    "id": "f6c96cfd186acd400120c1d4",
+    "date": "2026-12-22",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
+    "published_at": "2026-12-21T18:23:27.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=50994499",
+        "points": 129,
+        "comments": 47
+      }
+    ],
+    "aliases": [
+      "25a3bcf8a6287a0c30956fb3"
+    ]
+  },
+  {
+    "id": "a2520891efbc18422e43fd7c",
+    "date": "2026-12-22",
+    "feed_id": "tds",
+    "source": "Towards Data Science",
+    "title": "Turn the SDLC Into a Loop for Agents That Build and Become Software",
+    "published_at": "2026-12-21T14:00:00.000Z",
+    "excerpt": "Engineers set policy, operational agents triage and propose fixes, and only deterministic checks, lineage, and real outcomes count as verification. The post Turn the SDLC Into a Loop for Agents That Build and Become Software appeared first on Towards Data Science.",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://towardsdatascience.com/turn-the-sdlc-into-a-loop-for-agents-that-build-and-become-software/",
+    "discussions": [],
+    "aliases": [
+      "59c742939813e130af6d61f7"
+    ]
+  },
+  {
+    "id": "ebbb6d3c4df0cd64697fce35",
+    "date": "2026-12-22",
+    "feed_id": "tds",
+    "source": "Towards Data Science",
+    "title": "OLS vs. Bottom-Up Forecast Reconciliation: Weights Decide Who Wins",
+    "published_at": "2026-12-21T12:00:00.000Z",
+    "excerpt": "In a 10,000-run simulation, plain OLS wins when all models are equally good, while backtest-based weights beat bottom-up on all eight series. The post OLS vs. Bottom-Up Forecast Reconciliation: Weights Decide Who Wins appeared first on Towards Data Science.",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://towardsdatascience.com/ols-vs-bottom-up-forecast-reconciliation-weights-decide-who-wins/",
+    "discussions": [],
+    "aliases": [
+      "40fd82345052687f64f9f461"
+    ]
   }
 ]
