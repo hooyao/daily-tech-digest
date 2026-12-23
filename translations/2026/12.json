@@ -744,5 +744,900 @@
     "source_hash": "fead6fb508ed369ffcaa0483",
     "model": "gpt-6-luna",
     "generated_at": "2026-12-21T17:27:05+08:00"
+  },
+  "1afe433fb07a4c8ddd93a69c": {
+    "title": "在 AI 时代，学习编程还有价值吗？",
+    "terms": [
+      "AI",
+      "人工智能",
+      "学习编程",
+      "编程"
+    ],
+    "source_hash": "177cb1b1347f327372fc8bea",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:34+08:00"
+  },
+  "1a072e66fbee39d71945c67e": {
+    "title": "循环 Transformer、DGX Spark 上的 Qwen4，以及开放权重的差距",
+    "terms": [
+      "循环 Transformer",
+      "Transformer",
+      "DGX Spark",
+      "Qwen4",
+      "开放权重"
+    ],
+    "source_hash": "3a70024e45edfbcd94388a97",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:34+08:00"
+  },
+  "c4be88a329f7690ab5c3b1b0": {
+    "title": "Claude 5.6 Sonnet 和 Opus——前提是 Anthropic 愿意让它们为你工作",
+    "terms": [
+      "Claude 5.6 Sonnet",
+      "Claude 5.6 Opus",
+      "Anthropic",
+      "AI 助手"
+    ],
+    "source_hash": "803dc16c002b498ea83fab97",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:34+08:00"
+  },
+  "544996e1773809cfcddf2087": {
+    "title": "构建实时广告实体图谱",
+    "terms": [
+      "实时",
+      "广告",
+      "实体图谱",
+      "图谱"
+    ],
+    "source_hash": "ef82a39a2c6254360d8cec99",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:34+08:00"
+  },
+  "083b1e7fff293914b4bf4141": {
+    "title": "我想写出好的文档，怎样才能成为更出色的技术写作者？",
+    "terms": [
+      "技术文档",
+      "文档写作",
+      "技术写作者"
+    ],
+    "source_hash": "0cc7de8bcec5ece913ad479e",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:34+08:00"
+  },
+  "32597749e512183717a5d029": {
+    "title": "参与 Servo 开发，为所有人改善 Web 平台",
+    "terms": [
+      "Servo",
+      "Web 平台",
+      "平台开发"
+    ],
+    "source_hash": "1405b5e916d54f2e53c00be4",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:34+08:00"
+  },
+  "501251be32fd17e0e8a5907a": {
+    "title": "无锁编程：一种思维模型（2023）",
+    "terms": [
+      "无锁编程",
+      "思维模型",
+      "并发编程",
+      "2023"
+    ],
+    "source_hash": "58c43cb9402c4513a155c0db",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:34+08:00"
+  },
+  "97a4c44464d37f9602435172": {
+    "title": "Flash 的消亡",
+    "terms": [
+      "Flash",
+      "消亡"
+    ],
+    "source_hash": "7e036fa750417e94b9797199",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:34+08:00"
+  },
+  "1afa28373c1323a3d1f8b49d": {
+    "title": "Apple 有一个私有 CSS 属性，可为网页内容添加 Liquid Glass 效果",
+    "terms": [
+      "Apple",
+      "CSS",
+      "私有属性",
+      "网页内容",
+      "Liquid Glass"
+    ],
+    "source_hash": "e863806ac16be945aa96c497",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:34+08:00"
+  },
+  "1fca7861f84a7c2aff53b8d6": {
+    "title": "Guix 部署于 Top-500 超级计算机 Adastra",
+    "terms": [
+      "Guix",
+      "Top-500",
+      "超级计算机",
+      "Adastra"
+    ],
+    "source_hash": "444972c1a19b912fb7ec277e",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:34+08:00"
+  },
+  "60d2db6567f53f8be90579bf": {
+    "title": "你最喜欢的数据库简化 WHERE 筛选条件的效果如何？",
+    "terms": [
+      "数据库",
+      "WHERE",
+      "筛选条件",
+      "查询"
+    ],
+    "source_hash": "5fd4de18557dc426d51a38e3",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:34+08:00"
+  },
+  "95127457eb7d09a87a58f444": {
+    "title": "更宽松的赋值表达式语法",
+    "terms": [
+      "赋值表达式",
+      "语法",
+      "表达式语法"
+    ],
+    "source_hash": "5d674ea5ceb425cff2653852",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:34+08:00"
+  },
+  "db01cf9ad4823af01c2f6c9e": {
+    "title": "OpenWrt 25.12.7 - 服务版本",
+    "terms": [
+      "OpenWrt",
+      "25.12.7",
+      "服务版本",
+      "发布版本"
+    ],
+    "source_hash": "09fe68ac9407e1abeec1d16a",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:34+08:00"
+  },
+  "af5d009aa8c8d0438f98860e": {
+    "title": "rammux：我们为什么编写自己的 TCP 多路复用器",
+    "terms": [
+      "rammux",
+      "TCP",
+      "多路复用器",
+      "多路复用"
+    ],
+    "source_hash": "70870944ead773713c18d7c9",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:34+08:00"
+  },
+  "a9da4103bed90ac152a364ab": {
+    "title": "Xen、NVMM 和 ZFS 底层的 NetBSD",
+    "terms": [
+      "NetBSD",
+      "Xen",
+      "NVMM",
+      "ZFS"
+    ],
+    "source_hash": "0444c1db42defb946508cbc4",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:34+08:00"
+  },
+  "f8cc2260538922067f2c41d2": {
+    "title": "你这周在做什么？",
+    "terms": [
+      "本周",
+      "工作",
+      "计划"
+    ],
+    "source_hash": "f8e22e437e00c075e8c26427",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:34+08:00"
+  },
+  "8a91a0729169c0a427dff115": {
+    "title": "从 HCP Terraform 迁移到 OpenTofu：我们的经验",
+    "terms": [
+      "HCP Terraform",
+      "OpenTofu",
+      "迁移",
+      "经验"
+    ],
+    "source_hash": "12b363025c659a9b0969f992",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:34+08:00"
+  },
+  "da63d3008a5d6e54b6a19a45": {
+    "title": "用图表回顾 Curl 2026",
+    "terms": [
+      "Curl",
+      "2026",
+      "图表",
+      "年度回顾"
+    ],
+    "source_hash": "e9e289b2803fccf287de0cb2",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:34+08:00"
+  },
+  "07b384c36d0f53ac2539ca71": {
+    "title": "Temporal v1.0：temporal_rs 现在就是 temporal",
+    "terms": [
+      "Temporal",
+      "v1.0",
+      "temporal_rs"
+    ],
+    "source_hash": "c52a6a37f3235cd4a0da9764",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:34+08:00"
+  },
+  "58c090ac39ef9db66bd25fc5": {
+    "title": "向 C 致敬：curl",
+    "terms": [
+      "C 语言",
+      "curl",
+      "致敬"
+    ],
+    "source_hash": "51a6fe2b14eda22f1f66aac1",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:34+08:00"
+  },
+  "8e8fbe7ca882a307d1fc11f7": {
+    "title": "GitHub Apps 现在信任 Actions 工作流作为凭证",
+    "terms": [
+      "GitHub Apps",
+      "Actions 工作流",
+      "凭证",
+      "信任"
+    ],
+    "source_hash": "63134225b273c22a737da73a",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:34+08:00"
+  },
+  "48857fa8de9b8c021da70159": {
+    "title": "Git 2.98 亮点",
+    "terms": [
+      "Git",
+      "2.98",
+      "亮点"
+    ],
+    "source_hash": "75c5231d845bfc112c8f14f8",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:34+08:00"
+  },
+  "dddb47cfb9befdde06702ce4": {
+    "title": "试行限制 AI 自我改进的速度",
+    "terms": [
+      "AI",
+      "人工智能",
+      "自我改进",
+      "速度限制"
+    ],
+    "source_hash": "4bd5d593403ee2a11898b7bc",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:34+08:00"
+  },
+  "2d83cc92713d29fbca219ec1": {
+    "title": "“我不能把那个 tokenizer 给你”",
+    "terms": [
+      "tokenizer",
+      "分词器"
+    ],
+    "source_hash": "b34efafdbd3d083c1047dd96",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:34+08:00"
+  },
+  "5685e97eef09b169923c7dd9": {
+    "title": "Opus 5.6 与 Sonnet 5.6",
+    "terms": [
+      "Opus",
+      "Sonnet",
+      "5.6"
+    ],
+    "source_hash": "47e931d025c39d5952018111",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:44+08:00"
+  },
+  "5cc96a65f76fa24294d003f5": {
+    "title": "Pi Roam",
+    "terms": [
+      "Pi Roam"
+    ],
+    "source_hash": "47765f6edd669f0b468a6b38",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:44+08:00"
+  },
+  "fa3810a23f369f11a8f929b1": {
+    "title": "上传你的智能体日志，加速开源大语言模型研究",
+    "terms": [
+      "智能体日志",
+      "智能体",
+      "开源",
+      "大语言模型",
+      "研究"
+    ],
+    "source_hash": "d630e3e06d3e5128c185f3d9",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:44+08:00"
+  },
+  "b285b7b2d59b1061f852f6d6": {
+    "title": "OpenAI Voyager",
+    "terms": [
+      "OpenAI",
+      "Voyager"
+    ],
+    "source_hash": "85f959800240b47f04db5297",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:44+08:00"
+  },
+  "3fc99634c5c67d06b0521e58": {
+    "title": "Google Antigravity 登陆 Android 和 iOS",
+    "terms": [
+      "Google Antigravity",
+      "Android",
+      "iOS"
+    ],
+    "source_hash": "1e403fa42c73c668a3c985e5",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:44+08:00"
+  },
+  "268ed2e6b60f4ecd2dae4d24": {
+    "title": "GPT‑Ada 帮助物理学家推进数十年来的难题",
+    "terms": [
+      "GPT‑Ada",
+      "物理学家",
+      "数十年",
+      "难题"
+    ],
+    "source_hash": "06d31215e033dcd6110e5bff",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:44+08:00"
+  },
+  "4ac5b262c4fe0017cb35fcc6": {
+    "title": "Kimi K3.2 Flash",
+    "terms": [
+      "Kimi",
+      "K3.2 Flash"
+    ],
+    "source_hash": "805538982a614d4f55039544",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:44+08:00"
+  },
+  "4c1c715b4d630bf66b26edf7": {
+    "title": "Opus 5.6 阻止数论和代数几何领域的任何研究",
+    "terms": [
+      "Opus 5.6",
+      "数论",
+      "代数几何",
+      "研究"
+    ],
+    "source_hash": "d9f960a163422ec15fc5753d",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:44+08:00"
+  },
+  "75d5d63c041b7053bfa96b02": {
+    "title": "skills.sh 上的 4k 个恶意智能体技能会投放 Windows 信息窃取程序",
+    "terms": [
+      "skills.sh",
+      "恶意智能体技能",
+      "Windows",
+      "信息窃取程序"
+    ],
+    "source_hash": "3592b4a62425b5bbb6e9c7ba",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:44+08:00"
+  },
+  "ec72f50c0de598244bfef97d": {
+    "title": "Darktable 5.8",
+    "terms": [
+      "Darktable",
+      "5.8"
+    ],
+    "source_hash": "176b71954a5e6b72025793e9",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:44+08:00"
+  },
+  "fa68a83edd6526f18fd8e437": {
+    "title": "DeepSeek 的定价可能正促使 Anthropic 影响政府监管",
+    "terms": [
+      "DeepSeek",
+      "定价",
+      "Anthropic",
+      "政府监管"
+    ],
+    "source_hash": "55054156d79cb7ccb27d208e",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:44+08:00"
+  },
+  "e64e90ec67fe8191ed3224e1": {
+    "title": "Apple Container (2025)",
+    "terms": [
+      "Apple Container",
+      "容器",
+      "2025"
+    ],
+    "source_hash": "8896d3ba81dc34b5508ff5b3",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:44+08:00"
+  },
+  "b102de6a02d4fa01beb87f4d": {
+    "title": "现任国会议员与 Anthropic 有关联",
+    "terms": [
+      "国会议员",
+      "Anthropic",
+      "关联"
+    ],
+    "source_hash": "952b3b509e8f47ccee47afe5",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:44+08:00"
+  },
+  "8d01f4ba37d21199954519ab": {
+    "title": "Nvidia 和 SpaceXSI 加入 Frontier Model Forum",
+    "terms": [
+      "Nvidia",
+      "SpaceXSI",
+      "Frontier Model Forum"
+    ],
+    "source_hash": "20b98cc4dbe20d28b48bcb6d",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:44+08:00"
+  },
+  "713f7e188f17eb3e10a957cd": {
+    "title": "macOS Golden Gate 27.3.1 已发布",
+    "terms": [
+      "macOS",
+      "Golden Gate",
+      "27.3.1"
+    ],
+    "source_hash": "b1c07fa9d3efe22c9659f24f",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:44+08:00"
+  },
+  "f6c96cfd186acd400120c1d4": {
+    "title": "约翰·勒卡雷一部失传的、以乔治·史迈利为主角的中篇小说在牛津被发现",
+    "terms": [
+      "约翰·勒卡雷",
+      "乔治·史迈利",
+      "中篇小说",
+      "牛津"
+    ],
+    "source_hash": "b22ee4fe22790dff0d081620",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:44+08:00"
+  },
+  "a2520891efbc18422e43fd7c": {
+    "title": "将 SDLC 变成一个循环，让智能体构建软件并成为软件",
+    "terms": [
+      "SDLC",
+      "智能体",
+      "软件",
+      "循环"
+    ],
+    "source_hash": "64179dbfb0e61377e46ab162",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:44+08:00"
+  },
+  "ebbb6d3c4df0cd64697fce35": {
+    "title": "OLS 与自下而上的预测协调：权重决定胜负",
+    "terms": [
+      "OLS",
+      "自下而上",
+      "预测协调",
+      "权重"
+    ],
+    "source_hash": "f21f01ae5952be32897b1767",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:44+08:00"
+  },
+  "ddc79daef4490be2be1d6432": {
+    "title": "我向所有开发 TLA+ 模型检查器的人发起挑战",
+    "terms": [
+      "TLA+",
+      "模型检查器",
+      "挑战"
+    ],
+    "source_hash": "b6c7bc5888a138888524a9ec",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:44+08:00"
+  },
+  "fc062285d4c4c6ddf255857a": {
+    "title": "保护 hyper 的成本不断上升",
+    "terms": [
+      "hyper",
+      "保护",
+      "成本"
+    ],
+    "source_hash": "5b4b38e4100c3bac306d88db",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:44+08:00"
+  },
+  "0c89e27ef4b0a8f79835fc9e": {
+    "title": "编程语言理论中的 AI：一篇立场论文",
+    "terms": [
+      "编程语言",
+      "理论",
+      "AI",
+      "立场论文"
+    ],
+    "source_hash": "e43dc651093a7fed3c7249e2",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:44+08:00"
+  },
+  "23d84a073be6a71056f27def": {
+    "title": "Spritely Goblins v0.19.0：端到端加密中继",
+    "terms": [
+      "Spritely Goblins",
+      "v0.19.0",
+      "端到端加密",
+      "中继"
+    ],
+    "source_hash": "4e7cab7b455c4cb13853f934",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:44+08:00"
+  },
+  "862fca16a1316ba2553d10b6": {
+    "title": "调查 Pangram 的误报并构建我自己的 AI 检测器",
+    "terms": [
+      "Pangram",
+      "误报",
+      "AI 检测器"
+    ],
+    "source_hash": "60c57378012c0736947bd623",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:44+08:00"
+  },
+  "5a9ec0f9dd2e8314fff05783": {
+    "title": "享受错过的乐趣",
+    "terms": [
+      "错过的乐趣",
+      "JOMO"
+    ],
+    "source_hash": "f948374d34f24a641007712f",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:44+08:00"
+  },
+  "61de1f27dbe1b4605ebe567b": {
+    "title": "再见，ETAOIN SHRDLU——纽约时报铅字排版的最后一天（1978）",
+    "terms": [
+      "ETAOIN SHRDLU",
+      "铅字排版",
+      "纽约时报",
+      "1978"
+    ],
+    "source_hash": "c41889e7c83e563798133f64",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:55+08:00"
+  },
+  "b7b693c1c33deee013485ced": {
+    "title": "2027 年将是 Rust 的关键一年",
+    "terms": [
+      "2027 年",
+      "Rust",
+      "关键一年"
+    ],
+    "source_hash": "3d847bf496d2c7f5d7ba519d",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:55+08:00"
+  },
+  "903f77cb9f62cc9717fa01e6": {
+    "title": "Dirigo：快速、小巧的 Clojure HTTP 请求路由引擎",
+    "terms": [
+      "Dirigo",
+      "Clojure",
+      "HTTP",
+      "请求路由",
+      "路由引擎"
+    ],
+    "source_hash": "128a720f9b3f0a0677217b83",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:55+08:00"
+  },
+  "b6f4d6fa8f3d0e15e47b55d5": {
+    "title": "用于裸机 Piet 程序的可执行 PNG",
+    "terms": [
+      "裸机",
+      "Piet",
+      "可执行 PNG",
+      "程序"
+    ],
+    "source_hash": "3bf4fa9615d3626fcfa63837",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:55+08:00"
+  },
+  "c5124d2e2b1641b520dd0347": {
+    "title": "快速 ISO 周日期算法",
+    "terms": [
+      "ISO 周日期",
+      "日期算法",
+      "算法"
+    ],
+    "source_hash": "47b584fded29e14b3b504d58",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:55+08:00"
+  },
+  "a82e5cd254d6df7df1bb09a3": {
+    "title": "小型网站的可发现性危机（2021）",
+    "terms": [
+      "小型网站",
+      "可发现性",
+      "危机",
+      "2021"
+    ],
+    "source_hash": "b73cde33d87f0cbbeed643cc",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:55+08:00"
+  },
+  "ca2c16c6027d5bfb9019f8ab": {
+    "title": "将单元素数组扩展为包含 85070591730234615847396907784232501249 个元素的数组",
+    "terms": [
+      "单元素数组",
+      "数组",
+      "扩展",
+      "85070591730234615847396907784232501249 个元素"
+    ],
+    "source_hash": "2f6af299cabbc0975a8d2a60",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:55+08:00"
+  },
+  "e2f80016cb3062ff4ec74e8b": {
+    "title": "仅用 1024 字节揭示你的字符编码",
+    "terms": [
+      "1024 字节",
+      "字符编码",
+      "编码"
+    ],
+    "source_hash": "25e939d67b7fe04f7784503c",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:55+08:00"
+  },
+  "e5c45cda0f7378937ff13689": {
+    "title": "Excel 中的抖动物理效果",
+    "terms": [
+      "Excel",
+      "抖动",
+      "物理效果"
+    ],
+    "source_hash": "c1431af7d673c87d6ec35573",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:55+08:00"
+  },
+  "8291757cc64d26cfdbfbe4a9": {
+    "title": "libcBench——跨 libc、ISA 级别和平台的 Libc 字符串/内存函数基准测试",
+    "terms": [
+      "libcBench",
+      "libc",
+      "ISA",
+      "字符串函数",
+      "内存函数",
+      "基准测试"
+    ],
+    "source_hash": "76dfb36e08c2ab9a92ef31fc",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:55+08:00"
+  },
+  "d237b79d91b0c681e0bfa13e": {
+    "title": "证明与提示词",
+    "terms": [
+      "证明",
+      "提示词"
+    ],
+    "source_hash": "1fa9b32b3b04adae4dcf7d1b",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:55+08:00"
+  },
+  "b7754931dae48eeceacd657a": {
+    "title": "气象学：逆周期昼夜循环",
+    "terms": [
+      "气象学",
+      "逆周期",
+      "昼夜循环"
+    ],
+    "source_hash": "475144ad88ae74dea73130d2",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:55+08:00"
+  },
+  "f0aa58e771a10bd306360003": {
+    "title": "tufazip：学习压缩维基百科的 10 亿字节",
+    "terms": [
+      "tufazip",
+      "压缩",
+      "维基百科",
+      "10 亿字节"
+    ],
+    "source_hash": "ffd0fb5947eb1cb7d0f31241",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:55+08:00"
+  },
+  "3e5bf4c21d6822ce0689b26b": {
+    "title": "Mistral Discovery：科学家手中的前沿 AI",
+    "terms": [
+      "Mistral Discovery",
+      "科学家",
+      "前沿 AI"
+    ],
+    "source_hash": "36a0339e51153a354667003b",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:55+08:00"
+  },
+  "dd3a5bb2e1da0ec789bacc4c": {
+    "title": "Starship 被接住",
+    "terms": [
+      "Starship",
+      "接住"
+    ],
+    "source_hash": "8294db996fe5111db2d9226d",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:55+08:00"
+  },
+  "8b2808fad620a8eeb5ebc209": {
+    "title": "Apple Silicon M1-M6 上的 Linux",
+    "terms": [
+      "Linux",
+      "Apple Silicon",
+      "M1-M6"
+    ],
+    "source_hash": "ec7a6c0253dc6be8708186b3",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:55+08:00"
+  },
+  "b361b9be7639a0c796986edc": {
+    "title": "在 HN 上说：给 /newest 中有趣的故事点赞",
+    "terms": [
+      "HN",
+      "点赞",
+      "有趣的故事",
+      "/newest"
+    ],
+    "source_hash": "e8da5da8888d575cf8af9086",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:55+08:00"
+  },
+  "9977487bdcb96acaa1bbcfd1": {
+    "title": "子宫内膜异位症：一种类似癌症的现象",
+    "terms": [
+      "子宫内膜异位症",
+      "癌症",
+      "现象"
+    ],
+    "source_hash": "48ac4bb0f6232dc7015c80ad",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:55+08:00"
+  },
+  "0f2bafe3b2d017afed39bd07": {
+    "title": "OpenRouter 推出“Verified ZDR”",
+    "terms": [
+      "OpenRouter",
+      "Verified ZDR",
+      "ZDR"
+    ],
+    "source_hash": "aaa0189160d57ac45cf1a99b",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:55+08:00"
+  },
+  "f18b22b215bb0ed7d4f45f06": {
+    "title": "Blood 编程语言",
+    "terms": [
+      "Blood",
+      "编程语言"
+    ],
+    "source_hash": "3efee3680c40c3c05e514d86",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:55+08:00"
+  },
+  "6cdf0e13e21924d2c44e0fe5": {
+    "title": "纽约州州长否决对开放网络的威胁",
+    "terms": [
+      "纽约州州长",
+      "开放网络",
+      "否决"
+    ],
+    "source_hash": "44698dc817fe28aa2d27677c",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:55+08:00"
+  },
+  "a65328679000da74be7b2508": {
+    "title": "克林特·伊斯特伍德逝世，享年 96 岁",
+    "terms": [
+      "克林特·伊斯特伍德",
+      "逝世",
+      "96 岁"
+    ],
+    "source_hash": "0c8e50565a2ab74d1ca9dd79",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:55+08:00"
+  },
+  "3dfee51dbd73b060c5cb76ee": {
+    "title": "Google 让 Gemini 重回前沿",
+    "terms": [
+      "Google",
+      "Gemini",
+      "前沿"
+    ],
+    "source_hash": "add7276d874567cdcf9a0123",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:55+08:00"
+  },
+  "a247a6467907a018abf166aa": {
+    "title": "问 HN：你在 2026 年读过的最好的一本书是什么？",
+    "terms": [
+      "HN",
+      "2026 年",
+      "书",
+      "最好"
+    ],
+    "source_hash": "08aa0ed8e63eb1f449b208b5",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:57:55+08:00"
+  },
+  "4a827bcadd8a6edf0138e8da": {
+    "title": "Cloudflare 的负责任 AI 页面不再声称他们不会用你的数据训练 LLM",
+    "terms": [
+      "Cloudflare",
+      "负责任 AI",
+      "LLM",
+      "训练数据"
+    ],
+    "source_hash": "40e40f07b544ed2ba2737d9e",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:58:00+08:00"
+  },
+  "19e67a7be94f9813130c7ec1": {
+    "title": "Mistral 推出新的 Max-Tier：Vibe 用量达 1.8k 美元",
+    "terms": [
+      "Mistral",
+      "Max-Tier",
+      "Vibe",
+      "用量",
+      "1.8k 美元"
+    ],
+    "source_hash": "365211c00aa4990109e5e7ed",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:58:00+08:00"
+  },
+  "01ea37c2462996ba5dc5618d": {
+    "title": "Anthropic 的 Crypto-Notes",
+    "terms": [
+      "Anthropic",
+      "Crypto-Notes"
+    ],
+    "source_hash": "72a17b8d2ff1c26d22893a25",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:58:00+08:00"
+  },
+  "20118a856f76e940230590b4": {
+    "title": "5 项现在就能用的 Spark 4.3 功能：从 ASOF JOIN 到 ZIP 读取",
+    "terms": [
+      "Spark 4.3",
+      "功能",
+      "ASOF JOIN",
+      "ZIP",
+      "读取"
+    ],
+    "source_hash": "385b40289e556426c97732e6",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:58:00+08:00"
+  },
+  "80968acf44d96d10ea4ea3bc": {
+    "title": "如何暂停 LangGraph Agent 以等待人工审批，并在关闭后恢复",
+    "terms": [
+      "LangGraph",
+      "Agent",
+      "暂停",
+      "人工审批",
+      "恢复"
+    ],
+    "source_hash": "442c5c6609554b6fd1b26e1d",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:58:00+08:00"
+  },
+  "7e60241a8b0de5f78b209848": {
+    "title": "《Pragmatic Engineer》征文挑战：类别获奖者及值得一读的文章（第 2 部分）",
+    "terms": [
+      "Pragmatic Engineer",
+      "征文挑战",
+      "获奖者",
+      "文章",
+      "第 2 部分"
+    ],
+    "source_hash": "f77c262e5dd6fee6448c1be9",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-23T13:58:00+08:00"
   }
 }
