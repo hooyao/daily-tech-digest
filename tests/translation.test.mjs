@@ -37,6 +37,50 @@ test('strict, complete, order-independent mapping from short IDs; no fabricated 
   }
 });
 
+test('name-only titles can stay unchanged, but arbitrary English output is rejected with its short ID', () => {
+  const rows = [{id:'a',title:'Pi Roam'},{id:'b',title:original}];
+  const items = [{id:'T01',title:'Pi Roam',terms:['Pi Roam']},{id:'T02',title,terms}];
+  const parse = () => parseTranslations(JSON.stringify({items}), rows, model, time);
+  assert.equal(parse().get('a').title,'Pi Roam');
+  items[0].title = 'Invented product';
+  assert.throws(parse,/Translation T01: Invalid archive Chinese title/);
+  items[0].title = 'Pi Roam ';
+  assert.throws(parse,/Translation T01: Invalid archive Chinese title/);
+});
+
+test('an unchanged product name in a later batch does not block the edition; stale names still need translation', async t => {
+  const dir=await mkdtemp(join(tmpdir(),'luna-names-'));
+  t.after(()=>rm(dir,{recursive:true,force:true}));
+  const path=join(dir,'archive'), out=join(dir,'dist');
+  const headlines=[original,'Second article','Pi Roam','OpenAI Voyager'];
+  const ingest = () => sync({path,out,now:Date.parse(time),collect:async()=>[{
+    status:{id:'airbnb',http:200,redirects:[]},entries:headlines.map((headline,index)=>({
+      id:String(index),title:headline,url:`https://example.org/${index}`,published_at:time,body:'Short excerpt'
+    }))
+  }]});
+  await ingest();
+  const bytes = () => Promise.all(['cache/2026/11.json','status/2026/11.json','state.json'].map(f=>readFile(join(path,f),'utf8')));
+  const before=await bytes();
+  const options={path,out,batchSize:2,resolve:async()=>model,run:async({items})=>JSON.stringify({
+    items:items.map(({id,title:source})=>({id,title:headlines.indexOf(source)<2 ? title : source,terms:[source]}))
+  })};
+  assert.equal(await translate(options),4);
+  assert.deepEqual(await bytes(),before);
+  const store=await load(path);
+  const files=buildFiles(store), meta=files['manifest.json'].months['2026-11'];
+  assert.equal(Object.keys(files[meta.translations]).length,4);
+  assert.deepEqual(files[meta.search].map(row=>row.title),[title,title,'Pi Roam','OpenAI Voyager']);
+  assert.equal(await translate({...options,resolve:()=>assert.fail('no repeated model discovery')}),0);
+  headlines[2]='Pi Roam 2';
+  await ingest();
+  const changed=buildFiles(await load(path)), updated=changed['manifest.json'].months['2026-11'];
+  assert.deepEqual(changed[updated.translations],{});
+  assert.doesNotMatch(changed[updated.search].find(row=>row.original==='Pi Roam 2').text,/\bpi roam\b(?! 2)/);
+  assert.equal(await translate(options),1);
+  const rebuilt=buildFiles(await load(path)), complete=rebuilt['manifest.json'].months['2026-11'];
+  assert.equal(Object.keys(rebuilt[complete.translations]).length,4);
+});
+
 test('translation covers every date and skipped links; unchanged titles cost nothing and stale translations are hidden', async t => {
   const dir=await mkdtemp(join(tmpdir(),'luna-test-'));
   t.after(()=>rm(dir,{recursive:true,force:true}));
