@@ -380,5 +380,245 @@
     "model": "gpt-6-luna",
     "prompt_version": 4,
     "generated_at": "2026-12-22T14:53:42+08:00"
+  },
+  "ddc79daef4490be2be1d6432": {
+    "title": "我向所有编写 TLA+ 模型检查器的人发起挑战",
+    "category": "formal",
+    "tags": [
+      "TLA+",
+      "模型检查"
+    ],
+    "order": 0,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00",
+    "intro": "作者指出，2026 年初有两种 TLA+ 模型检查器，而年底前已出现 22 种，并向新实现者提出挑战。"
+  },
+  "8291757cc64d26cfdbfbe4a9": {
+    "title": "libcBench：跨 libc、指令集和平台的字符串与内存函数基准测试",
+    "category": "systems",
+    "tags": [
+      "libc",
+      "基准测试"
+    ],
+    "order": 1,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
+  },
+  "8b2808fad620a8eeb5ebc209": {
+    "title": "在 Apple Silicon M1–M6 上运行 Linux",
+    "category": "systems",
+    "tags": [
+      "Linux",
+      "Apple Silicon"
+    ],
+    "order": 2,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
+  },
+  "f0aa58e771a10bd306360003": {
+    "title": "tufazip：学习压缩十亿字节的维基百科内容",
+    "category": "systems",
+    "tags": [
+      "压缩"
+    ],
+    "order": 3,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
+  },
+  "c5124d2e2b1641b520dd0347": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
+  },
+  "b6f4d6fa8f3d0e15e47b55d5": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
+  },
+  "a65328679000da74be7b2508": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
+  },
+  "4a827bcadd8a6edf0138e8da": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
+  },
+  "19e67a7be94f9813130c7ec1": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
+  },
+  "23d84a073be6a71056f27def": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
+  },
+  "f18b22b215bb0ed7d4f45f06": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
+  },
+  "0f2bafe3b2d017afed39bd07": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
+  },
+  "01ea37c2462996ba5dc5618d": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
+  },
+  "3dfee51dbd73b060c5cb76ee": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
+  },
+  "dd3a5bb2e1da0ec789bacc4c": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
+  },
+  "b7754931dae48eeceacd657a": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
+  },
+  "e5c45cda0f7378937ff13689": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
+  },
+  "e2f80016cb3062ff4ec74e8b": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
+  },
+  "fc062285d4c4c6ddf255857a": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
+  },
+  "61de1f27dbe1b4605ebe567b": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
+  },
+  "ca2c16c6027d5bfb9019f8ab": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
+  },
+  "d237b79d91b0c681e0bfa13e": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
+  },
+  "b361b9be7639a0c796986edc": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
+  },
+  "3e5bf4c21d6822ce0689b26b": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
+  },
+  "a247a6467907a018abf166aa": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
+  },
+  "b7b693c1c33deee013485ced": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
+  },
+  "903f77cb9f62cc9717fa01e6": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
+  },
+  "9977487bdcb96acaa1bbcfd1": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
+  },
+  "0c89e27ef4b0a8f79835fc9e": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
+  },
+  "862fca16a1316ba2553d10b6": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
+  },
+  "a82e5cd254d6df7df1bb09a3": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
+  },
+  "5a9ec0f9dd2e8314fff05783": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
+  },
+  "6cdf0e13e21924d2c44e0fe5": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
+  },
+  "7e60241a8b0de5f78b209848": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
+  },
+  "20118a856f76e940230590b4": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
+  },
+  "80968acf44d96d10ea4ea3bc": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-23T14:21:25+08:00"
   }
 }
