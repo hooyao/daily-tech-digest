@@ -18,7 +18,8 @@ export function parseTranslations(raw, rows, model, generated_at) {
     const row = pending.get(item.id);
     if (!row) throw new Error('Unknown or duplicate translation ID');
     const value = { title:item.title, terms:item.terms, source_hash:hash(row.title), model, generated_at };
-    validateTranslation(value);
+    try { validateTranslation(value); }
+    catch (error) { throw new Error(`Translation ${item.id}: ${error.message}`, { cause:error }); }
     translations.set(row.id,value);
     pending.delete(item.id);
   }

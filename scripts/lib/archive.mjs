@@ -29,7 +29,8 @@ export function validateNote(note) {
 
 export function validateTranslation(t) {
   check(obj(t) && Object.keys(t).every(k => ['title','terms','model','source_hash','generated_at'].includes(k)), 'translation fields');
-  check(str(t.title, 500) && /\p{Script=Han}/u.test(t.title), 'Chinese title');
+  // Name-only titles can stay unchanged, but must match the recorded source hash.
+  check(str(t.title, 500) && (/\p{Script=Han}/u.test(t.title) || hash(t.title) === t.source_hash), 'Chinese title');
   check(Array.isArray(t.terms) && t.terms.length >= 1 && t.terms.length <= 10 && t.terms.every(w => str(w, 80)), 'title terms');
   check(key(t.source_hash) && str(t.model, 100) && str(t.generated_at, 50) && Number.isFinite(Date.parse(t.generated_at)), 'translation metadata');
 }
