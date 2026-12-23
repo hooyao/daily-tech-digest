@@ -2255,5 +2255,805 @@
     "aliases": [
       "40fd82345052687f64f9f461"
     ]
+  },
+  {
+    "id": "ddc79daef4490be2be1d6432",
+    "date": "2026-12-23",
+    "feed_id": "computer-things",
+    "source": "Computer Things",
+    "title": "My challenge to everyone making TLA+ model checkers",
+    "published_at": "2026-12-22T17:07:43.000Z",
+    "excerpt": "Sir, another vibe-coded TLA+ model checker has appeared —Andrew Helwer, every three days now At the beginning of 2026, there were two TLA+ model checkers: TLC (the official one bundled with the tools) and Apalache. As of one week before the end of 2026, there are 22 TLA+ model checkers. Many of them are claiming to che",
+    "quality": "excerpt",
+    "truncated": true,
+    "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+    "discussions": [],
+    "aliases": [
+      "899ac08a57a66b112d8621e6"
+    ]
+  },
+  {
+    "id": "fc062285d4c4c6ddf255857a",
+    "date": "2026-12-23",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "The Rising Cost of Securing hyper",
+    "published_at": "2026-12-22T18:05:54.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/pejtxv/rising_cost_securing_hyper",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "6f05d10e2123c288c2ccfed1"
+    ]
+  },
+  {
+    "id": "0c89e27ef4b0a8f79835fc9e",
+    "date": "2026-12-23",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "AI in programming languages theory: a position paper",
+    "published_at": "2026-12-22T10:59:44.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/azcrgi/ai_programming_languages_theory",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "0e0315361fac09c5b3d1ba15"
+    ]
+  },
+  {
+    "id": "23d84a073be6a71056f27def",
+    "date": "2026-12-23",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Spritely Goblins v0.19.0: End-to-end encrypted relays",
+    "published_at": "2026-12-22T21:30:20.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/ykqvgb/spritely_goblins_v0_19_0_end_end_encrypted",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "99ab90a55882aef86fca2543"
+    ]
+  },
+  {
+    "id": "862fca16a1316ba2553d10b6",
+    "date": "2026-12-23",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Investigating Pangram's false positives and building my own AI detector",
+    "published_at": "2026-12-22T10:13:44.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "d8bb5790ce2588bdc3a1523d"
+    ]
+  },
+  {
+    "id": "5a9ec0f9dd2e8314fff05783",
+    "date": "2026-12-23",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "The Joy of Missing Out",
+    "published_at": "2026-12-22T05:42:17.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://luminousmen.com/post/the-joy-of-missing-out/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/givqzm/joy_missing_out",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "ad8f10b7f35958a6d38dcf2e"
+    ]
+  },
+  {
+    "id": "61de1f27dbe1b4605ebe567b",
+    "date": "2026-12-23",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Farewell ETAOIN SHRDLU – The last day of hot metal typesetting at the NYT (1978)",
+    "published_at": "2026-12-22T17:46:14.000Z",
+    "excerpt": "This short film, documenting the transition from hot-metal typesetting to a computerized photographic production process, felt as relevant as it could ever be as many of us go through grief over what our craft has become. The end of an era. It was good while it lasted. Crying won’t help. Comments",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://vimeo.com/127605643",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/c3miur/farewell_etaoin_shrdlu_last_day_hot_metal",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "d1a6862cc8b663365fa05e59"
+    ]
+  },
+  {
+    "id": "b7b693c1c33deee013485ced",
+    "date": "2026-12-23",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "2027 will be a pivotal year for Rust",
+    "published_at": "2026-12-22T14:51:38.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/mywfba/2027_will_be_pivotal_year_for_rust",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "5a5eaaea7a0ab4c61b74eddd"
+    ]
+  },
+  {
+    "id": "903f77cb9f62cc9717fa01e6",
+    "date": "2026-12-23",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Dirigo: A fast and small Clojure HTTP request router engine",
+    "published_at": "2026-12-22T14:33:20.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.alexvear.com/blog/dirigo/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/neinfz/dirigo_fast_small_clojure_http_request",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "ab469635cbfcde43bcae3fec"
+    ]
+  },
+  {
+    "id": "b6f4d6fa8f3d0e15e47b55d5",
+    "date": "2026-12-23",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Executable PNGs for bare-metal Piet programs",
+    "published_at": "2026-12-23T03:02:59.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://goliath32.com/blog/piet.html",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/zlmtd2/executable_pngs_for_bare_metal_piet",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "7784d7bbc83d1b85ba6d1406"
+    ]
+  },
+  {
+    "id": "c5124d2e2b1641b520dd0347",
+    "date": "2026-12-23",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Fast ISO Week Date Algorithms",
+    "published_at": "2026-12-23T03:05:40.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.benjoffe.com/fast-iso-week-date",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/lixxuc/fast_iso_week_date_algorithms",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "0741f281c977c17a6b90d00e"
+    ]
+  },
+  {
+    "id": "a82e5cd254d6df7df1bb09a3",
+    "date": "2026-12-23",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "The Small Website Discoverability Crisis (2021)",
+    "published_at": "2026-12-22T08:52:51.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.marginalia.nu/log/19-website-discoverability-crisis",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/pvn3lv/small_website_discoverability_crisis",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "edeb37109e0b51325f84f20d"
+    ]
+  },
+  {
+    "id": "ca2c16c6027d5bfb9019f8ab",
+    "date": "2026-12-23",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Unflattening a singleton array to one with 85070591730234615847396907784232501249 elements",
+    "published_at": "2026-12-22T17:10:50.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/vrrbj3/unflattening_singleton_array_one_with",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "989bceabb18e92c1a23b36e3"
+    ]
+  },
+  {
+    "id": "e2f80016cb3062ff4ec74e8b",
+    "date": "2026-12-23",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Only 1024 bytes to reveal your character encoding",
+    "published_at": "2026-12-22T19:15:55.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://pawelgrzybek.com/only-1024-bytes-to-reveal-your-character-encoding/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/09rm6i/only_1024_bytes_reveal_your_character",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "f09e87d689704dad015fc543"
+    ]
+  },
+  {
+    "id": "e5c45cda0f7378937ff13689",
+    "date": "2026-12-23",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Jiggle physics in Excel",
+    "published_at": "2026-12-22T19:23:25.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.youtube.com/watch?v=2v4gI2tIaNg",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/r16ajs/jiggle_physics_excel",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "b2684b4f6b45f65997b89cd2"
+    ]
+  },
+  {
+    "id": "8291757cc64d26cfdbfbe4a9",
+    "date": "2026-12-23",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "libcBench — benchmark for Libc string/memory functions across libcs, ISA levels and platforms",
+    "published_at": "2026-12-22T20:42:13.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://libcbench.clickhouse.com/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/szohx4/libcbench_benchmark_for_libc_string",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "8718ae83a7016ac910f03b0c"
+    ]
+  },
+  {
+    "id": "d237b79d91b0c681e0bfa13e",
+    "date": "2026-12-23",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Proofs and Prompts",
+    "published_at": "2026-12-22T16:44:21.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://proofsandprompts.com/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/7ueqq7/proofs_prompts",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "a704ce5aa6b337c47e0f3580"
+    ]
+  },
+  {
+    "id": "b7754931dae48eeceacd657a",
+    "date": "2026-12-23",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Meteorology: Countercyclical Diurnal Cycles",
+    "published_at": "2026-12-22T19:37:44.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://matttproud.com/blog/posts/meteo-counter-cyclical.html",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/3ikyro/meteorology_countercyclical_diurnal",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "d39ef1187b03c09b83905596"
+    ]
+  },
+  {
+    "id": "f0aa58e771a10bd306360003",
+    "date": "2026-12-23",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "tufazip: Learning to Compress a Billion Bytes of Wikipedia",
+    "published_at": "2026-12-22T22:25:31.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://tufalabs.ai/research/tufazip/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/vvmqgf/tufazip_learning_compress_billion_bytes",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "557bcc9c6e32513e1a2f1bf3"
+    ]
+  },
+  {
+    "id": "3e5bf4c21d6822ce0689b26b",
+    "date": "2026-12-23",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "published_at": "2026-12-22T15:58:09.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51008586",
+        "points": 1385,
+        "comments": 273
+      }
+    ],
+    "aliases": [
+      "8c2762d77ab6818e8c740b12"
+    ]
+  },
+  {
+    "id": "dd3a5bb2e1da0ec789bacc4c",
+    "date": "2026-12-23",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Starship Caught",
+    "published_at": "2026-12-22T19:46:26.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51012156",
+        "points": 1230,
+        "comments": 656
+      }
+    ],
+    "aliases": [
+      "dc4989100d7af88a5663337d"
+    ]
+  },
+  {
+    "id": "8b2808fad620a8eeb5ebc209",
+    "date": "2026-12-23",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Linux on Apple Silicon M1-M6",
+    "published_at": "2026-12-22T13:38:26.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://aurorasilicon.org/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51006486",
+        "points": 799,
+        "comments": 661
+      }
+    ],
+    "aliases": [
+      "a5d31728bfd1736db1dfccdf"
+    ]
+  },
+  {
+    "id": "b361b9be7639a0c796986edc",
+    "date": "2026-12-23",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Tell HN: Upvote interesting stories on /newest",
+    "published_at": "2026-12-22T16:16:01.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://news.ycombinator.com/item?id=51008888",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51008888",
+        "points": 617,
+        "comments": 72
+      }
+    ],
+    "aliases": [
+      "1294dbad2f6e619a8122c3fa"
+    ]
+  },
+  {
+    "id": "9977487bdcb96acaa1bbcfd1",
+    "date": "2026-12-23",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Endometriosis: A cancer-like phenomenon",
+    "published_at": "2026-12-22T14:08:25.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.intechopen.com/chapters/1241764",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51006911",
+        "points": 517,
+        "comments": 169
+      }
+    ],
+    "aliases": [
+      "642e9052456ebcd20f4c8ab3"
+    ]
+  },
+  {
+    "id": "0f2bafe3b2d017afed39bd07",
+    "date": "2026-12-23",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "OpenRouter Introduces \"Verified ZDR\"",
+    "published_at": "2026-12-22T20:33:31.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51012951",
+        "points": 404,
+        "comments": 181
+      }
+    ],
+    "aliases": [
+      "5732f75ccd113af0bd619e7b"
+    ]
+  },
+  {
+    "id": "f18b22b215bb0ed7d4f45f06",
+    "date": "2026-12-23",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "The Blood programming language",
+    "published_at": "2026-12-22T20:37:35.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://github.com/anomalyco/blood",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51013015",
+        "points": 388,
+        "comments": 197
+      }
+    ],
+    "aliases": [
+      "4ca2c69c7c25ddd1a6a5798c"
+    ]
+  },
+  {
+    "id": "6cdf0e13e21924d2c44e0fe5",
+    "date": "2026-12-23",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "New York governor vetoes threat to the open web",
+    "published_at": "2026-12-21T22:11:36.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=50998293",
+        "points": 369,
+        "comments": 97
+      }
+    ],
+    "aliases": [
+      "58301ebc8196429258ae247c"
+    ]
+  },
+  {
+    "id": "a65328679000da74be7b2508",
+    "date": "2026-12-23",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Clint Eastwood Dead at 96",
+    "published_at": "2026-12-23T01:42:43.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51017091",
+        "points": 365,
+        "comments": 92
+      }
+    ],
+    "aliases": [
+      "f08aad273f44089c3f7c39c6"
+    ]
+  },
+  {
+    "id": "3dfee51dbd73b060c5cb76ee",
+    "date": "2026-12-23",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Google got Gemini back to the frontier",
+    "published_at": "2026-12-22T19:47:35.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51012173",
+        "points": 321,
+        "comments": 136
+      }
+    ],
+    "aliases": [
+      "837d507d1260490bbd4c5b64"
+    ]
+  },
+  {
+    "id": "a247a6467907a018abf166aa",
+    "date": "2026-12-23",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Ask HN: Best book you read in 2026?",
+    "published_at": "2026-12-22T15:24:53.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://news.ycombinator.com/item?id=51008021",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51008021",
+        "points": 275,
+        "comments": 431
+      }
+    ],
+    "aliases": [
+      "66249c2c6ba513152992af98"
+    ]
+  },
+  {
+    "id": "4a827bcadd8a6edf0138e8da",
+    "date": "2026-12-23",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "published_at": "2026-12-23T00:28:03.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://news.ycombinator.com/item?id=51016411",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51016411",
+        "points": 274,
+        "comments": 26
+      }
+    ],
+    "aliases": [
+      "fb51b0090ab55b5d11fb7866"
+    ]
+  },
+  {
+    "id": "19e67a7be94f9813130c7ec1",
+    "date": "2026-12-23",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+    "published_at": "2026-12-22T22:02:33.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://mistral.ai/pricing/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51014479",
+        "points": 212,
+        "comments": 46
+      }
+    ],
+    "aliases": [
+      "81618195d52f01e5e34c27e0"
+    ]
+  },
+  {
+    "id": "01ea37c2462996ba5dc5618d",
+    "date": "2026-12-23",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Anthropic's Crypto-Notes",
+    "published_at": "2026-12-22T19:56:29.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://github.com/anthropics/crypto-notes",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51012335",
+        "points": 179,
+        "comments": 68
+      }
+    ],
+    "aliases": [
+      "0d6774aad32cbbd7ce63f082"
+    ]
+  },
+  {
+    "id": "20118a856f76e940230590b4",
+    "date": "2026-12-23",
+    "feed_id": "tds",
+    "source": "Towards Data Science",
+    "title": "5 Spark 4.3 Features You Can Use Now, From ASOF JOIN to ZIP Reads",
+    "published_at": "2026-12-22T14:00:00.000Z",
+    "excerpt": "Each feature comes with runnable PySpark code on Windows, plus a timing test where single-task execution took a median 51.5 ms against 92.9 ms. The post 5 Spark 4.3 Features You Can Use Now, From ASOF JOIN to ZIP Reads appeared first on Towards Data Science.",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://towardsdatascience.com/5-spark-43-features-you-can-use-now-from-asof-join-to-zip-reads/",
+    "discussions": [],
+    "aliases": [
+      "57c167aa3a86b4f821d6a381"
+    ]
+  },
+  {
+    "id": "80968acf44d96d10ea4ea3bc",
+    "date": "2026-12-23",
+    "feed_id": "tds",
+    "source": "Towards Data Science",
+    "title": "How to Pause a LangGraph Agent for Human Approval and Resume It After a Shutdown",
+    "published_at": "2026-12-22T12:00:00.000Z",
+    "excerpt": "With interrupt(), SqliteSaver, and a FastAPI review page, the gate catches a gpt-4.1-mini draft that promised an unapproved $49 shipping refund. The post How to Pause a LangGraph Agent for Human Approval and Resume It After a Shutdown appeared first on Towards Data Science.",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://towardsdatascience.com/how-to-pause-a-langgraph-agent-for-human-approval-and-resume-it-after-a-shutdown/",
+    "discussions": [],
+    "aliases": [
+      "1cbbc6338ec31e5b8295d8ae"
+    ]
+  },
+  {
+    "id": "7e60241a8b0de5f78b209848",
+    "date": "2026-12-23",
+    "feed_id": "pragmatic-engineer",
+    "source": "The Pragmatic Engineer",
+    "title": "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)",
+    "published_at": "2026-12-22T15:35:03.000Z",
+    "excerpt": "Building software factories, organizational change from the inside, & reflections from veteran software engineers – plus links to 36 more essays by hands-on software professionals",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
+    "discussions": [],
+    "aliases": [
+      "9493ad6ce58bdba13956f452"
+    ]
   }
 ]
