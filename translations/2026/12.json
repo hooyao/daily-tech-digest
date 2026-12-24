@@ -1639,5 +1639,377 @@
     "source_hash": "f77c262e5dd6fee6448c1be9",
     "model": "gpt-6-luna",
     "generated_at": "2026-12-23T13:58:00+08:00"
+  },
+  "ac00329a4f2ae1d795258381": {
+    "title": "SkyMall 的 IP 地址到底出了什么鬼事？",
+    "terms": [
+      "SkyMall",
+      "IP 地址",
+      "地址"
+    ],
+    "source_hash": "1ec4f7b1097acb716dfb6bd9",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-24T13:56:35+08:00"
+  },
+  "0f2c02127f8758f33d82885b": {
+    "title": "Shellvetica 字体操作系统",
+    "terms": [
+      "Shellvetica",
+      "字体",
+      "操作系统"
+    ],
+    "source_hash": "11aef119d82166a517bd2561",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-24T13:56:35+08:00"
+  },
+  "efcef0190fd67d2c3909f282": {
+    "title": "Radicle 1.11.0",
+    "terms": [
+      "Radicle",
+      "1.11.0"
+    ],
+    "source_hash": "d09a76a2c21157f36990213f",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-24T13:56:35+08:00"
+  },
+  "59aec989157e02cc9507c37a": {
+    "title": "请直接把安全报告发邮件给我",
+    "terms": [
+      "安全报告",
+      "邮件",
+      "安全"
+    ],
+    "source_hash": "768c5ee7516a676d0001dc13",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-24T13:56:35+08:00"
+  },
+  "07b461f8422df25698975e95": {
+    "title": "轻松 14 步迁离 Gmail",
+    "terms": [
+      "迁移",
+      "Gmail",
+      "14 步"
+    ],
+    "source_hash": "58414206781303cb33cbf212",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-24T13:56:35+08:00"
+  },
+  "a3169c4dd54effaa6af0176f": {
+    "title": "Paged Out! 第 10 期",
+    "terms": [
+      "Paged Out!",
+      "第 10 期"
+    ],
+    "source_hash": "0ec50d8ce72890dc2db10d95",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-24T13:56:35+08:00"
+  },
+  "2d736305e738169c93152431": {
+    "title": "Zen 3 上的预测式存储转发",
+    "terms": [
+      "Zen 3",
+      "预测式存储转发",
+      "存储转发"
+    ],
+    "source_hash": "cd8282abe6767df111d41e7d",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-24T13:56:35+08:00"
+  },
+  "214f2c906466f58022f38741": {
+    "title": "旗舰假说被证伪，计算机科学家们大为震惊",
+    "terms": [
+      "旗舰假说",
+      "证伪",
+      "计算机科学家"
+    ],
+    "source_hash": "e9fd9ff95ffaaf23ffdf14cf",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-24T13:56:35+08:00"
+  },
+  "033bbae9508268ab34a9edbb": {
+    "title": "站在巨人的肩膀上",
+    "terms": [
+      "巨人",
+      "肩膀"
+    ],
+    "source_hash": "22685529df229fe60b17af21",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-24T13:56:35+08:00"
+  },
+  "ecf5adb378114d0f4233826d": {
+    "title": "为什么 C 可以把不完整数组当作“真正的类型”，Hare 却不行",
+    "terms": [
+      "C",
+      "不完整数组",
+      "真正的类型",
+      "Hare"
+    ],
+    "source_hash": "573a4b39c127cab590456d72",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-24T13:56:35+08:00"
+  },
+  "9c75fb467d8bbd7e74bc5525": {
+    "title": "如果你给一个模块一个子类型",
+    "terms": [
+      "模块",
+      "子类型"
+    ],
+    "source_hash": "c723a184f3b8c998180e28bc",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-24T13:56:35+08:00"
+  },
+  "f4b35c45542cca7bd5a7b72d": {
+    "title": "所以，我用 C3 重写了自己的游戏",
+    "terms": [
+      "C3",
+      "重写",
+      "游戏"
+    ],
+    "source_hash": "b7d00b31722a7ffddf7600f5",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-24T13:56:35+08:00"
+  },
+  "f05c85e3c5b7cc31a36d3790": {
+    "title": "一个存在 8 年的 Linux 内核缺陷让攻击者获得 root 权限",
+    "terms": [
+      "Linux 内核",
+      "内核缺陷",
+      "攻击者",
+      "root 权限",
+      "8 年"
+    ],
+    "source_hash": "46c00470ed936b77da36a046",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-24T13:56:35+08:00"
+  },
+  "d9348b7c5f380f962917cb5e": {
+    "title": "Super VGA 与昨日的边界",
+    "terms": [
+      "Super VGA",
+      "昨日",
+      "边界"
+    ],
+    "source_hash": "67b79b7df5b38013a811e75a",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-24T13:56:35+08:00"
+  },
+  "9ba7ffee9064becb09cf5884": {
+    "title": "Linn Rekursiv 的故事",
+    "terms": [
+      "Linn Rekursiv"
+    ],
+    "source_hash": "fc3bd26de9eca2a87bb8b53b",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-24T13:56:35+08:00"
+  },
+  "09e689a808082be6890de880": {
+    "title": "普通 Rust 比优化后的 CUDA 快 18%",
+    "terms": [
+      "Rust",
+      "CUDA",
+      "优化",
+      "快 18%"
+    ],
+    "source_hash": "f1a967f8b4c0b05585767f95",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-24T13:56:35+08:00"
+  },
+  "31ec9257d87f237d8382f768": {
+    "title": "Bloom：面向智能体开发的（进行中）设计语言",
+    "terms": [
+      "Bloom",
+      "智能体开发",
+      "设计语言"
+    ],
+    "source_hash": "b803010503eadb0d81761875",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-24T13:56:35+08:00"
+  },
+  "4c2216e7d9660320a97dd1e6": {
+    "title": "Fidget 字节码解释器中的树偏置",
+    "terms": [
+      "Fidget",
+      "字节码解释器",
+      "树偏置"
+    ],
+    "source_hash": "5ceee467b2cd78933017fd57",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-24T13:56:35+08:00"
+  },
+  "c2adbc2301fa766923655239": {
+    "title": "Moonshot Kimi 3.2 Flash",
+    "terms": [
+      "Moonshot",
+      "Kimi",
+      "3.2 Flash"
+    ],
+    "source_hash": "7f2a23463a3259a0adffe99d",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-24T13:56:35+08:00"
+  },
+  "ec8ad015e6b152f18776fdcc": {
+    "title": "Show HN：追踪 HN 社区对 AI 实验室及其模型的情绪倾向",
+    "terms": [
+      "Show HN",
+      "HN",
+      "情绪倾向",
+      "AI 实验室",
+      "模型"
+    ],
+    "source_hash": "7e1b1f47054f96a5fed9e1bb",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-24T13:56:35+08:00"
+  },
+  "6701adee8b71744610d1a2f5": {
+    "title": "Baldur's Gate II",
+    "terms": [
+      "Baldur's Gate II"
+    ],
+    "source_hash": "333276bc4a7452a8ef1beb7c",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-24T13:56:35+08:00"
+  },
+  "f284a3a6a56101eca42f8607": {
+    "title": "Opus 5.6 超越 Opus 5.5，成为最居高临下的模型",
+    "terms": [
+      "Opus 5.6",
+      "Opus 5.5",
+      "居高临下",
+      "模型"
+    ],
+    "source_hash": "75757637256c2d897dd194e9",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-24T13:56:35+08:00"
+  },
+  "2e16d8eb82605f61c7575937": {
+    "title": "普通 Rust 击败了优化后的 CUDA",
+    "terms": [
+      "Rust",
+      "CUDA",
+      "优化"
+    ],
+    "source_hash": "571bd995c09dab56321a2626",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-24T13:56:35+08:00"
+  },
+  "16cf5c3a07a6c87fabb7bbd6": {
+    "title": "Ask HN：有没有哪本书，一页就能讲清你花了好几年才学会的东西？",
+    "terms": [
+      "Ask HN",
+      "书籍",
+      "学习",
+      "知识"
+    ],
+    "source_hash": "c01152cf209fb83f29d569c7",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-24T13:56:35+08:00"
+  },
+  "3ff2213f55d0af20bbda65be": {
+    "title": "献给另一台机器的一首十四行诗",
+    "terms": [
+      "十四行诗",
+      "机器"
+    ],
+    "source_hash": "e4143ad67ff9ff4cb7a7c00a",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-24T13:56:45+08:00"
+  },
+  "77e0dab604d00e6f63841778": {
+    "title": "Neon 与 Opus 对比：我们测量了基准测试无法告诉你的内容",
+    "terms": [
+      "Neon",
+      "Opus",
+      "基准测试",
+      "测量"
+    ],
+    "source_hash": "ac3d45580c2d2e09840020c6",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-24T13:56:45+08:00"
+  },
+  "2baee512aa0230ed1c2305a7": {
+    "title": "DEA 规则永久允许通过远程医疗开具受管制药物处方",
+    "terms": [
+      "DEA",
+      "规则",
+      "远程医疗",
+      "受管制药物",
+      "处方"
+    ],
+    "source_hash": "f8de97f87e6efdf262a88a92",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-24T13:56:45+08:00"
+  },
+  "66e218e2541ce2f60ef1b3eb": {
+    "title": "我支持 ASML",
+    "terms": [
+      "支持",
+      "ASML"
+    ],
+    "source_hash": "683c403af51f21f04ae2e13b",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-24T13:56:45+08:00"
+  },
+  "84126dd3ddb2595a272cc8b5": {
+    "title": "逆向工程一款能播放圣诞曲调的 20 世纪 80 年代微型芯片（2021）",
+    "terms": [
+      "逆向工程",
+      "微型芯片",
+      "芯片",
+      "圣诞曲调",
+      "20 世纪 80 年代",
+      "2021"
+    ],
+    "source_hash": "7757b5f61ae2f671c1bce0a8",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-24T13:56:45+08:00"
+  },
+  "af2e248fe0dadfbff2cdc823": {
+    "title": "用于 AI Agent 沙箱的 Firecracker 与 gVisor 对比",
+    "terms": [
+      "Firecracker",
+      "gVisor",
+      "AI Agent",
+      "沙箱",
+      "对比"
+    ],
+    "source_hash": "577c0eb6d629dab9e1dda2ad",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-24T13:56:45+08:00"
+  },
+  "b10d416c7f61bbc0244f6322": {
+    "title": "如何在 Google Cloud 上通过行级安全与他人共享 Claude 仪表板",
+    "terms": [
+      "Google Cloud",
+      "Claude",
+      "仪表板",
+      "行级安全",
+      "共享"
+    ],
+    "source_hash": "a5a02828980cd1c85eb566af",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-24T13:56:45+08:00"
+  },
+  "85a7240e4a82cb2e1c6a9620": {
+    "title": "打造 AI 就绪的生产数据表的 7 个步骤：从数据目录到评估",
+    "terms": [
+      "AI 就绪",
+      "生产数据表",
+      "数据目录",
+      "评估",
+      "7 个步骤"
+    ],
+    "source_hash": "298f25c9ec8f554a853dc161",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-24T13:56:45+08:00"
+  },
+  "b153d72044275f4cbb12cdb3": {
+    "title": "2026 年的务实工程师",
+    "terms": [
+      "务实工程师",
+      "2026 年"
+    ],
+    "source_hash": "5b8c0ed5c60d4d177efb16b7",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-24T13:56:45+08:00"
   }
 }
