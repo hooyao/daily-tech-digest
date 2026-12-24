@@ -3055,5 +3055,757 @@
     "aliases": [
       "9493ad6ce58bdba13956f452"
     ]
+  },
+  {
+    "id": "ac00329a4f2ae1d795258381",
+    "date": "2026-12-24",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "What the hell happened to SkyMall's IP addresses?",
+    "published_at": "2026-12-23T17:31:31.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://quin.fyi/posts/skymall.html",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/92kjv2/what_hell_happened_skymall_s_ip_addresses",
+        "points": null,
+        "comments": null
+      },
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51026488",
+        "points": 149,
+        "comments": 47
+      }
+    ],
+    "aliases": [
+      "a5eca6154e75f83dc6b0c514",
+      "2cd46ed799a036b481534ea1"
+    ]
+  },
+  {
+    "id": "0f2c02127f8758f33d82885b",
+    "date": "2026-12-24",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "The Shellvetica Font Operating System",
+    "published_at": "2026-12-23T20:00:34.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://eieio.games/shellvetica/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/s1pwtn/shellvetica_font_operating_system",
+        "points": null,
+        "comments": null
+      },
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51025885",
+        "points": 989,
+        "comments": 139
+      }
+    ],
+    "aliases": [
+      "11ebd12dd364a869932ed46f",
+      "69fabf417e5562ef305a5d36"
+    ]
+  },
+  {
+    "id": "efcef0190fd67d2c3909f282",
+    "date": "2026-12-24",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Radicle 1.11.0",
+    "published_at": "2026-12-23T18:58:47.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://radicle.dev/2026/12/23/radicle-1.11.0.html",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/q0miir/radicle_1_11_0",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "d8af41ea6ab03a312ecbba9b"
+    ]
+  },
+  {
+    "id": "59aec989157e02cc9507c37a",
+    "date": "2026-12-24",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Please just email me security reports",
+    "published_at": "2026-12-23T14:38:59.000Z",
+    "excerpt": "Quick reminder. My profile and our repo's SECURITY.txt have said for years to email me to report potential security problems. Like every open source maintainer, I've seen a sharp increase in reports this year. I take security reports seriously, I try to give credit how people prefer (not at all, in the commit message, ",
+    "quality": "excerpt",
+    "truncated": true,
+    "url": "https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "fd97bc33dec22abf25515be0"
+    ]
+  },
+  {
+    "id": "07b461f8422df25698975e95",
+    "date": "2026-12-24",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Migrating off Gmail in 14 easy steps",
+    "published_at": "2026-12-23T21:12:05.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/xmh070/migrating_off_gmail_14_easy_steps",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "7674f70bc58865f117d371c8"
+    ]
+  },
+  {
+    "id": "a3169c4dd54effaa6af0176f",
+    "date": "2026-12-24",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Paged Out! Issue #10",
+    "published_at": "2026-12-23T19:59:45.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/e22jbw/paged_out_issue_10",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "7f3ab31ce95ae1c96d1c6aba"
+    ]
+  },
+  {
+    "id": "2d736305e738169c93152431",
+    "date": "2026-12-24",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Predictive store forwarding on Zen 3",
+    "published_at": "2026-12-23T14:20:08.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://hexrat.cc/pages/blog/2026_12_23",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/wpz5w2/predictive_store_forwarding_on_zen_3",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "1fdfdc3275dd5bf807de9544"
+    ]
+  },
+  {
+    "id": "214f2c906466f58022f38741",
+    "date": "2026-12-24",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+    "published_at": "2026-12-23T05:52:57.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/z1mpzo/disproof_flagship_hypothesis_leaves",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "178ee621a814e00e1aa2bb8c"
+    ]
+  },
+  {
+    "id": "033bbae9508268ab34a9edbb",
+    "date": "2026-12-24",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Standing on the shoulders of giants",
+    "published_at": "2026-12-24T01:45:53.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.paulox.net/2026/12/23/standing-on-the-shoulders-of-giants/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/rcikmo/standing_on_shoulders_giants",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "641769c65b2440af09d6d657"
+    ]
+  },
+  {
+    "id": "ecf5adb378114d0f4233826d",
+    "date": "2026-12-24",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "why c can get away with incomplete arrays being a \"real type\" but hare can't",
+    "published_at": "2026-12-23T05:12:05.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://sebsite.pw/w/20260910-incompletearrays.html",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/ydk2zi/why_c_can_get_away_with_incomplete_arrays",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "e280c21136c2a28bddf98cd6"
+    ]
+  },
+  {
+    "id": "9c75fb467d8bbd7e74bc5525",
+    "date": "2026-12-24",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "If You Give a Module a Subtype",
+    "published_at": "2026-12-24T01:50:45.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/xertbr/if_you_give_module_subtype",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "32e8fb9f515738323c623188"
+    ]
+  },
+  {
+    "id": "f4b35c45542cca7bd5a7b72d",
+    "date": "2026-12-24",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "So, I rewrote my game in C3",
+    "published_at": "2026-12-23T12:49:15.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.youtube.com/watch?v=Cz3uqZJfPNA",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/qnqjwa/so_i_rewrote_my_game_c3",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "542d11016d39f2869ddce58d"
+    ]
+  },
+  {
+    "id": "f05c85e3c5b7cc31a36d3790",
+    "date": "2026-12-24",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+    "published_at": "2026-12-23T21:50:56.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/v6qqea/8_year_old_linux_kernel_flaw_gives",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "367cf179251a03f44f4e5d79"
+    ]
+  },
+  {
+    "id": "d9348b7c5f380f962917cb5e",
+    "date": "2026-12-24",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Super VGA and the edge of yesterday",
+    "published_at": "2026-12-24T03:27:20.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/3jxdg0/super_vga_edge_yesterday",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "29538bab48d4eda52a23ac2b"
+    ]
+  },
+  {
+    "id": "9ba7ffee9064becb09cf5884",
+    "date": "2026-12-24",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "The Linn Rekursiv Story",
+    "published_at": "2026-12-23T12:30:49.000Z",
+    "excerpt": "I am linking to this because there's a new FPGA implementation. The author is looking for any original software, knowledge, expertise, or anything from anyone who used it. Comments",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://www.merlintec.com/old-self-interest/msg00259.html",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/wysxm4/linn_rekursiv_story",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "cbfc986663d42ba41a9986f3"
+    ]
+  },
+  {
+    "id": "09e689a808082be6890de880",
+    "date": "2026-12-24",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Beating optimized CUDA by 18% with ordinary Rust",
+    "published_at": "2026-12-23T20:32:26.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/pod7yi/beating_optimized_cuda_by_18_with",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "2b430badc04f1bbd86c653b9"
+    ]
+  },
+  {
+    "id": "31ec9257d87f237d8382f768",
+    "date": "2026-12-24",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Bloom: a (wip) design language for agentic development",
+    "published_at": "2026-12-23T05:29:27.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/lzueys/bloom_wip_design_language_for_agentic",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "50c6ebe5b3b227831fad7d8e"
+    ]
+  },
+  {
+    "id": "4c2216e7d9660320a97dd1e6",
+    "date": "2026-12-24",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Tree biasing in the Fidget bytecode interpreter",
+    "published_at": "2026-12-23T12:54:55.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://mattkeeter.com/blog/2026-12-22-tree-biasing",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/7ksczq/tree_biasing_fidget_bytecode",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "59077cd294391324f37784a9"
+    ]
+  },
+  {
+    "id": "c2adbc2301fa766923655239",
+    "date": "2026-12-24",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Moonshot Kimi 3.2 Flash",
+    "published_at": "2026-12-23T06:27:34.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51019176",
+        "points": 495,
+        "comments": 169
+      }
+    ],
+    "aliases": [
+      "e7d558ed847a3a04cd089dbe"
+    ]
+  },
+  {
+    "id": "ec8ad015e6b152f18776fdcc",
+    "date": "2026-12-24",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "published_at": "2026-12-23T17:46:50.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51026332",
+        "points": 380,
+        "comments": 176
+      }
+    ],
+    "aliases": [
+      "2f8b6429871bd0dbc5654dbc"
+    ]
+  },
+  {
+    "id": "6701adee8b71744610d1a2f5",
+    "date": "2026-12-24",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Baldur's Gate II",
+    "published_at": "2026-12-23T07:10:24.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51019482",
+        "points": 347,
+        "comments": 173
+      }
+    ],
+    "aliases": [
+      "8dab1d7e80d3a84f709465ae"
+    ]
+  },
+  {
+    "id": "f284a3a6a56101eca42f8607",
+    "date": "2026-12-24",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+    "published_at": "2026-12-23T23:53:32.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51030873",
+        "points": 326,
+        "comments": 183
+      }
+    ],
+    "aliases": [
+      "fcb289c482c499fd0be387bb"
+    ]
+  },
+  {
+    "id": "2e16d8eb82605f61c7575937",
+    "date": "2026-12-24",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Beating optimized CUDA with ordinary Rust",
+    "published_at": "2026-12-23T16:29:20.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51025260",
+        "points": 325,
+        "comments": 128
+      }
+    ],
+    "aliases": [
+      "31ccc8af7fc2d81fca8a8720"
+    ]
+  },
+  {
+    "id": "16cf5c3a07a6c87fabb7bbd6",
+    "date": "2026-12-24",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Ask HN: Books where one page holds what took you years to learn?",
+    "published_at": "2026-12-23T20:49:18.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://news.ycombinator.com/item?id=51028704",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51028704",
+        "points": 231,
+        "comments": 243
+      }
+    ],
+    "aliases": [
+      "5582c21b5908db5ef0dfd757"
+    ]
+  },
+  {
+    "id": "3ff2213f55d0af20bbda65be",
+    "date": "2026-12-24",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "A sonnet for another machine",
+    "published_at": "2026-12-24T02:13:48.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51032133",
+        "points": 198,
+        "comments": 178
+      }
+    ],
+    "aliases": [
+      "c12d13f9c3420a28f303c4c7"
+    ]
+  },
+  {
+    "id": "77e0dab604d00e6f63841778",
+    "date": "2026-12-24",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+    "published_at": "2026-12-23T23:51:07.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://devin.ai/blog/neon-vs-opus",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51030851",
+        "points": 180,
+        "comments": 57
+      }
+    ],
+    "aliases": [
+      "08369e252173af125e254c5d"
+    ]
+  },
+  {
+    "id": "2baee512aa0230ed1c2305a7",
+    "date": "2026-12-24",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+    "published_at": "2026-12-23T21:18:15.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51029028",
+        "points": 158,
+        "comments": 89
+      }
+    ],
+    "aliases": [
+      "a52df25dcedc0398934eca3b"
+    ]
+  },
+  {
+    "id": "66e218e2541ce2f60ef1b3eb",
+    "date": "2026-12-24",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "I Stand with ASML",
+    "published_at": "2026-12-23T23:10:10.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://lithowar.com/stand-with-asml/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51030446",
+        "points": 153,
+        "comments": 109
+      }
+    ],
+    "aliases": [
+      "d824c5f1436d0567981fdc47"
+    ]
+  },
+  {
+    "id": "84126dd3ddb2595a272cc8b5",
+    "date": "2026-12-24",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+    "published_at": "2026-12-23T20:02:11.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51028154",
+        "points": 153,
+        "comments": 39
+      }
+    ],
+    "aliases": [
+      "301c62de4bf016cd3bad04ef"
+    ]
+  },
+  {
+    "id": "af2e248fe0dadfbff2cdc823",
+    "date": "2026-12-24",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+    "published_at": "2026-12-23T19:56:25.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51028083",
+        "points": 137,
+        "comments": 73
+      }
+    ],
+    "aliases": [
+      "2d0e3ff3075c08c1776f773e"
+    ]
+  },
+  {
+    "id": "b10d416c7f61bbc0244f6322",
+    "date": "2026-12-24",
+    "feed_id": "tds",
+    "source": "Towards Data Science",
+    "title": "How to Share Claude Dashboards With Row-Level Security on Google Cloud",
+    "published_at": "2026-12-23T14:00:00.000Z",
+    "excerpt": "A starter kit with three Claude skills, a permission table, and IAM conditions gives each viewer a private page containing only their own numbers. The post How to Share Claude Dashboards With Row-Level Security on Google Cloud appeared first on Towards Data Science.",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://towardsdatascience.com/how-to-share-claude-dashboards-with-row-level-security-on-google-cloud/",
+    "discussions": [],
+    "aliases": [
+      "148788b841edf6913a0ac2c5"
+    ]
+  },
+  {
+    "id": "85a7240e4a82cb2e1c6a9620",
+    "date": "2026-12-24",
+    "feed_id": "tds",
+    "source": "Towards Data Science",
+    "title": "7 Steps to AI-Ready Production Tables, From Data Catalog to Evals",
+    "published_at": "2026-12-23T12:00:00.000Z",
+    "excerpt": "Only 8.4% of survey respondents call their data production-ready—definitely not ready for AI. Here is how data teams add the context and guardrails required to prepare tables for AI agents. The post 7 Steps to AI-Ready Production Tables, From Data Catalog to Evals appeared first on Towards Data Science.",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://towardsdatascience.com/7-steps-to-ai-ready-production-tables-from-data-catalog-to-evals/",
+    "discussions": [],
+    "aliases": [
+      "034391d2fcc9e9ceb189b089"
+    ]
+  },
+  {
+    "id": "b153d72044275f4cbb12cdb3",
+    "date": "2026-12-24",
+    "feed_id": "pragmatic-engineer",
+    "source": "The Pragmatic Engineer",
+    "title": "The Pragmatic Engineer in 2026",
+    "published_at": "2026-12-23T13:02:41.000Z",
+    "excerpt": "This year’s most popular articles and podcast episodes – plus some personal favorites. Also, reflections on 12 months in which A LOT changed in tech",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
+    "discussions": [],
+    "aliases": [
+      "b0d65ef4a74979b4fb6a5bb5"
+    ]
   }
 ]
