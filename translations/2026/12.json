@@ -2011,5 +2011,413 @@
     "source_hash": "5b8c0ed5c60d4d177efb16b7",
     "model": "gpt-6-luna",
     "generated_at": "2026-12-24T13:56:45+08:00"
+  },
+  "ba7dd503c22ae71f51c8a6dc": {
+    "title": "自 2025 年 12 月起，上游 anacron 中存在后门",
+    "terms": [
+      "后门",
+      "上游",
+      "anacron",
+      "2025 年 12 月"
+    ],
+    "source_hash": "ae9c6b2542656c3e68dad8b5",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:50:59+08:00"
+  },
+  "21528b87d7975e71a97cc0fc": {
+    "title": "祝你和大家节日快乐",
+    "terms": [
+      "节日快乐",
+      "祝福"
+    ],
+    "source_hash": "fbc5d124aef2e9324acb16ac",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:50:59+08:00"
+  },
+  "ee1928b9e0bb6ead5fc6325d": {
+    "title": "Futhark 1.0 已发布",
+    "terms": [
+      "Futhark",
+      "1.0",
+      "发布"
+    ],
+    "source_hash": "347d49f6e82275700641c371",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:50:59+08:00"
+  },
+  "9b49d4a701657ca5859a13c0": {
+    "title": "我搞到一个电子墨水屏钥匙扣玩意儿",
+    "terms": [
+      "电子墨水屏",
+      "E-Ink",
+      "钥匙扣"
+    ],
+    "source_hash": "a1a80db380cb194721f619ab",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:50:59+08:00"
+  },
+  "de596fa1db4f9b5881d37d5c": {
+    "title": "Rust 1.101.0 发布公告",
+    "terms": [
+      "Rust",
+      "1.101.0",
+      "发布"
+    ],
+    "source_hash": "3eb1166a4c258f1985611cc9",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:50:59+08:00"
+  },
+  "bf43f2664d53af207f946f28": {
+    "title": "Roc 是无 I/O 的",
+    "terms": [
+      "Roc",
+      "无 I/O",
+      "sans-io"
+    ],
+    "source_hash": "447213c2b05a268d8ac0ffde",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:50:59+08:00"
+  },
+  "8d891bb2d077ae5cd0a19eff": {
+    "title": "Gram 3.8.0 已发布",
+    "terms": [
+      "Gram",
+      "3.8.0",
+      "发布"
+    ],
+    "source_hash": "ceddff3f52110502c7edff5c",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:50:59+08:00"
+  },
+  "ddaacfd6472f9e443dc880c3": {
+    "title": "mGBA 0.11.0",
+    "terms": [
+      "mGBA",
+      "0.11.0"
+    ],
+    "source_hash": "c965f716ef13de39204bf037",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:50:59+08:00"
+  },
+  "574f44b8d8a747feca4dbf3f": {
+    "title": "利用笔记本电脑的可信平台模块锁定 SSH 密钥",
+    "terms": [
+      "SSH 密钥",
+      "笔记本电脑",
+      "可信平台模块",
+      "TPM"
+    ],
+    "source_hash": "ee66bb49d0382ecb631c15e2",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:50:59+08:00"
+  },
+  "5670ce612513c59a798b4b8f": {
+    "title": "Anacron 遭植入后门，接下来怎么办？",
+    "terms": [
+      "Anacron",
+      "后门",
+      "植入后门"
+    ],
+    "source_hash": "7c9fc73b2f08ef79e25243cc",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:50:59+08:00"
+  },
+  "525c6cccb8035dcb6d66c15d": {
+    "title": "有本事就 AirDrop 给我",
+    "terms": [
+      "AirDrop",
+      "文件传输"
+    ],
+    "source_hash": "160ffe2ec27d387c5ea8a11a",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:50:59+08:00"
+  },
+  "e32445ad9e0bc8e6f3dca05f": {
+    "title": "从高级用户的角度看 TheA1200",
+    "terms": [
+      "TheA1200",
+      "高级用户"
+    ],
+    "source_hash": "58a7aded3df08015fad165b2",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:50:59+08:00"
+  },
+  "a7021bb8f8f2d65bc569afdc": {
+    "title": "数百篇论文包含随机生成的数据（后续）",
+    "terms": [
+      "论文",
+      "随机生成数据",
+      "后续"
+    ],
+    "source_hash": "cd1c76187ed7cfded62d75f3",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:50:59+08:00"
+  },
+  "28d174d6a51b6881f0ebe8b1": {
+    "title": "Scheme 索引（R7RS large + SRFIs）",
+    "terms": [
+      "Scheme",
+      "索引",
+      "R7RS large",
+      "SRFIs"
+    ],
+    "source_hash": "a22f66c7a1ae4191e18e99f6",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:50:59+08:00"
+  },
+  "f9a3aeceec403b96372be71c": {
+    "title": "使用 SXML 和 GNU Guile 渲染 HTML（2015）",
+    "terms": [
+      "SXML",
+      "GNU Guile",
+      "HTML",
+      "渲染"
+    ],
+    "source_hash": "569fd7ca66432baf8dbebf2a",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:50:59+08:00"
+  },
+  "889f11e7091ddfa223c3772d": {
+    "title": "新的浮点数解析/格式化实现",
+    "terms": [
+      "浮点数",
+      "解析",
+      "格式化",
+      "实现"
+    ],
+    "source_hash": "3280b790edb1ee0d2e405778",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:50:59+08:00"
+  },
+  "5688b3a0b512674d12de6c54": {
+    "title": "如果我告诉你 Matrix 可以实现 100% 元数据隐私呢？",
+    "terms": [
+      "Matrix",
+      "元数据隐私",
+      "隐私"
+    ],
+    "source_hash": "5cda9a50ffe605f3a9d09bc4",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:50:59+08:00"
+  },
+  "6fdb172147e744d876e7cf4c": {
+    "title": "AI 代理看起来很像恶意软件",
+    "terms": [
+      "AI 代理",
+      "恶意软件"
+    ],
+    "source_hash": "bf03ee5b2b9ed81869f170e1",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:50:59+08:00"
+  },
+  "8232f7f66b686370d30c01c2": {
+    "title": "KDE Plasma 展示全新“Tokamak”视觉风格 - Phoronix",
+    "terms": [
+      "KDE Plasma",
+      "Tokamak",
+      "视觉风格",
+      "Phoronix"
+    ],
+    "source_hash": "1cf54ea614e873ca2ed46401",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:50:59+08:00"
+  },
+  "12e8114589503195689be4bd": {
+    "title": "开源 AI 的支持者正组织起来，准备在华盛顿展开较量",
+    "terms": [
+      "开源 AI",
+      "支持者",
+      "华盛顿"
+    ],
+    "source_hash": "b53fd3cd7e4fef1f9df89eb8",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:50:59+08:00"
+  },
+  "fd9eeb21f7a3e12f1fad1555": {
+    "title": "Jensen Huang 称 Nvidia 如今将成为前沿 AI 模型公司",
+    "terms": [
+      "Jensen Huang",
+      "Nvidia",
+      "前沿 AI 模型"
+    ],
+    "source_hash": "0563f226e415027c81422ed2",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:50:59+08:00"
+  },
+  "a38c0f5271e5974581d5fd87": {
+    "title": "告诉 HN：圣诞快乐",
+    "terms": [
+      "HN",
+      "圣诞节",
+      "祝福"
+    ],
+    "source_hash": "02845c1faa8b516520250c39",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:50:59+08:00"
+  },
+  "cd3ab7a2324ceb2c0fff691a": {
+    "title": "荷兰法院命令 Meta 停止在荷兰销售智能眼镜",
+    "terms": [
+      "荷兰法院",
+      "Meta",
+      "智能眼镜",
+      "销售禁令"
+    ],
+    "source_hash": "f66d7c7377afb0e438240a5c",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:50:59+08:00"
+  },
+  "073f56fa4b20f4468a12339e": {
+    "title": "搭载适用于 AMD RDNA3 GPU 的 Metal 驱动的 Arm Hackintosh",
+    "terms": [
+      "Arm",
+      "Hackintosh",
+      "Metal 驱动",
+      "AMD RDNA3 GPU"
+    ],
+    "source_hash": "a353bc7ae9bfc7f98c68838a",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:50:59+08:00"
+  },
+  "a654de4df459ad184f1402a2": {
+    "title": "新技术可用少量血液在一小时内诊断四种致命疾病",
+    "terms": [
+      "新技术",
+      "少量血液",
+      "一小时",
+      "诊断",
+      "致命疾病"
+    ],
+    "source_hash": "2191ee0952444f3765cdd910",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:51:06+08:00"
+  },
+  "ed5093f09a0ab083fbf570e4": {
+    "title": "Show HN：我用 3D 重建了 5.3 公里的柏林墙，还还原了墙上的 1984 年涂鸦",
+    "terms": [
+      "Show HN",
+      "3D 重建",
+      "柏林墙",
+      "5.3 公里",
+      "1984 年",
+      "涂鸦"
+    ],
+    "source_hash": "3ff430098d4a7ed7c55a604b",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:51:06+08:00"
+  },
+  "e77571a7e610f099ea596278": {
+    "title": "亚马逊让孕期员工举重、搬运和用力，违反规定",
+    "terms": [
+      "亚马逊",
+      "孕期员工",
+      "举重",
+      "搬运",
+      "违反规定"
+    ],
+    "source_hash": "a54149f19592969d66ef5979",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:51:06+08:00"
+  },
+  "8aa6203422530566ac0353f2": {
+    "title": "墨西哥城的 CIA 驻站：JFK 遇刺档案最后的秘密",
+    "terms": [
+      "墨西哥城",
+      "CIA",
+      "驻站",
+      "JFK",
+      "遇刺档案",
+      "秘密"
+    ],
+    "source_hash": "da06470c2e8f5084310dfd4f",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:51:06+08:00"
+  },
+  "536a87cb69b468cf4343a163": {
+    "title": "意识的困难问题与任何事物都不相关",
+    "terms": [
+      "意识",
+      "困难问题",
+      "相关性"
+    ],
+    "source_hash": "4ac68687f65d8d9a45bb63bd",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:51:06+08:00"
+  },
+  "0dd318e1707a535ca6f3a7a4": {
+    "title": "Show HN：Say Sans——听听英语是什么声音",
+    "terms": [
+      "Show HN",
+      "Say Sans",
+      "英语",
+      "发音"
+    ],
+    "source_hash": "05aa95533ea4278b0d376ae3",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:51:06+08:00"
+  },
+  "fc8f89ffe3474714f0ac834c": {
+    "title": "几十年来，他一直疏通墨西哥城的下水道。没人想接替他",
+    "terms": [
+      "墨西哥城",
+      "下水道",
+      "疏通",
+      "接替"
+    ],
+    "source_hash": "45c7c8f4017cd8f5ed249221",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:51:06+08:00"
+  },
+  "aed1dcb8715fa9f10031e28e": {
+    "title": "IBM 大型机：它如何运行，以及为何经久不衰（2023）",
+    "terms": [
+      "IBM",
+      "大型机",
+      "运行",
+      "经久不衰",
+      "2023"
+    ],
+    "source_hash": "f1a898ef35a1b69463db4f62",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:51:06+08:00"
+  },
+  "dc51b86607f6389c92421552": {
+    "title": "献给头文件的一首颂歌（2025）",
+    "terms": [
+      "头文件",
+      "颂歌",
+      "2025"
+    ],
+    "source_hash": "12c334f879287289dc7cac5f",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:51:06+08:00"
+  },
+  "7cbcc0067961151c66363c59": {
+    "title": "我用 2026 年的时间，在 6 项任务上评测了 39 款 OCR 引擎",
+    "terms": [
+      "2026 年",
+      "评测",
+      "OCR",
+      "OCR 引擎",
+      "39 款",
+      "6 项任务"
+    ],
+    "source_hash": "e09bbe05561e39697a2f093b",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:51:06+08:00"
+  },
+  "2332bbc8be27cf9a53ce5605": {
+    "title": "我只训练了一次 MuJoCo 机器人。五个随机种子显示，混合地面方案胜出 30%。",
+    "terms": [
+      "MuJoCo",
+      "机器人",
+      "训练",
+      "随机种子",
+      "混合地面",
+      "30%"
+    ],
+    "source_hash": "050980615bdc3e3d75d68733",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-25T13:51:06+08:00"
   }
 }
