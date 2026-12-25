@@ -850,5 +850,240 @@
     "model": "gpt-6-luna",
     "prompt_version": 4,
     "generated_at": "2026-12-24T14:30:39+08:00"
+  },
+  "2332bbc8be27cf9a53ce5605": {
+    "title": "我只训练了一次 MuJoCo 机器人：五个随机种子显示混合地面胜出 30%",
+    "category": "ai",
+    "tags": [
+      "强化学习",
+      "评估"
+    ],
+    "order": 0,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00",
+    "intro": "作者通过种子问题、MuJoCo 摩擦规则和大量测试，说明单次强化学习实验可能掩盖有效方法。"
+  },
+  "ba7dd503c22ae71f51c8a6dc": {
+    "title": "Anacron 上游自 2025 年 12 月起存在后门",
+    "category": "systems",
+    "tags": [
+      "供应链安全",
+      "后门"
+    ],
+    "order": 1,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00"
+  },
+  "889f11e7091ddfa223c3772d": {
+    "title": "新的浮点数解析与格式化实现",
+    "category": "systems",
+    "tags": [
+      "浮点数",
+      "性能"
+    ],
+    "order": 2,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00"
+  },
+  "574f44b8d8a747feca4dbf3f": {
+    "title": "使用笔记本电脑的 TPM 将 SSH 密钥绑定到设备",
+    "category": "systems",
+    "tags": [
+      "TPM",
+      "SSH"
+    ],
+    "order": 3,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00"
+  },
+  "28d174d6a51b6881f0ebe8b1": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00"
+  },
+  "5670ce612513c59a798b4b8f": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00"
+  },
+  "8232f7f66b686370d30c01c2": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00"
+  },
+  "bf43f2664d53af207f946f28": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00"
+  },
+  "9b49d4a701657ca5859a13c0": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00"
+  },
+  "5688b3a0b512674d12de6c54": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00"
+  },
+  "6fdb172147e744d876e7cf4c": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00"
+  },
+  "525c6cccb8035dcb6d66c15d": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00"
+  },
+  "e77571a7e610f099ea596278": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00"
+  },
+  "e32445ad9e0bc8e6f3dca05f": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00"
+  },
+  "dc51b86607f6389c92421552": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00"
+  },
+  "8aa6203422530566ac0353f2": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00"
+  },
+  "a38c0f5271e5974581d5fd87": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00"
+  },
+  "21528b87d7975e71a97cc0fc": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00"
+  },
+  "073f56fa4b20f4468a12339e": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00"
+  },
+  "de596fa1db4f9b5881d37d5c": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00"
+  },
+  "8d891bb2d077ae5cd0a19eff": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00"
+  },
+  "f9a3aeceec403b96372be71c": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00"
+  },
+  "ddaacfd6472f9e443dc880c3": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00"
+  },
+  "ee1928b9e0bb6ead5fc6325d": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00"
+  },
+  "fd9eeb21f7a3e12f1fad1555": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00"
+  },
+  "cd3ab7a2324ceb2c0fff691a": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00"
+  },
+  "ed5093f09a0ab083fbf570e4": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00"
+  },
+  "a654de4df459ad184f1402a2": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00"
+  },
+  "a7021bb8f8f2d65bc569afdc": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00"
+  },
+  "aed1dcb8715fa9f10031e28e": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00"
+  },
+  "536a87cb69b468cf4343a163": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00"
+  },
+  "fc8f89ffe3474714f0ac834c": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00"
+  },
+  "0dd318e1707a535ca6f3a7a4": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00"
+  },
+  "12e8114589503195689be4bd": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00"
+  },
+  "7cbcc0067961151c66363c59": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-25T14:38:22+08:00"
   }
 }
