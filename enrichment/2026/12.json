@@ -1085,5 +1085,215 @@
     "model": "gpt-6-luna",
     "prompt_version": 4,
     "generated_at": "2026-12-25T14:38:22+08:00"
+  },
+  "e08f68b6135e64a00a81ba8f": {
+    "title": "大语言模型中的“邪恶吸引子”状态",
+    "category": "ai",
+    "tags": [
+      "LLM"
+    ],
+    "order": 0,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-26T14:22:03+08:00"
+  },
+  "5e05ca823071a9fc1f1bb12a": {
+    "title": "用 Zig 编写 ASan 运行时（第 0 篇）",
+    "category": "systems",
+    "tags": [
+      "Zig",
+      "ASan"
+    ],
+    "order": 1,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-26T14:22:03+08:00"
+  },
+  "97168c06571432a6b35fd33c": {
+    "title": "微软将为 Windows 11 引入原生 NVMe 驱动，提升 SSD 性能并降低 CPU 使用率",
+    "category": "systems",
+    "tags": [
+      "NVMe",
+      "Windows"
+    ],
+    "order": 2,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-26T14:22:03+08:00"
+  },
+  "e6a8a0b4e6ef860ab5a51b4e": {
+    "title": "我编写了一个 Ruby 编译器",
+    "category": "formal",
+    "tags": [
+      "Ruby",
+      "编译器"
+    ],
+    "order": 3,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-26T14:22:03+08:00"
+  },
+  "a4496668debe46dc6c6ce611": {
+    "title": "Distrobox 2.0.0 发布：改用 Go 重写",
+    "category": "systems",
+    "tags": [
+      "Go",
+      "容器"
+    ],
+    "order": 4,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-26T14:22:03+08:00"
+  },
+  "8005d07b5f4707c35926e928": {
+    "title": "Claude Code 视频 Shorts 编辑 Agent 背后的 4 个设计选择",
+    "category": "ai",
+    "tags": [
+      "Agent",
+      "记忆"
+    ],
+    "order": 5,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-26T14:22:03+08:00",
+    "intro": "作者分享了从 634 条经验中总结的四项设计：将 Skills 作为命令、用普通文件存储记忆、以图结构处理跨文件问题，并提供镜头审阅页面。"
+  },
+  "1f702447bc5ab4c1ffeeef7c": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-26T14:22:03+08:00"
+  },
+  "30c9e9989bca1a5dd2122c74": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-26T14:22:03+08:00"
+  },
+  "1259f653ad5863e4995a21d1": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-26T14:22:03+08:00"
+  },
+  "d71b1494e47c5cb5c9880015": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-26T14:22:03+08:00"
+  },
+  "d9d12853c3c150aaf587d2e4": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-26T14:22:03+08:00"
+  },
+  "c84cd62b2429dd7bf5482a8b": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-26T14:22:03+08:00"
+  },
+  "35c4a8d5fb29a30d04f4434d": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-26T14:22:03+08:00"
+  },
+  "7a57b88e52bc068a52ce1516": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-26T14:22:03+08:00"
+  },
+  "396394827588a7ad7c7ccb81": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-26T14:22:03+08:00"
+  },
+  "38f5c1382257659e49a237ba": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-26T14:22:03+08:00"
+  },
+  "62f77d4ddf9d91aac245c94f": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-26T14:22:03+08:00"
+  },
+  "977dd5f6b313084e674081b2": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-26T14:22:03+08:00"
+  },
+  "414d06010e291d0430e7f8a7": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-26T14:22:03+08:00"
+  },
+  "da2f7bc08c9ff95b27b97444": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-26T14:22:03+08:00"
+  },
+  "e9ba83e83ad219587bc67bde": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-26T14:22:03+08:00"
+  },
+  "29785e3848eb4ff468be9985": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-26T14:22:03+08:00"
+  },
+  "f535926134f0822c8ea4a3ac": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-26T14:22:03+08:00"
+  },
+  "8561ce065e3cd2a92a634777": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-26T14:22:03+08:00"
+  },
+  "e4a986529b68e4f9dd152ca0": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-26T14:22:03+08:00"
+  },
+  "ff29e14af4239c538074318c": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-26T14:22:03+08:00"
+  },
+  "3edafbee37f96a8eda60d3d5": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-26T14:22:03+08:00"
+  },
+  "064d9aad00e443a060162846": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-26T14:22:03+08:00"
+  },
+  "1037b143aebbada5e3622ad5": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-26T14:22:03+08:00"
   }
 }
