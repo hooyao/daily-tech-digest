@@ -4248,7 +4248,7 @@
     "date": "2026-12-25",
     "feed_id": "lobsters",
     "source": "Lobsters",
-    "title": "New \"Tokamak\" Visual Style Shown For KDE Plasma - Phoronix",
+    "title": "New \"Tokamak\" Visual Style Shown For KDE Plasma",
     "published_at": "2026-12-25T02:30:13.000Z",
     "excerpt": "",
     "quality": "title_only",
@@ -4593,9 +4593,9 @@
     "date": "2026-12-25",
     "feed_id": "tds",
     "source": "Towards Data Science",
-    "title": "I Spent 2026 Evaluating 39 OCR Engines on 6 Tasks",
+    "title": "I Spent 2026 Evaluating 39 Engines for OCR",
     "published_at": "2026-12-24T14:18:00.000Z",
-    "excerpt": "How Gemini, Claude, Qwen, Mistral, Textract, and others compare on text, tables, schema, geometry, and price The post I Spent 2026 Evaluating 39 OCR Engines on 6 Tasks appeared first on Towards Data Science.",
+    "excerpt": "Comparing Claude, Mistral, Qwen, Textract and others on text, tables, schema, geometry, and price The post I Spent 2026 Evaluating 39 Engines for OCR appeared first on Towards Data Science.",
     "quality": "excerpt",
     "truncated": false,
     "url": "https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks/",
@@ -4618,6 +4618,673 @@
     "discussions": [],
     "aliases": [
       "3e51c98133a6a5b7751a4de4"
+    ]
+  },
+  {
+    "id": "414d06010e291d0430e7f8a7",
+    "date": "2026-12-26",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "The Grug Brained AI-Developer: An LLM appendix",
+    "published_at": "2026-12-25T15:10:08.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "c773644f42c5425cc94dadb6"
+    ]
+  },
+  {
+    "id": "ff29e14af4239c538074318c",
+    "date": "2026-12-26",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "My vibe-coded Go WiFi supplicant gets me online",
+    "published_at": "2026-12-25T08:41:55.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/bbzmrx/my_vibe_coded_go_wifi_supplicant_gets_me",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "cb4249a1ffbbe734c2a3c561"
+    ]
+  },
+  {
+    "id": "38f5c1382257659e49a237ba",
+    "date": "2026-12-26",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "What are you doing this weekend?",
+    "published_at": "2026-12-25T16:41:37.000Z",
+    "excerpt": "Feel free to tell what you plan on doing this weekend and even ask for help or feedback. Please keep in mind it’s more than OK to do nothing at all too!",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "805ad8b5d3479bcbb15916b2"
+    ]
+  },
+  {
+    "id": "064d9aad00e443a060162846",
+    "date": "2026-12-26",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "IRC docs and links",
+    "published_at": "2026-12-25T05:03:31.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://ircdocs.horse/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/zkkjzg/irc_docs_links",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "1547e8a09085dcb228efd7d5"
+    ]
+  },
+  {
+    "id": "f535926134f0822c8ea4a3ac",
+    "date": "2026-12-26",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Ruby 4.1.0 Released",
+    "published_at": "2026-12-25T13:56:29.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/nzyzma/ruby_4_1_0_released",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "9cac873c0299a3fb9875e26e"
+    ]
+  },
+  {
+    "id": "97168c06571432a6b35fd33c",
+    "date": "2026-12-26",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage",
+    "published_at": "2026-12-25T15:02:41.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/smlvwl/microsoft_bring_native_nvme_driver",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "fce04c9382ba4dbc698ad632"
+    ]
+  },
+  {
+    "id": "35c4a8d5fb29a30d04f4434d",
+    "date": "2026-12-26",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Dev Mystery Hunt",
+    "published_at": "2026-12-25T18:02:55.000Z",
+    "excerpt": "Hey all! I'm excited to announce Dev Mystery Hunt! It is a set of eight leisurely programming puzzles set in a silly retro MMO world, which you can solve in any programming language you want, in any order you want. Difficulty: I hand-crafted the puzzles to be below the difficulty level of Advent of Code. AI: I made the",
+    "quality": "excerpt",
+    "truncated": true,
+    "url": "https://www.youtube.com/watch?v=GLnhonvVacE",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/psr9vz/dev_mystery_hunt",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "92e6ad745a99224ff581436d"
+    ]
+  },
+  {
+    "id": "396394827588a7ad7c7ccb81",
+    "date": "2026-12-26",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "What makes a Quantum Programming Language?",
+    "published_at": "2026-12-25T17:32:22.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/qhu8j9/what_makes_quantum_programming_language",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "89e30105d3cd28be6931480e"
+    ]
+  },
+  {
+    "id": "a4496668debe46dc6c6ce611",
+    "date": "2026-12-26",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Distrobox 2.0.0 released (rewritten in Go)",
+    "published_at": "2026-12-25T12:41:56.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.phoronix.com/news/Distrobox-2.0-Released",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/ybywia/distrobox_2_0_0_released_rewritten_go",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "5869986204353cb98fb9df3a"
+    ]
+  },
+  {
+    "id": "1f702447bc5ab4c1ffeeef7c",
+    "date": "2026-12-26",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Freenet 1.0",
+    "published_at": "2026-12-26T04:30:05.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://freenet.org/about/news/freenet-1-0/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/dxvhd8/freenet_1_0",
+        "points": null,
+        "comments": null
+      },
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51052051",
+        "points": 860,
+        "comments": 288
+      }
+    ],
+    "aliases": [
+      "cf7d7b48e4cbca7743e9d8db",
+      "bb13db369cfc70874258c8ae"
+    ]
+  },
+  {
+    "id": "3edafbee37f96a8eda60d3d5",
+    "date": "2026-12-26",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "ZeroTier data security incident",
+    "published_at": "2026-12-25T07:32:57.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/folnqa/zerotier_data_security_incident",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "61fcbc50f94d29ffa0018fcd"
+    ]
+  },
+  {
+    "id": "5e05ca823071a9fc1f1bb12a",
+    "date": "2026-12-26",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Writing an ASan Runtime in Zig #0",
+    "published_at": "2026-12-25T04:55:09.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://dzfrias.dev/blog/asan-zig-0/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/qfsoht/writing_asan_runtime_zig_0",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "cc675db509b42082e2957a6c"
+    ]
+  },
+  {
+    "id": "8561ce065e3cd2a92a634777",
+    "date": "2026-12-26",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "The Grug Brained Developer (2022)",
+    "published_at": "2026-12-25T13:35:44.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://grugbrain.dev/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51049398",
+        "points": 604,
+        "comments": 198
+      }
+    ],
+    "aliases": [
+      "2c26fd4cc3ac9edf25508bbd"
+    ]
+  },
+  {
+    "id": "da2f7bc08c9ff95b27b97444",
+    "date": "2026-12-26",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Found a backdoor on my NixOS laptop",
+    "published_at": "2026-12-25T14:59:10.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51050196",
+        "points": 543,
+        "comments": 432
+      }
+    ],
+    "aliases": [
+      "c70a6ba39d858e1aeae97b6b"
+    ]
+  },
+  {
+    "id": "62f77d4ddf9d91aac245c94f",
+    "date": "2026-12-26",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Inference Cooperative",
+    "published_at": "2026-12-25T15:49:54.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://docs.inference.coop/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51050669",
+        "points": 316,
+        "comments": 112
+      }
+    ],
+    "aliases": [
+      "66cbef318d7a561fcdd7523c"
+    ]
+  },
+  {
+    "id": "977dd5f6b313084e674081b2",
+    "date": "2026-12-26",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+    "published_at": "2026-12-25T15:34:21.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://news.ycombinator.com/item?id=51050528",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51050528",
+        "points": 276,
+        "comments": 184
+      }
+    ],
+    "aliases": [
+      "785b4601a90088fcb8aab70a"
+    ]
+  },
+  {
+    "id": "1259f653ad5863e4995a21d1",
+    "date": "2026-12-26",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+    "published_at": "2026-12-25T19:58:31.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51053188",
+        "points": 269,
+        "comments": 153
+      }
+    ],
+    "aliases": [
+      "28735a0d8f66e93b703ceda4"
+    ]
+  },
+  {
+    "id": "d71b1494e47c5cb5c9880015",
+    "date": "2026-12-26",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Ask HN: What fiction books have you been reading in 2026?",
+    "published_at": "2026-12-25T19:53:20.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://news.ycombinator.com/item?id=51053147",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51053147",
+        "points": 252,
+        "comments": 449
+      }
+    ],
+    "aliases": [
+      "7f8da544a55941e409dffe2f"
+    ]
+  },
+  {
+    "id": "e4a986529b68e4f9dd152ca0",
+    "date": "2026-12-26",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "C-Portify: USB-B to USB-C conversion kit",
+    "published_at": "2026-12-25T09:12:35.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://github.com/1c3d1v3r/C-Portify",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51047663",
+        "points": 168,
+        "comments": 37
+      }
+    ],
+    "aliases": [
+      "567a49871db6fff06f383ea3"
+    ]
+  },
+  {
+    "id": "c84cd62b2429dd7bf5482a8b",
+    "date": "2026-12-26",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Challenging projects every programmer should try (2019)",
+    "published_at": "2026-12-25T18:26:27.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://austinhenley.com/blog/challengingprojects.html",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51052301",
+        "points": 153,
+        "comments": 80
+      }
+    ],
+    "aliases": [
+      "afadb96fc073c65e24d5a134"
+    ]
+  },
+  {
+    "id": "29785e3848eb4ff468be9985",
+    "date": "2026-12-26",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+    "published_at": "2026-12-25T14:05:26.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51049698",
+        "points": 147,
+        "comments": 55
+      }
+    ],
+    "aliases": [
+      "2242c0b07859b44d44de17d2"
+    ]
+  },
+  {
+    "id": "30c9e9989bca1a5dd2122c74",
+    "date": "2026-12-26",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+    "published_at": "2026-12-25T20:26:59.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://github.com/daedlock/hyperbox",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51053511",
+        "points": 144,
+        "comments": 74
+      }
+    ],
+    "aliases": [
+      "4eea0ad895b8ff303dca7b39"
+    ]
+  },
+  {
+    "id": "e08f68b6135e64a00a81ba8f",
+    "date": "2026-12-26",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Evil Attractor States in LLMs",
+    "published_at": "2026-12-25T23:17:07.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51054983",
+        "points": 138,
+        "comments": 84
+      }
+    ],
+    "aliases": [
+      "5506d21a36f8f0e67452115a"
+    ]
+  },
+  {
+    "id": "d9d12853c3c150aaf587d2e4",
+    "date": "2026-12-26",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Hy4.1 Flash",
+    "published_at": "2026-12-25T19:50:33.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51053113",
+        "points": 133,
+        "comments": 38
+      }
+    ],
+    "aliases": [
+      "c26cac5f67966f8d4871c3a6"
+    ]
+  },
+  {
+    "id": "1037b143aebbada5e3622ad5",
+    "date": "2026-12-26",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "A proposal for a new KDE design system",
+    "published_at": "2026-12-25T04:38:21.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51046184",
+        "points": 131,
+        "comments": 78
+      }
+    ],
+    "aliases": [
+      "3982e734e87c50bfc80c97cd"
+    ]
+  },
+  {
+    "id": "e9ba83e83ad219587bc67bde",
+    "date": "2026-12-26",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Post-Millennium Problem 1",
+    "published_at": "2026-12-25T14:11:51.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51049767",
+        "points": 121,
+        "comments": 50
+      }
+    ],
+    "aliases": [
+      "529fba2683e5bc060ac4ef63"
+    ]
+  },
+  {
+    "id": "e6a8a0b4e6ef860ab5a51b4e",
+    "date": "2026-12-26",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "I Built a Ruby Compiler",
+    "published_at": "2026-12-25T20:05:39.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51053272",
+        "points": 119,
+        "comments": 68
+      }
+    ],
+    "aliases": [
+      "26d3038a630861462f46beb0"
+    ]
+  },
+  {
+    "id": "7a57b88e52bc068a52ce1516",
+    "date": "2026-12-26",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "World's largest telescope dome perform its first half-turn",
+    "published_at": "2026-12-25T17:57:49.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51051998",
+        "points": 101,
+        "comments": 37
+      }
+    ],
+    "aliases": [
+      "dea6ecf0ced55340f0ce0c29"
+    ]
+  },
+  {
+    "id": "8005d07b5f4707c35926e928",
+    "date": "2026-12-26",
+    "feed_id": "tds",
+    "source": "Towards Data Science",
+    "title": "4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts",
+    "published_at": "2026-12-25T12:00:00.000Z",
+    "excerpt": "Skills as commands, plain files as memory, a graph for cross-file questions, and a shot review page, drawn from 634 lessons and shared on GitHub. The post 4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts appeared first on Towards Data Science.",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts/",
+    "discussions": [],
+    "aliases": [
+      "0c9ec90bf44b6f772a8a8e64"
     ]
   }
 ]
