@@ -2211,16 +2211,15 @@
     "generated_at": "2026-12-25T13:50:59+08:00"
   },
   "8232f7f66b686370d30c01c2": {
-    "title": "KDE Plasma 展示全新“Tokamak”视觉风格 - Phoronix",
+    "title": "KDE Plasma 展示全新“Tokamak”视觉风格",
     "terms": [
       "KDE Plasma",
       "Tokamak",
-      "视觉风格",
-      "Phoronix"
+      "视觉风格"
     ],
-    "source_hash": "1cf54ea614e873ca2ed46401",
+    "source_hash": "02e8ab27215dc490144a1461",
     "model": "gpt-6-luna",
-    "generated_at": "2026-12-25T13:50:59+08:00"
+    "generated_at": "2026-12-26T13:44:32+08:00"
   },
   "12e8114589503195689be4bd": {
     "title": "开源 AI 的支持者正组织起来，准备在华盛顿展开较量",
@@ -2393,18 +2392,17 @@
     "generated_at": "2026-12-25T13:51:06+08:00"
   },
   "7cbcc0067961151c66363c59": {
-    "title": "我用 2026 年的时间，在 6 项任务上评测了 39 款 OCR 引擎",
+    "title": "我花了 2026 年评估 39 款 OCR 引擎",
     "terms": [
-      "2026 年",
-      "评测",
       "OCR",
       "OCR 引擎",
+      "引擎",
       "39 款",
-      "6 项任务"
+      "2026 年"
     ],
-    "source_hash": "e09bbe05561e39697a2f093b",
+    "source_hash": "47074bd1fe8263074ad57f9b",
     "model": "gpt-6-luna",
-    "generated_at": "2026-12-25T13:51:06+08:00"
+    "generated_at": "2026-12-26T13:44:32+08:00"
   },
   "2332bbc8be27cf9a53ce5605": {
     "title": "我只训练了一次 MuJoCo 机器人。五个随机种子显示，混合地面方案胜出 30%。",
@@ -2419,5 +2417,343 @@
     "source_hash": "050980615bdc3e3d75d68733",
     "model": "gpt-6-luna",
     "generated_at": "2026-12-25T13:51:06+08:00"
+  },
+  "414d06010e291d0430e7f8a7": {
+    "title": "Grug 脑式 AI 开发者：一份 LLM 附录",
+    "terms": [
+      "Grug 脑式",
+      "AI",
+      "开发者",
+      "LLM",
+      "附录"
+    ],
+    "source_hash": "c96a2565ad5f1a53ae21c73e",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-26T13:44:32+08:00"
+  },
+  "ff29e14af4239c538074318c": {
+    "title": "我用氛围编程写的 Go WiFi supplicant 让我成功联网",
+    "terms": [
+      "氛围编程",
+      "Go",
+      "WiFi",
+      "supplicant",
+      "联网"
+    ],
+    "source_hash": "23a24c1731abe5339e2e7216",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-26T13:44:32+08:00"
+  },
+  "38f5c1382257659e49a237ba": {
+    "title": "这个周末你打算做什么？",
+    "terms": [
+      "周末",
+      "打算",
+      "做什么"
+    ],
+    "source_hash": "5e4ee8343e08afaeddb8d962",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-26T13:44:32+08:00"
+  },
+  "064d9aad00e443a060162846": {
+    "title": "IRC 文档与链接",
+    "terms": [
+      "IRC",
+      "文档",
+      "链接"
+    ],
+    "source_hash": "550930b8b98e8abea98124b5",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-26T13:44:32+08:00"
+  },
+  "f535926134f0822c8ea4a3ac": {
+    "title": "Ruby 4.1.0 发布",
+    "terms": [
+      "Ruby",
+      "4.1.0",
+      "发布"
+    ],
+    "source_hash": "882b7753ee9635ee89cccb66",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-26T13:44:32+08:00"
+  },
+  "97168c06571432a6b35fd33c": {
+    "title": "Microsoft 将为 Windows 11 推出原生 NVMe 驱动，大幅提升 SSD 性能并降低 CPU 使用率",
+    "terms": [
+      "Microsoft",
+      "Windows 11",
+      "NVMe",
+      "原生驱动",
+      "SSD 性能",
+      "CPU 使用率"
+    ],
+    "source_hash": "89d8dc9c21ebf2ea4fb01bc7",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-26T13:44:32+08:00"
+  },
+  "35c4a8d5fb29a30d04f4434d": {
+    "title": "开发者谜题寻踪",
+    "terms": [
+      "开发者",
+      "谜题",
+      "寻踪"
+    ],
+    "source_hash": "541942224ea1e1e4c924e0ca",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-26T13:44:32+08:00"
+  },
+  "396394827588a7ad7c7ccb81": {
+    "title": "量子编程语言有何特点？",
+    "terms": [
+      "量子编程语言",
+      "量子",
+      "编程语言"
+    ],
+    "source_hash": "3c419f9e5244b27f69d2c9be",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-26T13:44:32+08:00"
+  },
+  "a4496668debe46dc6c6ce611": {
+    "title": "Distrobox 2.0.0 发布（以 Go 重写）",
+    "terms": [
+      "Distrobox",
+      "2.0.0",
+      "Go",
+      "重写"
+    ],
+    "source_hash": "042f165b8005d378342cd05d",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-26T13:44:32+08:00"
+  },
+  "1f702447bc5ab4c1ffeeef7c": {
+    "title": "Freenet 1.0",
+    "terms": [
+      "Freenet",
+      "1.0"
+    ],
+    "source_hash": "9c512f248adcb5e3ff5bacaa",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-26T13:44:32+08:00"
+  },
+  "3edafbee37f96a8eda60d3d5": {
+    "title": "ZeroTier 数据安全事件",
+    "terms": [
+      "ZeroTier",
+      "数据安全",
+      "安全事件"
+    ],
+    "source_hash": "6569a6febb69a268885c87d9",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-26T13:44:32+08:00"
+  },
+  "5e05ca823071a9fc1f1bb12a": {
+    "title": "用 Zig 编写 ASan 运行时 #0",
+    "terms": [
+      "Zig",
+      "ASan",
+      "运行时",
+      "#0"
+    ],
+    "source_hash": "73817ca399ceca3e7e2b6c1f",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-26T13:44:32+08:00"
+  },
+  "8561ce065e3cd2a92a634777": {
+    "title": "Grug 脑式开发者（2022）",
+    "terms": [
+      "Grug 脑式",
+      "开发者",
+      "2022"
+    ],
+    "source_hash": "e594db8073ec9e294b011321",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-26T13:44:32+08:00"
+  },
+  "da2f7bc08c9ff95b27b97444": {
+    "title": "我在自己的 NixOS 笔记本上发现了一个后门",
+    "terms": [
+      "NixOS",
+      "笔记本",
+      "后门"
+    ],
+    "source_hash": "d4129538721648d80d062e91",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-26T13:44:32+08:00"
+  },
+  "62f77d4ddf9d91aac245c94f": {
+    "title": "推理合作社",
+    "terms": [
+      "推理合作社",
+      "Inference Cooperative"
+    ],
+    "source_hash": "a7c4efbafab541ddce367fad",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-26T13:44:32+08:00"
+  },
+  "977dd5f6b313084e674081b2": {
+    "title": "Ask HN：Anthropic 会使用已选择退出的 Claude 对话轨迹来构建 RL 环境吗？",
+    "terms": [
+      "Ask HN",
+      "Anthropic",
+      "Claude",
+      "选择退出",
+      "对话轨迹",
+      "RL 环境"
+    ],
+    "source_hash": "3c4dbddcf286a725a9f18cfc",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-26T13:44:32+08:00"
+  },
+  "1259f653ad5863e4995a21d1": {
+    "title": "Anthropic 员工证实 Opus 5.6 对规则和防护措施的偏执",
+    "terms": [
+      "Anthropic",
+      "Opus 5.6",
+      "规则",
+      "防护措施",
+      "偏执"
+    ],
+    "source_hash": "3df6cf3d8009fe1bc6c6f9fc",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-26T13:44:32+08:00"
+  },
+  "d71b1494e47c5cb5c9880015": {
+    "title": "Ask HN：你在 2026 年读过哪些虚构类书籍？",
+    "terms": [
+      "Ask HN",
+      "虚构类书籍",
+      "阅读",
+      "2026 年"
+    ],
+    "source_hash": "b7745aedbf31884fd01b8c4b",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-26T13:44:32+08:00"
+  },
+  "e4a986529b68e4f9dd152ca0": {
+    "title": "C-Portify：USB-B 转 USB-C 转换套件",
+    "terms": [
+      "C-Portify",
+      "USB-B",
+      "USB-C",
+      "转换套件"
+    ],
+    "source_hash": "550f716b2c1f6a22bb0c269e",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-26T13:44:32+08:00"
+  },
+  "c84cd62b2429dd7bf5482a8b": {
+    "title": "每位程序员都应该尝试的挑战性项目（2019）",
+    "terms": [
+      "程序员",
+      "挑战性项目",
+      "2019"
+    ],
+    "source_hash": "5f89ecdb3ba36b4afd3bd274",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-26T13:44:32+08:00"
+  },
+  "29785e3848eb4ff468be9985": {
+    "title": "Ladybird 2026.52.0（alpha）；密码管理器等方面的改进",
+    "terms": [
+      "Ladybird",
+      "2026.52.0",
+      "alpha",
+      "密码管理器",
+      "改进"
+    ],
+    "source_hash": "1642b478f3b15db52f818a0b",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-26T13:44:32+08:00"
+  },
+  "30c9e9989bca1a5dd2122c74": {
+    "title": "Daedlock/hyperbox：超高速邮件客户端，支持 Linux、macOS 和 Windows",
+    "terms": [
+      "Daedlock/hyperbox",
+      "邮件客户端",
+      "Linux",
+      "macOS",
+      "Windows"
+    ],
+    "source_hash": "5b7a75a356c346dff81f2f14",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-26T13:44:32+08:00"
+  },
+  "e08f68b6135e64a00a81ba8f": {
+    "title": "LLM 中的邪恶吸引子状态",
+    "terms": [
+      "LLM",
+      "吸引子状态",
+      "吸引子",
+      "邪恶"
+    ],
+    "source_hash": "c48e54d002c7b3ec4b41e052",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-26T13:44:39+08:00"
+  },
+  "d9d12853c3c150aaf587d2e4": {
+    "title": "Hy4.1 Flash",
+    "terms": [
+      "Hy4.1 Flash",
+      "Hy4.1",
+      "Flash"
+    ],
+    "source_hash": "2378d385ffc0dc42820a0c97",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-26T13:44:39+08:00"
+  },
+  "1037b143aebbada5e3622ad5": {
+    "title": "KDE 新设计系统提案",
+    "terms": [
+      "KDE",
+      "设计系统",
+      "新设计系统"
+    ],
+    "source_hash": "5aac15aa3bafdf930fe419d2",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-26T13:44:39+08:00"
+  },
+  "e9ba83e83ad219587bc67bde": {
+    "title": "千禧年后问题 1",
+    "terms": [
+      "千禧年后",
+      "问题 1"
+    ],
+    "source_hash": "ba1e0535da2f757ce1a97eaf",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-26T13:44:39+08:00"
+  },
+  "e6a8a0b4e6ef860ab5a51b4e": {
+    "title": "我构建了一个 Ruby 编译器",
+    "terms": [
+      "Ruby",
+      "编译器",
+      "Ruby 编译器"
+    ],
+    "source_hash": "5d2aca87ceb911f10bfab6c9",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-26T13:44:39+08:00"
+  },
+  "7a57b88e52bc068a52ce1516": {
+    "title": "全球最大的望远镜圆顶首次完成半圈转动",
+    "terms": [
+      "望远镜圆顶",
+      "全球最大",
+      "半圈转动"
+    ],
+    "source_hash": "813b85d5b4670727fd524787",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-26T13:44:39+08:00"
+  },
+  "8005d07b5f4707c35926e928": {
+    "title": "我们用于编辑 YouTube Shorts 的 Claude Code Agent 背后的 4 个设计选择",
+    "terms": [
+      "Claude Code Agent",
+      "YouTube Shorts",
+      "设计选择",
+      "视频编辑"
+    ],
+    "source_hash": "cd16a47ac429c2f9e7f0663f",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-26T13:44:39+08:00"
   }
 }
