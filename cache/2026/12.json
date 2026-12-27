@@ -4625,7 +4625,7 @@
     "date": "2026-12-26",
     "feed_id": "lobsters",
     "source": "Lobsters",
-    "title": "The Grug Brained AI-Developer: An LLM appendix",
+    "title": "The Grug Brained AI-Developer: An LLM appendix (2025)",
     "published_at": "2026-12-25T15:10:08.000Z",
     "excerpt": "",
     "quality": "title_only",
@@ -5285,6 +5285,643 @@
     "discussions": [],
     "aliases": [
       "0c9ec90bf44b6f772a8a8e64"
+    ]
+  },
+  {
+    "id": "2c7076e17a15ba97bb64d2be",
+    "date": "2026-12-27",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
+    "published_at": "2026-12-26T19:56:57.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/siyepb/filling_arbitrary_shapes_with_non",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "d73ec9e4e2cdd70a37b96b2c"
+    ]
+  },
+  {
+    "id": "95b2999589dd4a26565d8d4e",
+    "date": "2026-12-27",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Publishing Git repos with a static site generator",
+    "published_at": "2026-12-26T13:41:39.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://alexwlchan.net/2026/static-git/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "ed1c5e378acc87df71af12e2"
+    ]
+  },
+  {
+    "id": "4166e72dd96ffbbcaf553f47",
+    "date": "2026-12-27",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Glibc cbrt is not monotonic",
+    "published_at": "2026-12-26T15:02:29.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/h30ad1/glibc_cbrt_is_not_monotonic",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "849cc6aa66a9a81d139e93b4"
+    ]
+  },
+  {
+    "id": "83e34cfa249d2c6dcbb87c33",
+    "date": "2026-12-27",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Moonotype, a font that runs Lua",
+    "published_at": "2026-12-26T15:50:37.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://moonotype.jross.dev/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/ggkpun/moonotype_font_runs_lua",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "33c8917b64194b34c9ef1e68"
+    ]
+  },
+  {
+    "id": "93bd122e16a5957ffd9537df",
+    "date": "2026-12-27",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)",
+    "published_at": "2026-12-26T16:40:00.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/oirdib/my_blog_does_not_have_dnssec_any_more_case",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "24518a116d5b633bfa6718f6"
+    ]
+  },
+  {
+    "id": "483064fd0f133bf4802281ad",
+    "date": "2026-12-27",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Static site hosting, only slightly overengineered",
+    "published_at": "2026-12-26T10:22:50.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://overengineer.dev/blog/2026/12/26/static-site-hosting/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/npbk6t/static_site_hosting_only_slightly",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "cc9364ad8367d49a5c5aa554"
+    ]
+  },
+  {
+    "id": "ebd612da407ab56351f9d539",
+    "date": "2026-12-27",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "News/Merry Christmas 2026! NEVER SEEN",
+    "published_at": "2026-12-27T01:05:41.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/x9vmwz/news_merry_christmas_2026_never_seen",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "e332ff8ae01224e136a9f2f2"
+    ]
+  },
+  {
+    "id": "bfcd2d7d8ac6003761804b33",
+    "date": "2026-12-27",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "How BART works",
+    "published_at": "2026-12-26T14:38:31.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://gaissmai.github.io/bart/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/b4uvul/how_bart_works",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "fb9d4204d4753573958d50c5"
+    ]
+  },
+  {
+    "id": "30ebe92e9ad166bc42267a18",
+    "date": "2026-12-27",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Comparing parallel functional array languages: Programming and performance",
+    "published_at": "2026-12-26T04:50:51.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.sciencedirect.com/science/article/pii/S074373152600153X",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/nwenxs/comparing_parallel_functional_array",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "82391c6747c6992fc1af0f2e"
+    ]
+  },
+  {
+    "id": "da642c60597fed6a57f6559b",
+    "date": "2026-12-27",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "CLF: A Dependent Logical Framework for Concurrent Computations (2004)",
+    "published_at": "2026-12-26T22:02:16.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.cs.cmu.edu/~fp/papers/clf04.pdf",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/iwtypo/clf_dependent_logical_framework_for",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "e7dded1b71e9f8d126976e7a"
+    ]
+  },
+  {
+    "id": "f0583f8af121634a44e1b179",
+    "date": "2026-12-27",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "10-411: Compilers for Machine Learning",
+    "published_at": "2026-12-26T11:55:25.000Z",
+    "excerpt": "Instructor: George Hotz Comments",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://10-411.com/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/jgumtv/10_411_compilers_for_machine_learning",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "d14ca78cc1311ad6ff535f9e"
+    ]
+  },
+  {
+    "id": "817071a5dd944ddba965baba",
+    "date": "2026-12-27",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "A protocol for malleable software",
+    "published_at": "2026-12-26T19:28:34.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://stevekrouse.com/fabric",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/qfjprq/protocol_for_malleable_software",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "de6f354d12150812d4b391df"
+    ]
+  },
+  {
+    "id": "ced3d070fee39a9694566fca",
+    "date": "2026-12-27",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "C3 0.8.7 Released",
+    "published_at": "2026-12-26T09:41:11.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://c3-lang.org/blog/c3_0_8_7_a_big_heap_of_cleanup/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/abnuoo/c3_0_8_7_released",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "1dc77332e9f6678dfccc1360"
+    ]
+  },
+  {
+    "id": "6342f4a440db9008b746f4ea",
+    "date": "2026-12-27",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "[sic] is by humans, for humans and about humans - statement of purpose",
+    "published_at": "2026-12-27T01:47:06.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://sic.pm/about/purpose/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/bpgvoc/sic_is_by_humans_for_humans_about_humans",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "55215d7d33847d1e128abeee"
+    ]
+  },
+  {
+    "id": "e81b43a442df600cf05b4514",
+    "date": "2026-12-27",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Tell HN: Everyone is building something and no one is using anything",
+    "published_at": "2026-12-26T15:10:46.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://news.ycombinator.com/item?id=51061881",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51061881",
+        "points": 1454,
+        "comments": 1038
+      }
+    ],
+    "aliases": [
+      "e1ed5381d9f32b4da13adeed"
+    ]
+  },
+  {
+    "id": "45cdc552181d9f317c42d742",
+    "date": "2026-12-27",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "published_at": "2026-12-26T16:19:19.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51062875",
+        "points": 860,
+        "comments": 361
+      }
+    ],
+    "aliases": [
+      "0a9c9a9181bbeea8cab35946"
+    ]
+  },
+  {
+    "id": "6ee02dcaad07004b239ecaab",
+    "date": "2026-12-27",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Simpler, Faster, Alternative to Nix",
+    "published_at": "2026-12-26T13:08:10.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://namios.dev/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51060641",
+        "points": 340,
+        "comments": 176
+      }
+    ],
+    "aliases": [
+      "db39c05653e76905e1589cd6"
+    ]
+  },
+  {
+    "id": "abf7fd7c871abb0c38b7a8b9",
+    "date": "2026-12-27",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "The bitter lesson of biology: Compute doesn’t always win",
+    "published_at": "2026-12-26T14:51:39.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51061657",
+        "points": 316,
+        "comments": 343
+      }
+    ],
+    "aliases": [
+      "792d4070e8cf9f67542bfc81"
+    ]
+  },
+  {
+    "id": "770d7f9cca48f8932e7242c3",
+    "date": "2026-12-27",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+    "published_at": "2026-12-26T00:31:37.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51055663",
+        "points": 278,
+        "comments": 68
+      }
+    ],
+    "aliases": [
+      "485864bc435700e504dd9732"
+    ]
+  },
+  {
+    "id": "a92e7cbafeb2985b77796a8f",
+    "date": "2026-12-27",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Roughly Here: Finds where you are from network delay alone",
+    "published_at": "2026-12-25T20:55:43.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://roughlyhere.com/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51053815",
+        "points": 254,
+        "comments": 106
+      }
+    ],
+    "aliases": [
+      "fb026aa90c6b22f1a20e9c24"
+    ]
+  },
+  {
+    "id": "7921737e25ee16be6178c7c3",
+    "date": "2026-12-27",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+    "published_at": "2026-12-26T06:07:48.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51057952",
+        "points": 195,
+        "comments": 50
+      }
+    ],
+    "aliases": [
+      "b5fab416dd27c235eb8875e3"
+    ]
+  },
+  {
+    "id": "3f483554b01dc027a73508a8",
+    "date": "2026-12-27",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+    "published_at": "2026-12-26T17:35:31.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51063954",
+        "points": 163,
+        "comments": 75
+      }
+    ],
+    "aliases": [
+      "decf163146126547bebef8c1"
+    ]
+  },
+  {
+    "id": "f40a1eaee09ee8937fac7a41",
+    "date": "2026-12-27",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+    "published_at": "2026-12-25T19:02:26.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://github.com/bazelbuild/bazel/issues/32824",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51052680",
+        "points": 161,
+        "comments": 27
+      }
+    ],
+    "aliases": [
+      "06afb4c6b8684e158e4055b3"
+    ]
+  },
+  {
+    "id": "9f720383a54a8f734e10c187",
+    "date": "2026-12-27",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "London's facial recognition cameras blur the lines between security and privacy",
+    "published_at": "2026-12-26T11:10:31.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51059804",
+        "points": 151,
+        "comments": 163
+      }
+    ],
+    "aliases": [
+      "6c018fce4513e8a2f379d980"
+    ]
+  },
+  {
+    "id": "e215725bd8437c820dcb1c4d",
+    "date": "2026-12-27",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "UK Pirate Radio – Archive of British pirate radio stations",
+    "published_at": "2026-12-26T20:44:20.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://ukpirateradio.co.uk/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51066416",
+        "points": 151,
+        "comments": 42
+      }
+    ],
+    "aliases": [
+      "d4d9662576386d4e7016b4dd"
+    ]
+  },
+  {
+    "id": "7a96a868f270f03c8619aad4",
+    "date": "2026-12-27",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+    "published_at": "2026-12-26T21:18:28.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51066798",
+        "points": 138,
+        "comments": 31
+      }
+    ],
+    "aliases": [
+      "84bf0edc2cecbe39ad2836b4"
+    ]
+  },
+  {
+    "id": "1a932750ecdde739394af9ca",
+    "date": "2026-12-27",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "CosyAI: Cooperative Self-Hosting",
+    "published_at": "2026-12-25T19:23:56.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://cosyai.org/cooperative-self-hosting/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51052870",
+        "points": 132,
+        "comments": 38
+      }
+    ],
+    "aliases": [
+      "a10bc3179be901c8069167c9"
+    ]
+  },
+  {
+    "id": "33c8f1c4678bf1726febc3e3",
+    "date": "2026-12-27",
+    "feed_id": "tds",
+    "source": "Towards Data Science",
+    "title": "Teaching Claude My Dashboard Style With One Reusable Skill",
+    "published_at": "2026-12-26T11:09:00.000Z",
+    "excerpt": "How you can build a skill in Claude to set up a consistent design for all your dashboards The post Teaching Claude My Dashboard Style With One Reusable Skill appeared first on Towards Data Science.",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/",
+    "discussions": [],
+    "aliases": [
+      "2c986bb53907949eb9936757"
     ]
   }
 ]
