@@ -2419,17 +2419,17 @@
     "generated_at": "2026-12-25T13:51:06+08:00"
   },
   "414d06010e291d0430e7f8a7": {
-    "title": "Grug 脑式 AI 开发者：一份 LLM 附录",
+    "title": "Grug 脑回路的 AI 开发者：LLM 附录（2025）",
     "terms": [
-      "Grug 脑式",
-      "AI",
-      "开发者",
+      "Grug",
+      "AI 开发者",
       "LLM",
-      "附录"
+      "附录",
+      "2025"
     ],
-    "source_hash": "c96a2565ad5f1a53ae21c73e",
+    "source_hash": "7a6c3873201184bbe0128e44",
     "model": "gpt-6-luna",
-    "generated_at": "2026-12-26T13:44:32+08:00"
+    "generated_at": "2026-12-27T13:34:47+08:00"
   },
   "ff29e14af4239c538074318c": {
     "title": "我用氛围编程写的 Go WiFi supplicant 让我成功联网",
@@ -2755,5 +2755,336 @@
     "source_hash": "cd16a47ac429c2f9e7f0663f",
     "model": "gpt-6-luna",
     "generated_at": "2026-12-26T13:44:39+08:00"
+  },
+  "2c7076e17a15ba97bb64d2be": {
+    "title": "用不重叠的程序化花卉图案填充任意形状",
+    "terms": [
+      "不重叠",
+      "程序化图案",
+      "花卉图案",
+      "填充",
+      "任意形状"
+    ],
+    "source_hash": "fd07b1f1418defe995d3dd1f",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-27T13:34:47+08:00"
+  },
+  "95b2999589dd4a26565d8d4e": {
+    "title": "使用静态站点生成器发布 Git 仓库",
+    "terms": [
+      "静态站点生成器",
+      "静态站点",
+      "发布",
+      "Git",
+      "仓库"
+    ],
+    "source_hash": "e949299e882223e5c858df9d",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-27T13:34:47+08:00"
+  },
+  "4166e72dd96ffbbcaf553f47": {
+    "title": "Glibc 的 cbrt 不具有单调性",
+    "terms": [
+      "Glibc",
+      "cbrt",
+      "单调性"
+    ],
+    "source_hash": "faeaffe6c3b1a015e93edade",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-27T13:34:47+08:00"
+  },
+  "83e34cfa249d2c6dcbb87c33": {
+    "title": "Moonotype：一种能运行 Lua 的字体",
+    "terms": [
+      "Moonotype",
+      "字体",
+      "Lua"
+    ],
+    "source_hash": "de4bb1343a781dbad01c0a7a",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-27T13:34:47+08:00"
+  },
+  "93bd122e16a5957ffd9537df": {
+    "title": "我的博客不再启用 DNSSEC 了（或者说，一个关于如何错误处理配置变更的案例研究）",
+    "terms": [
+      "博客",
+      "DNSSEC",
+      "配置变更",
+      "案例研究"
+    ],
+    "source_hash": "5f01b76a0f7a822541a1a4c3",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-27T13:34:47+08:00"
+  },
+  "483064fd0f133bf4802281ad": {
+    "title": "静态站点托管，只是稍微过度设计了一点",
+    "terms": [
+      "静态站点托管",
+      "过度设计"
+    ],
+    "source_hash": "9a80f173682f0a4b73b51cf3",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-27T13:34:47+08:00"
+  },
+  "ebd612da407ab56351f9d539": {
+    "title": "新闻/圣诞快乐 2026！前所未见",
+    "terms": [
+      "新闻",
+      "圣诞节",
+      "2026",
+      "前所未见"
+    ],
+    "source_hash": "60050b5172543ab1ee2f69d3",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-27T13:34:47+08:00"
+  },
+  "bfcd2d7d8ac6003761804b33": {
+    "title": "BART 如何工作",
+    "terms": [
+      "BART",
+      "工作原理"
+    ],
+    "source_hash": "49f9ff9ff1e4dc45ebc3d1f8",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-27T13:34:47+08:00"
+  },
+  "30ebe92e9ad166bc42267a18": {
+    "title": "比较并行函数式数组语言：编程与性能",
+    "terms": [
+      "并行",
+      "函数式编程",
+      "数组语言",
+      "编程",
+      "性能"
+    ],
+    "source_hash": "1a5b8ac5c8d33ed05cb20761",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-27T13:34:47+08:00"
+  },
+  "da642c60597fed6a57f6559b": {
+    "title": "CLF：用于并发计算的依赖逻辑框架（2004）",
+    "terms": [
+      "CLF",
+      "依赖逻辑框架",
+      "并发计算",
+      "2004"
+    ],
+    "source_hash": "11e53bbfc74c1d187ce02654",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-27T13:34:47+08:00"
+  },
+  "f0583f8af121634a44e1b179": {
+    "title": "10-411：机器学习编译器",
+    "terms": [
+      "10-411",
+      "机器学习",
+      "编译器"
+    ],
+    "source_hash": "c925499b277bcbced9cd9068",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-27T13:34:47+08:00"
+  },
+  "817071a5dd944ddba965baba": {
+    "title": "一种支持软件灵活变更的协议",
+    "terms": [
+      "协议",
+      "软件",
+      "灵活变更"
+    ],
+    "source_hash": "8d0380baeaa65c33e46638d4",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-27T13:34:47+08:00"
+  },
+  "ced3d070fee39a9694566fca": {
+    "title": "C3 0.8.7 已发布",
+    "terms": [
+      "C3",
+      "0.8.7",
+      "发布"
+    ],
+    "source_hash": "d16ea79226fda000417eb725",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-27T13:34:47+08:00"
+  },
+  "6342f4a440db9008b746f4ea": {
+    "title": "[sic] 由人创作、为人服务、关于人：宗旨声明",
+    "terms": [
+      "[sic]",
+      "人类",
+      "宗旨声明"
+    ],
+    "source_hash": "fc96f018ec85260850a9c33e",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-27T13:34:47+08:00"
+  },
+  "e81b43a442df600cf05b4514": {
+    "title": "告诉 HN：每个人都在构建某种东西，却没人使用任何东西",
+    "terms": [
+      "HN",
+      "构建",
+      "使用",
+      "无人使用"
+    ],
+    "source_hash": "664e80ad51acef2e6778df23",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-27T13:34:47+08:00"
+  },
+  "45cdc552181d9f317c42d742": {
+    "title": "大约 11 个月后，前沿 AI 出现在笔记本电脑大小的开放模型中",
+    "terms": [
+      "前沿 AI",
+      "开放模型",
+      "笔记本电脑",
+      "11 个月"
+    ],
+    "source_hash": "de2728b9ee596b655b4b0a20",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-27T13:34:47+08:00"
+  },
+  "6ee02dcaad07004b239ecaab": {
+    "title": "比 Nix 更简单、更快的替代方案",
+    "terms": [
+      "Nix",
+      "替代方案",
+      "更简单",
+      "更快"
+    ],
+    "source_hash": "3417caad967567227edebc44",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-27T13:34:47+08:00"
+  },
+  "abf7fd7c871abb0c38b7a8b9": {
+    "title": "生物学的苦涩教训：算力并非总能胜出",
+    "terms": [
+      "生物学",
+      "苦涩教训",
+      "算力"
+    ],
+    "source_hash": "ade7b4f23a5bbd7d9c833f2d",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-27T13:34:47+08:00"
+  },
+  "770d7f9cca48f8932e7242c3": {
+    "title": "一种用于清除放射性金属的药片在首次人体试验中耐受性良好",
+    "terms": [
+      "药片",
+      "放射性金属",
+      "首次人体试验",
+      "耐受性"
+    ],
+    "source_hash": "33e9290d833094751a8c631e",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-27T13:34:47+08:00"
+  },
+  "a92e7cbafeb2985b77796a8f": {
+    "title": "大致定位：仅凭网络延迟确定你的位置",
+    "terms": [
+      "大致定位",
+      "网络延迟",
+      "位置"
+    ],
+    "source_hash": "fdba7d34a147da44aff5b27a",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-27T13:34:47+08:00"
+  },
+  "7921737e25ee16be6178c7c3": {
+    "title": "在亚里士多德教导亚历山大大帝的学校遗址发现卵石马赛克",
+    "terms": [
+      "卵石马赛克",
+      "亚里士多德",
+      "亚历山大大帝",
+      "学校遗址"
+    ],
+    "source_hash": "0743a8eb51ed15a9f4797ab9",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-27T13:34:47+08:00"
+  },
+  "3f483554b01dc027a73508a8": {
+    "title": "Proxmox VE 缺陷允许容器控制台用户在宿主机上以 root 身份运行命令",
+    "terms": [
+      "Proxmox VE",
+      "缺陷",
+      "容器控制台",
+      "宿主机",
+      "root"
+    ],
+    "source_hash": "6542eec31ee87f9941bb50db",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-27T13:34:47+08:00"
+  },
+  "f40a1eaee09ee8937fac7a41": {
+    "title": "Skymetal 项目：将 Bazel 从 Java 逐步移植到 Rust",
+    "terms": [
+      "Skymetal",
+      "Bazel",
+      "Java",
+      "Rust",
+      "逐步移植"
+    ],
+    "source_hash": "f14bb55d8b6e18afba77a8e5",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-27T13:34:47+08:00"
+  },
+  "9f720383a54a8f734e10c187": {
+    "title": "伦敦的面部识别摄像头模糊了安全与隐私之间的界限",
+    "terms": [
+      "伦敦",
+      "面部识别",
+      "摄像头",
+      "安全",
+      "隐私"
+    ],
+    "source_hash": "0ffaad6d5afaadfcb6843eaf",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-27T13:34:53+08:00"
+  },
+  "e215725bd8437c820dcb1c4d": {
+    "title": "英国海盗电台——英国海盗电台站档案",
+    "terms": [
+      "英国",
+      "海盗电台",
+      "电台站",
+      "档案"
+    ],
+    "source_hash": "b830cc1a5d6fbe83af319985",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-27T13:34:53+08:00"
+  },
+  "7a96a868f270f03c8619aad4": {
+    "title": "Qwen3-32B 中的缓冲区溢出检测已经干净了吗？",
+    "terms": [
+      "Qwen3-32B",
+      "缓冲区溢出",
+      "溢出检测",
+      "检测"
+    ],
+    "source_hash": "c524237fa7fdbd87734497c6",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-27T13:34:53+08:00"
+  },
+  "1a932750ecdde739394af9ca": {
+    "title": "CosyAI：协作式自托管",
+    "terms": [
+      "CosyAI",
+      "协作式自托管",
+      "协作式",
+      "自托管"
+    ],
+    "source_hash": "c3edabbc21807756f0727c1b",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-27T13:34:53+08:00"
+  },
+  "33c8f1c4678bf1726febc3e3": {
+    "title": "用一个可复用的 Skill 教 Claude 我的仪表盘风格",
+    "terms": [
+      "可复用 Skill",
+      "Skill",
+      "Claude",
+      "仪表盘",
+      "风格"
+    ],
+    "source_hash": "ddf2145d941077ba9469d2ef",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-27T13:34:53+08:00"
   }
 }
