@@ -1295,5 +1295,191 @@
     "model": "gpt-6-luna",
     "prompt_version": 4,
     "generated_at": "2026-12-26T14:22:03+08:00"
+  },
+  "3f483554b01dc027a73508a8": {
+    "title": "Proxmox VE 漏洞允许容器控制台用户在宿主机上以 root 权限执行命令",
+    "category": "systems",
+    "tags": [
+      "容器",
+      "权限提升"
+    ],
+    "order": 0,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-27T14:11:27+08:00"
+  },
+  "f40a1eaee09ee8937fac7a41": {
+    "title": "Project Skymetal：将 Bazel 从 Java 渐进式移植到 Rust",
+    "category": "systems",
+    "tags": [
+      "Bazel",
+      "Rust"
+    ],
+    "order": 1,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-27T14:11:27+08:00"
+  },
+  "4166e72dd96ffbbcaf553f47": {
+    "title": "glibc 的 cbrt 函数并非单调函数",
+    "category": "systems",
+    "tags": [
+      "glibc",
+      "浮点运算"
+    ],
+    "order": 2,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-27T14:11:27+08:00"
+  },
+  "6342f4a440db9008b746f4ea": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-27T14:11:27+08:00"
+  },
+  "ebd612da407ab56351f9d539": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-27T14:11:27+08:00"
+  },
+  "da642c60597fed6a57f6559b": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-27T14:11:27+08:00"
+  },
+  "7a96a868f270f03c8619aad4": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-27T14:11:27+08:00"
+  },
+  "e215725bd8437c820dcb1c4d": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-27T14:11:27+08:00"
+  },
+  "2c7076e17a15ba97bb64d2be": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-27T14:11:27+08:00"
+  },
+  "817071a5dd944ddba965baba": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-27T14:11:27+08:00"
+  },
+  "93bd122e16a5957ffd9537df": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-27T14:11:27+08:00"
+  },
+  "45cdc552181d9f317c42d742": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-27T14:11:27+08:00"
+  },
+  "83e34cfa249d2c6dcbb87c33": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-27T14:11:27+08:00"
+  },
+  "e81b43a442df600cf05b4514": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-27T14:11:27+08:00"
+  },
+  "abf7fd7c871abb0c38b7a8b9": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-27T14:11:27+08:00"
+  },
+  "bfcd2d7d8ac6003761804b33": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-27T14:11:27+08:00"
+  },
+  "95b2999589dd4a26565d8d4e": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-27T14:11:27+08:00"
+  },
+  "6ee02dcaad07004b239ecaab": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-27T14:11:27+08:00"
+  },
+  "f0583f8af121634a44e1b179": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-27T14:11:27+08:00"
+  },
+  "9f720383a54a8f734e10c187": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-27T14:11:27+08:00"
+  },
+  "483064fd0f133bf4802281ad": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-27T14:11:27+08:00"
+  },
+  "ced3d070fee39a9694566fca": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-27T14:11:27+08:00"
+  },
+  "7921737e25ee16be6178c7c3": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-27T14:11:27+08:00"
+  },
+  "30ebe92e9ad166bc42267a18": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-27T14:11:27+08:00"
+  },
+  "770d7f9cca48f8932e7242c3": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-27T14:11:27+08:00"
+  },
+  "a92e7cbafeb2985b77796a8f": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-27T14:11:27+08:00"
+  },
+  "1a932750ecdde739394af9ca": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-27T14:11:27+08:00"
+  },
+  "33c8f1c4678bf1726febc3e3": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-27T14:11:27+08:00"
   }
 }
