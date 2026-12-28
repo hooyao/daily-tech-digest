@@ -3086,5 +3086,343 @@
     "source_hash": "ddf2145d941077ba9469d2ef",
     "model": "gpt-6-luna",
     "generated_at": "2026-12-27T13:34:53+08:00"
+  },
+  "97ffa512cd9bc88ba29ab893": {
+    "title": "“再见，世界！”一场面向编程的葬礼",
+    "terms": [
+      "再见，世界",
+      "编程",
+      "葬礼"
+    ],
+    "source_hash": "f8e63328d7eefcc90e49bb29",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-28T14:10:13+08:00"
+  },
+  "300ef1fc27d4d3254660d083": {
+    "title": "Windows 3.1 源代码泄露",
+    "terms": [
+      "Windows 3.1",
+      "源代码",
+      "泄露"
+    ],
+    "source_hash": "33f9269b130062c9afe4f268",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-28T14:10:13+08:00"
+  },
+  "36dccc3a1760037e5e6ae817": {
+    "title": "Asahi Linux 进展报告：Linux 7.4",
+    "terms": [
+      "Asahi Linux",
+      "进展报告",
+      "Linux 7.4"
+    ],
+    "source_hash": "19ced5b485e06cb79e948bf4",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-28T14:10:13+08:00"
+  },
+  "825b05f28705016a7a72b4a1": {
+    "title": "JSON Huang：一种在 GPU 上解析 JSON 的算法。映射、幺半群和前缀扫描",
+    "terms": [
+      "JSON Huang",
+      "JSON",
+      "GPU",
+      "解析算法",
+      "映射",
+      "幺半群",
+      "前缀扫描"
+    ],
+    "source_hash": "45007177a601a23ca76f8567",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-28T14:10:13+08:00"
+  },
+  "e72eb8b2023a1a83e16a341b": {
+    "title": "Dither 编程语言",
+    "terms": [
+      "Dither",
+      "编程语言"
+    ],
+    "source_hash": "b2529399522cdebc41fd979e",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-28T14:10:13+08:00"
+  },
+  "b345ae8afff4c4ef95bf0d71": {
+    "title": "让 Java 跑在 ARM 上：深入探究一种鲜为人知的硬件 JVM",
+    "terms": [
+      "Java",
+      "ARM",
+      "硬件 JVM",
+      "虚拟机"
+    ],
+    "source_hash": "b442ca05d2bdd31d722bb179",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-28T14:10:13+08:00"
+  },
+  "63de7296eef7c5b26c58f09b": {
+    "title": "conflagrate.software",
+    "terms": [
+      "conflagrate.software"
+    ],
+    "source_hash": "7c7f079794b3e21a8382391e",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-28T14:10:13+08:00"
+  },
+  "dc60ce0ef1482f89d3dc4c13": {
+    "title": "针对 SHA-512 的新碰撞攻击",
+    "terms": [
+      "SHA-512",
+      "碰撞攻击",
+      "攻击"
+    ],
+    "source_hash": "69e12c09b87f2371f16ba2e5",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-28T14:10:13+08:00"
+  },
+  "2b278043dc0ada494a27557e": {
+    "title": "40C3：模范公民直播",
+    "terms": [
+      "40C3",
+      "模范公民",
+      "直播"
+    ],
+    "source_hash": "9d32ef20b727cab60cb985b6",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-28T14:10:13+08:00"
+  },
+  "99a39c7363a86290b8da834a": {
+    "title": "远距离的诡异伪共享",
+    "terms": [
+      "伪共享",
+      "远距离",
+      "诡异"
+    ],
+    "source_hash": "81b5a26f4680350c23349e51",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-28T14:10:13+08:00"
+  },
+  "9a85f1e30d7010c006c14d4d": {
+    "title": "多媒体专利：MPEG-1、MPEG-2 和 MPEG-4 Visual",
+    "terms": [
+      "多媒体专利",
+      "MPEG-1",
+      "MPEG-2",
+      "MPEG-4 Visual"
+    ],
+    "source_hash": "4948790fbf4d4736b692b8b1",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-28T14:10:13+08:00"
+  },
+  "bd13ecc688e458aee1167bed": {
+    "title": "嬉皮士之地历险：试用 JJ",
+    "terms": [
+      "嬉皮士文化",
+      "JJ",
+      "试用"
+    ],
+    "source_hash": "d68b89ef1a10db55e9e54638",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-28T14:10:13+08:00"
+  },
+  "cf17fd74aa78c42ee16cb2d4": {
+    "title": "cargo-portable：无需 Docker、gcc 或预装的交叉编译器 sysroot，即可交叉编译可移植 Rust 二进制文件",
+    "terms": [
+      "cargo-portable",
+      "交叉编译",
+      "可移植",
+      "Rust",
+      "二进制文件",
+      "Docker",
+      "gcc",
+      "sysroot"
+    ],
+    "source_hash": "58c905a93e7217cedfcb2941",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-28T14:10:13+08:00"
+  },
+  "bb692bea11bd88a0864eab8e": {
+    "title": "Vistara：让 CXL 成为现实",
+    "terms": [
+      "Vistara",
+      "CXL"
+    ],
+    "source_hash": "95e0a283a73b38f847d1d064",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-28T14:10:13+08:00"
+  },
+  "afad2dee824a13a6b8e2c310": {
+    "title": "Rust 的 LLM 政策行不通",
+    "terms": [
+      "Rust",
+      "LLM",
+      "政策",
+      "行不通"
+    ],
+    "source_hash": "11f0a4f91b24005809b0e4a8",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-28T14:10:13+08:00"
+  },
+  "eee27f571bfeb08a2bf421e8": {
+    "title": "抽走梯子，封锁未来",
+    "terms": [
+      "抽走梯子",
+      "封锁未来"
+    ],
+    "source_hash": "62a43d29df13fd49f5629102",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-28T14:10:13+08:00"
+  },
+  "8718b9e06a8907ec03890834": {
+    "title": "ShardStow：Rust 中的离线神经网络电子书保险库（仅整数运算，不使用 mmap）",
+    "terms": [
+      "ShardStow",
+      "离线",
+      "神经网络",
+      "电子书",
+      "保险库",
+      "Rust",
+      "整数运算",
+      "mmap"
+    ],
+    "source_hash": "746ab68ae130c89bbd861d84",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-28T14:10:13+08:00"
+  },
+  "e4e60d67c472c45acc2f5235": {
+    "title": "自学：CMU 数据库系统导论项目 2：BPlusTree",
+    "terms": [
+      "自学",
+      "CMU",
+      "数据库系统",
+      "项目 2",
+      "BPlusTree"
+    ],
+    "source_hash": "061b86e68c0eb74486ffc9d3",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-28T14:10:13+08:00"
+  },
+  "33dd5ce3a70dd88fd05f16e8": {
+    "title": "JSON Huang：一种在 GPU 上解析 JSON 的算法",
+    "terms": [
+      "JSON Huang",
+      "JSON",
+      "GPU",
+      "解析算法"
+    ],
+    "source_hash": "c4b33d28da60b7dd7ecc0244",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-28T14:10:13+08:00"
+  },
+  "35cba165aeed50bd50fb361f": {
+    "title": "Anthropic 工程师证实在 Claude Desktop 中植入木马",
+    "terms": [
+      "Anthropic",
+      "工程师",
+      "Claude Desktop",
+      "木马",
+      "植入"
+    ],
+    "source_hash": "25c24d7345ce5f5a3ff67567",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-28T14:10:13+08:00"
+  },
+  "460595537776b91b563a8f47": {
+    "title": "Nvidia 的 AI 芯片占用全球 6–9% 的 EUV 产能，高于 2023 年的 1%",
+    "terms": [
+      "Nvidia",
+      "AI 芯片",
+      "全球",
+      "EUV",
+      "产能",
+      "6–9%",
+      "2023",
+      "1%"
+    ],
+    "source_hash": "289cdb56a7cf848027133ef9",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-28T14:10:13+08:00"
+  },
+  "4802b0d1fa08ce70e24e5be0": {
+    "title": "Tinyapps.org：Windows 和 Mac 上小于 1.44 MB 的软件目录",
+    "terms": [
+      "Tinyapps.org",
+      "软件目录",
+      "1.44 MB",
+      "Windows",
+      "Mac"
+    ],
+    "source_hash": "78a24e2f13a421abc385cfa6",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-28T14:10:13+08:00"
+  },
+  "7daf4610eadb4a1442d63b88": {
+    "title": "新型粪便检测可发现 90% 的结直肠癌病例",
+    "terms": [
+      "粪便检测",
+      "结直肠癌",
+      "90%"
+    ],
+    "source_hash": "6fc07422d60bef13a25f92ce",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-28T14:10:13+08:00"
+  },
+  "e2284213c3e091ae31f85a89": {
+    "title": "他曾是全球头号通缉犯之一，于是买下了一个西非国家",
+    "terms": [
+      "通缉犯",
+      "西非",
+      "国家",
+      "收购"
+    ],
+    "source_hash": "0883f0dd1596ddd9e3cec9e6",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-28T14:10:13+08:00"
+  },
+  "05df993cd63c51d2de5f7191": {
+    "title": "Linux 上的 M4 Max：电池续航最长可达 2.8 倍",
+    "terms": [
+      "M4 Max",
+      "Linux",
+      "电池续航",
+      "2.8 倍"
+    ],
+    "source_hash": "1c7589a3b6b6671174ab0699",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-28T14:10:20+08:00"
+  },
+  "00cb2bc15e54cf8681f12932": {
+    "title": "Model_Citizens：第 40 届混沌通信大会",
+    "terms": [
+      "Model_Citizens",
+      "第 40 届",
+      "混沌通信大会",
+      "Chaos Communication Congress"
+    ],
+    "source_hash": "bfd59c1dccd54bded6301f4b",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-28T14:10:20+08:00"
+  },
+  "747c3ba5740e102b6c43b546": {
+    "title": "Ansible Galaxy 已宕机超过 24 小时，恢复时间未定",
+    "terms": [
+      "Ansible Galaxy",
+      "宕机",
+      "24 小时",
+      "恢复时间未定"
+    ],
+    "source_hash": "d82e336f2224d98feee5916a",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-28T14:10:20+08:00"
+  },
+  "ae08acad8f32971505bdd42b": {
+    "title": "实践中的提示注入检测器：在客服收件箱中测试 3 个模型",
+    "terms": [
+      "提示注入",
+      "检测器",
+      "客服收件箱",
+      "模型",
+      "3 个模型"
+    ],
+    "source_hash": "370abc709883a2adbfe6a55b",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-28T14:10:20+08:00"
   }
 }
