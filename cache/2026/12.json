@@ -5923,5 +5923,663 @@
     "aliases": [
       "2c986bb53907949eb9936757"
     ]
+  },
+  {
+    "id": "97ffa512cd9bc88ba29ab893",
+    "date": "2026-12-28",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "\"Goodbye, World!\" A funeral for coding",
+    "published_at": "2026-12-27T13:49:48.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/ztcmo5/goodbye_world_funeral_for_coding",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "d8597cbbe1947551c4a25f7a"
+    ]
+  },
+  {
+    "id": "300ef1fc27d4d3254660d083",
+    "date": "2026-12-28",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Windows 3.1 source code leaked",
+    "published_at": "2026-12-27T16:16:47.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/yjn8p0/windows_3_1_source_code_leaked",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "4d36d1560300fcfd2cbc33a7"
+    ]
+  },
+  {
+    "id": "36dccc3a1760037e5e6ae817",
+    "date": "2026-12-28",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Asahi Linux Progress Report: Linux 7.4",
+    "published_at": "2026-12-27T09:33:17.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4",
+        "points": null,
+        "comments": null
+      },
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51072336",
+        "points": 480,
+        "comments": 193
+      }
+    ],
+    "aliases": [
+      "e8515d35702f2b325b415dd6",
+      "9bcef1dccc525be67e42a596"
+    ]
+  },
+  {
+    "id": "825b05f28705016a7a72b4a1",
+    "date": "2026-12-28",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans",
+    "published_at": "2026-12-27T16:49:14.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://chunkofcoal.com/posts/gpu-json/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/jrqr4r/json_huang_algorithm_for_parsing_json_on",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "1a88584657b1b3e239316bb5"
+    ]
+  },
+  {
+    "id": "e72eb8b2023a1a83e16a341b",
+    "date": "2026-12-28",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Dither Programming Language",
+    "published_at": "2026-12-27T21:14:02.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://dither-lang.netlify.app/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/8skmvv/dither_programming_language",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "7b62e7cc6c2598ff25b09b6a"
+    ]
+  },
+  {
+    "id": "b345ae8afff4c4ef95bf0d71",
+    "date": "2026-12-28",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "ARMing Java: digging into an obscure hardware JVM",
+    "published_at": "2026-12-27T18:09:04.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/vbndef/arming_java_digging_into_obscure",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "ef2dd420d551663675b37d36"
+    ]
+  },
+  {
+    "id": "63de7296eef7c5b26c58f09b",
+    "date": "2026-12-28",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "conflagrate.software",
+    "published_at": "2026-12-27T10:43:16.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://conflagrate.software/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/v3eafa/conflagrate_software",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "a23c38095bf3b0a39403e6ce"
+    ]
+  },
+  {
+    "id": "dc60ce0ef1482f89d3dc4c13",
+    "date": "2026-12-28",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "New Collision Attacks on SHA-512",
+    "published_at": "2026-12-27T13:50:58.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://eprint.iacr.org/2026/3595",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/qt3qth/new_collision_attacks_on_sha_512",
+        "points": null,
+        "comments": null
+      },
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51072633",
+        "points": 577,
+        "comments": 176
+      }
+    ],
+    "aliases": [
+      "c8daff7bbf242586f3838b3f",
+      "0690f022c1e8b74a380877ee"
+    ]
+  },
+  {
+    "id": "2b278043dc0ada494a27557e",
+    "date": "2026-12-28",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "40C3: Model Citizens Streaming",
+    "published_at": "2026-12-27T12:36:57.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://streaming.media.ccc.de/40c3",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/rmqlk0/40c3_model_citizens_streaming",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "28f9c2275bddabfab1491d83"
+    ]
+  },
+  {
+    "id": "99a39c7363a86290b8da834a",
+    "date": "2026-12-28",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Spooky False Sharing at a Distance",
+    "published_at": "2026-12-27T17:05:54.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://orlp.net/blog/spooky-false-sharing/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/nqpiju/spooky_false_sharing_at_distance",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "9e9879f09f27397d192c69c5"
+    ]
+  },
+  {
+    "id": "9a85f1e30d7010c006c14d4d",
+    "date": "2026-12-28",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+    "published_at": "2026-12-27T18:10:59.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/0cdj7u/multimedia_patents_mpeg_1_mpeg_2_mpeg_4",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "7613708c7b09904b7ab4b3fa"
+    ]
+  },
+  {
+    "id": "bd13ecc688e458aee1167bed",
+    "date": "2026-12-28",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Adventures in hipsterland: trying out JJ",
+    "published_at": "2026-12-27T13:48:43.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/jtabwc/adventures_hipsterland_trying_out_jj",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "c7b49c40864b2b0e0697e647"
+    ]
+  },
+  {
+    "id": "cf17fd74aa78c42ee16cb2d4",
+    "date": "2026-12-28",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "cargo-portable: Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot",
+    "published_at": "2026-12-28T03:42:03.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://cargo-portable.netlify.app/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/pcfvnq/cargo_portable_cross_compile_portable",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "fca10aa99b731bb82272ca5a"
+    ]
+  },
+  {
+    "id": "bb692bea11bd88a0864eab8e",
+    "date": "2026-12-28",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Vistara: Making CXL Real",
+    "published_at": "2026-12-27T21:23:09.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://assets.kad8.com/vistara_camera_ready.pdf",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/5zcxj3/vistara_making_cxl_real",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "58757acb7e07ed1a523cddb3"
+    ]
+  },
+  {
+    "id": "afad2dee824a13a6b8e2c310",
+    "date": "2026-12-28",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Rust’s LLM policy doesn’t work",
+    "published_at": "2026-12-27T08:19:01.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/e7py4w/rust_s_llm_policy_doesn_t_work",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "5c631bc039f2a4db77785152"
+    ]
+  },
+  {
+    "id": "eee27f571bfeb08a2bf421e8",
+    "date": "2026-12-28",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Pulling Up the Ladder, Locking Down the Future",
+    "published_at": "2026-12-28T04:21:30.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/agmk58/pulling_up_ladder_locking_down_future",
+        "points": null,
+        "comments": null
+      },
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51074546",
+        "points": 1238,
+        "comments": 558
+      }
+    ],
+    "aliases": [
+      "61cd9cdb201bc6972589185b",
+      "9e3a9e1906cfc0b54e936695"
+    ]
+  },
+  {
+    "id": "8718b9e06a8907ec03890834",
+    "date": "2026-12-28",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)",
+    "published_at": "2026-12-27T14:37:41.000Z",
+    "excerpt": "With Anna's Archive going down, I was enraged at the nature of the publishing houses, IP monopolies and their violence(not direct, but indirect I still remember Aaron Swartz) once again. Only this time even though I still hadn't had bandwidth for developing something, I had Gen. AI and a google gemini access. So did so",
+    "quality": "excerpt",
+    "truncated": true,
+    "url": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/cpcpn4/shardstow_offline_neural_ebook_vault",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "639b2d67035838b48069f4c8"
+    ]
+  },
+  {
+    "id": "e4e60d67c472c45acc2f5235",
+    "date": "2026-12-28",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Self-study - CMU Intro to Database Systems Project 2 BPlusTree",
+    "published_at": "2026-12-27T09:41:57.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://abhinavomprakash.com/posts/cmu-15445-intro-to-database-systems-project-2/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/sis64k/self_study_cmu_intro_database_systems",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "01afef220d6495e40a735767"
+    ]
+  },
+  {
+    "id": "33dd5ce3a70dd88fd05f16e8",
+    "date": "2026-12-28",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+    "published_at": "2026-12-27T16:51:00.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "http://chunkofcoal.com/posts/gpu-json/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51075712",
+        "points": 516,
+        "comments": 92
+      }
+    ],
+    "aliases": [
+      "3d29842710049bc036790200"
+    ]
+  },
+  {
+    "id": "35cba165aeed50bd50fb361f",
+    "date": "2026-12-28",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+    "published_at": "2026-12-28T02:32:15.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51080837",
+        "points": 473,
+        "comments": 128
+      }
+    ],
+    "aliases": [
+      "2c025938833b82f0e2d56a88"
+    ]
+  },
+  {
+    "id": "460595537776b91b563a8f47",
+    "date": "2026-12-28",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "published_at": "2026-12-27T13:29:24.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51073598",
+        "points": 378,
+        "comments": 300
+      }
+    ],
+    "aliases": [
+      "b7b0c3b15fe6ae86a2909d59"
+    ]
+  },
+  {
+    "id": "4802b0d1fa08ce70e24e5be0",
+    "date": "2026-12-28",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+    "published_at": "2026-12-27T13:45:12.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://tinyapps.org/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51073734",
+        "points": 355,
+        "comments": 74
+      }
+    ],
+    "aliases": [
+      "b2033e67844e95d2a1ae12f1"
+    ]
+  },
+  {
+    "id": "7daf4610eadb4a1442d63b88",
+    "date": "2026-12-28",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "New stool test detects 90% of colorectal cancer cases",
+    "published_at": "2026-12-27T18:46:34.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51076855",
+        "points": 335,
+        "comments": 129
+      }
+    ],
+    "aliases": [
+      "7ef946999832fd41a38b15f6"
+    ]
+  },
+  {
+    "id": "e2284213c3e091ae31f85a89",
+    "date": "2026-12-28",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "He was one of the world’s most wanted men, so he bought a west African country",
+    "published_at": "2026-12-27T10:48:46.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51072509",
+        "points": 326,
+        "comments": 176
+      }
+    ],
+    "aliases": [
+      "68bb933bac8f2e909ca8075f"
+    ]
+  },
+  {
+    "id": "05df993cd63c51d2de5f7191",
+    "date": "2026-12-28",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "M4 Max on Linux: up to 2.8× the battery life",
+    "published_at": "2026-12-28T00:56:44.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://axxzywastaken.github.io/aurora-feed/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51080048",
+        "points": 277,
+        "comments": 120
+      }
+    ],
+    "aliases": [
+      "bdf2b5b40322e8cc803f8ce2"
+    ]
+  },
+  {
+    "id": "00cb2bc15e54cf8681f12932",
+    "date": "2026-12-28",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Model_Citizens: 40th Chaos Communication Congress",
+    "published_at": "2026-12-27T15:05:27.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51074580",
+        "points": 240,
+        "comments": 110
+      }
+    ],
+    "aliases": [
+      "fc0f670cbee78c8450ff20e2"
+    ]
+  },
+  {
+    "id": "747c3ba5740e102b6c43b546",
+    "date": "2026-12-28",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+    "published_at": "2026-12-28T00:46:43.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://status.ansible.community/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51079983",
+        "points": 102,
+        "comments": 41
+      }
+    ],
+    "aliases": [
+      "02501044263b669561a7532a"
+    ]
+  },
+  {
+    "id": "ae08acad8f32971505bdd42b",
+    "date": "2026-12-28",
+    "feed_id": "tds",
+    "source": "Towards Data Science",
+    "title": "Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox",
+    "published_at": "2026-12-27T12:24:00.000Z",
+    "excerpt": "A practical comparison of three open-source detectors and a local LLM, based on 79 emails to a made-up customer support inbox. And why the polite attacks are the ones that get through. The post Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox appeared first on Towards Data Science.",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/",
+    "discussions": [],
+    "aliases": [
+      "8ae23ae6f55bb96e245c374d"
+    ]
   }
 ]
