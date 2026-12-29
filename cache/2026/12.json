@@ -6581,5 +6581,796 @@
     "aliases": [
       "8ae23ae6f55bb96e245c374d"
     ]
+  },
+  {
+    "id": "7b9dde763949f34c65cf5ed1",
+    "date": "2026-12-29",
+    "feed_id": "netflix",
+    "source": "Netflix TechBlog",
+    "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+    "published_at": "2026-12-28T16:47:45.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4",
+    "discussions": [],
+    "aliases": [
+      "39bc0758fd184d370774b774"
+    ]
+  },
+  {
+    "id": "76cf9b60763ee377539d9ad0",
+    "date": "2026-12-29",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Insecure RSA Keys in China's Passport-issuing certificates",
+    "published_at": "2026-12-28T11:08:43.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/tkka8h/insecure_rsa_keys_china_s_passport",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "6d8d3024fcdbf3297f60630b"
+    ]
+  },
+  {
+    "id": "acb661b97889d1bd685abe8d",
+    "date": "2026-12-29",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Linux man-pages are no longer maintained due to lack of funding",
+    "published_at": "2026-12-29T01:08:58.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/my0gqz/linux_man_pages_are_no_longer_maintained",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "8eaf9e3ca27f6e897716a257"
+    ]
+  },
+  {
+    "id": "83c80a8878486eae59627618",
+    "date": "2026-12-29",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Why you can't just run a newer OS on your phone (or: Device trees considered harmful)",
+    "published_at": "2026-12-28T17:51:01.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/fltubv/why_you_can_t_just_run_newer_os_on_your_phone",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "bf564f4de0b0b9129661ef4f"
+    ]
+  },
+  {
+    "id": "359177060abf9a5f3b0f94e3",
+    "date": "2026-12-29",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "youre telling me a QR coded this?",
+    "published_at": "2026-12-28T13:42:12.000Z",
+    "excerpt": "By @rebane2001 Comments",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/wqjixk/youre_telling_me_qr_coded_this",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "4d81c21624cb433e777f4bd3"
+    ]
+  },
+  {
+    "id": "9c56d5d245296ea660b0c7ea",
+    "date": "2026-12-29",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Game of Trees moves into OpenBSD base, port removed",
+    "published_at": "2026-12-28T10:19:54.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.undeadly.org/cgi?action=article;sid=20261227194742",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/v5nvh5/game_trees_moves_into_openbsd_base_port",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "7bae6eb89f6a772e79fc5b90"
+    ]
+  },
+  {
+    "id": "a4ad0630133b1fab25d4e042",
+    "date": "2026-12-29",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "30 years on Linux, and where I'm going from there",
+    "published_at": "2026-12-28T05:02:39.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://chronicles.mad-scientist.club/tales/xxx/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/fuaovk/30_years_on_linux_where_i_m_going_from_there",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "1976421602f271d5b31806d8"
+    ]
+  },
+  {
+    "id": "61a019d1886f401bca774030",
+    "date": "2026-12-29",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "OpenSSH: 10.7",
+    "published_at": "2026-12-28T15:28:12.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.openssh.org/releasenotes.html",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/igzc2t/openssh_10_7",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "1a0dbc3b22502d92f8291051"
+    ]
+  },
+  {
+    "id": "c95c970c3bbf668cf6c89260",
+    "date": "2026-12-29",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "40c3 lobste.rs meetup",
+    "published_at": "2026-12-28T15:55:34.000Z",
+    "excerpt": "Since it seems a few community members are present on 40C3, we've created a self-organized session for a meetup on day 3 between 13:30 and 15:00 at the Milliways Dome (registration in the schedule ongoing). I will be hanging around there, probably with some self-made lobste.rs sign. See you there & I hope it doesn't pr",
+    "quality": "excerpt",
+    "truncated": true,
+    "url": "https://events.ccc.de/congress/2026/hub/en/event/lobsters-meetup/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/m9biid/40c3_lobste_rs_meetup",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "e7da301fc009766004d6c292"
+    ]
+  },
+  {
+    "id": "a534b5eba850301432bad96e",
+    "date": "2026-12-29",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "The recovery of the Morris Worm's original source code, after 38 years",
+    "published_at": "2026-12-29T02:54:04.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/gjg1w9/recovery_morris_worm_s_original_source",
+        "points": null,
+        "comments": null
+      },
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51095312",
+        "points": 172,
+        "comments": 32
+      }
+    ],
+    "aliases": [
+      "f5499a2888479900cef4021c",
+      "cc146e9f8b47c34575b32704"
+    ]
+  },
+  {
+    "id": "1444cee465e11e96b52760be",
+    "date": "2026-12-29",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "What are you doing this week?",
+    "published_at": "2026-12-28T10:19:09.000Z",
+    "excerpt": "What are you doing this week? Feel free to share! Keep in mind it’s OK to do nothing at all, too.",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://lobste.rs/s/ylovdt/what_are_you_doing_this_week",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/ylovdt/what_are_you_doing_this_week",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "c622bad88aad1f708fe098c0"
+    ]
+  },
+  {
+    "id": "b77f21cfde67f93c5a27e236",
+    "date": "2026-12-29",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Using Merkle trees as a final line of defense (and a challenge!)",
+    "published_at": "2026-12-29T02:09:25.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://blog.magnolia-ca.eu/signer/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/qr10vj/using_merkle_trees_as_final_line_defense",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "58acff109c671690127a0f36"
+    ]
+  },
+  {
+    "id": "52476bc63269790541acd3f7",
+    "date": "2026-12-29",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "FM Radio Cartridge for Game Boy",
+    "published_at": "2026-12-28T06:20:18.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/e4vojc/fm_radio_cartridge_for_game_boy",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "2193cd5143c12c91bcae711c"
+    ]
+  },
+  {
+    "id": "09821482d1c7be4db714bc83",
+    "date": "2026-12-29",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Jucheware: Inside the Everyday Software of North Korean IT Workers [Video]",
+    "published_at": "2026-12-28T15:29:19.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/rq5n6j/jucheware_inside_everyday_software",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "499e7cf106bb8b3d923ab11a"
+    ]
+  },
+  {
+    "id": "224c8906d49d61a3df9986cb",
+    "date": "2026-12-29",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Ho-ho-ho, it's a new pkgsrc (2026Q4) branch",
+    "published_at": "2026-12-28T14:42:14.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://mail-index.netbsd.org/pkgsrc-users/2026/12/26/msg043966.html",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/6zk2a1/ho_ho_ho_it_s_new_pkgsrc_2026q4_branch",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "b9089213cd8d17ff1d151d42"
+    ]
+  },
+  {
+    "id": "86660fb09af9d5c0725c6f7a",
+    "date": "2026-12-29",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "ReFlex: Verifying Real-World Distributed Systems in Rust through Refinement",
+    "published_at": "2026-12-29T00:19:08.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://arxiv.org/abs/2612.17672",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/046wo4/reflex_verifying_real_world_distributed",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "1eb4f2bfbd4de577ba14e677"
+    ]
+  },
+  {
+    "id": "17331438992f87bbbc624dc2",
+    "date": "2026-12-29",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "From Sequential to Parallel Maximum Subarray Sum 2: Electric Boogaloo",
+    "published_at": "2026-12-28T20:23:17.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://liljedue.dk/blog/maximum-subarray-sum-2/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/ispedv/from_sequential_parallel_maximum",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "049c96db6476bcc140417476"
+    ]
+  },
+  {
+    "id": "b00a5436d9e0ac7ed04b7997",
+    "date": "2026-12-29",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Effective ML Revisited (2011)",
+    "published_at": "2026-12-29T01:42:21.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://blog.janestreet.com/effective-ml-revisited/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/rpiohy/effective_ml_revisited_2011",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "336ccda959ee0c70e2cd4e6f"
+    ]
+  },
+  {
+    "id": "cd9c7ff0f350464f4e34ab09",
+    "date": "2026-12-29",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Anthropic is stealing researchers' work and banning their accounts?",
+    "published_at": "2026-12-28T12:36:17.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51086611",
+        "points": 1943,
+        "comments": 565
+      }
+    ],
+    "aliases": [
+      "65cb3c141ca198a6da51bb2c"
+    ]
+  },
+  {
+    "id": "663f61c0cb8fbb450a9c7297",
+    "date": "2026-12-29",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Time to DeClaude",
+    "published_at": "2026-12-28T20:36:07.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://de-claude.net/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51093837",
+        "points": 1488,
+        "comments": 332
+      }
+    ],
+    "aliases": [
+      "d915480292828e3fba227376"
+    ]
+  },
+  {
+    "id": "49ddc422e2a7a75812ec9bab",
+    "date": "2026-12-29",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "US launches airstrikes on Cuba",
+    "published_at": "2026-12-28T07:39:31.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51083354",
+        "points": 964,
+        "comments": 2098
+      }
+    ],
+    "aliases": [
+      "ef519861628c60f0ebca07a7"
+    ]
+  },
+  {
+    "id": "0032b46613aaad4dca2cde6a",
+    "date": "2026-12-29",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Check if Claude Desktop's hidden device check ran on your computer",
+    "published_at": "2026-12-28T20:36:56.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://github.com/LayoutXML/Umber-Finch-check",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51093851",
+        "points": 839,
+        "comments": 297
+      }
+    ],
+    "aliases": [
+      "89b7e587eb4c209d0c1fed1f"
+    ]
+  },
+  {
+    "id": "b0a25f471285ecf697aa8037",
+    "date": "2026-12-29",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Claymation with Three.js",
+    "published_at": "2026-12-28T16:52:49.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://github.com/fournarin/claymation",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51090336",
+        "points": 746,
+        "comments": 131
+      }
+    ],
+    "aliases": [
+      "af29cdae09d2bcf66b4d9e13"
+    ]
+  },
+  {
+    "id": "c35101b40e23d40401d0bba1",
+    "date": "2026-12-29",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Linux man-pages are no longer maintained due to lack of funding",
+    "published_at": "2026-12-28T20:16:25.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51093501",
+        "points": 715,
+        "comments": 343
+      }
+    ],
+    "aliases": [
+      "47900d959bef5fb72e61aad2"
+    ]
+  },
+  {
+    "id": "5b0c9ef24c7b23c839900d0e",
+    "date": "2026-12-29",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Major breach of Ansible's official registry",
+    "published_at": "2026-12-28T17:00:54.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://lava.security/blog/ansible-galaxy-compromise",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51090466",
+        "points": 519,
+        "comments": 134
+      }
+    ],
+    "aliases": [
+      "1b6e925debc8facc3b308d67"
+    ]
+  },
+  {
+    "id": "098daeb30475237df4602884",
+    "date": "2026-12-29",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "The Mind of a DeepSeek Engineer",
+    "published_at": "2026-12-28T19:51:59.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51093131",
+        "points": 430,
+        "comments": 228
+      }
+    ],
+    "aliases": [
+      "8b8cee7ce25cc3925d136f60"
+    ]
+  },
+  {
+    "id": "78964c43db38e19403c6025e",
+    "date": "2026-12-29",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "What will enter the public domain in 2027?",
+    "published_at": "2026-12-28T19:39:32.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51092981",
+        "points": 383,
+        "comments": 118
+      }
+    ],
+    "aliases": [
+      "f91fa5c822fa7567c9a917d2"
+    ]
+  },
+  {
+    "id": "e348331de84c7c6683270b04",
+    "date": "2026-12-29",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Removing a fraud prevention test from Claude",
+    "published_at": "2026-12-29T01:18:53.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51097445",
+        "points": 285,
+        "comments": 199
+      }
+    ],
+    "aliases": [
+      "18e74f77d69e0d70ff9e7388"
+    ]
+  },
+  {
+    "id": "7caa7145fe19d928a5c9314c",
+    "date": "2026-12-29",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "QBasically",
+    "published_at": "2026-12-28T15:40:59.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.qbasically.com/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51089265",
+        "points": 244,
+        "comments": 95
+      }
+    ],
+    "aliases": [
+      "118ec470c46d73a9e801b364"
+    ]
+  },
+  {
+    "id": "2f46b9177c0c9f64f03c6fc7",
+    "date": "2026-12-29",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+    "published_at": "2026-12-29T04:13:21.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://emeraldbook.org/news/dec-2526-2/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51098769",
+        "points": 164,
+        "comments": 81
+      }
+    ],
+    "aliases": [
+      "b970bd33255088de970bd935"
+    ]
+  },
+  {
+    "id": "4d9efa885c446bc56f2849c1",
+    "date": "2026-12-29",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Mosquito biting preferences at a large music festival",
+    "published_at": "2026-12-28T19:36:56.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51092939",
+        "points": 158,
+        "comments": 90
+      }
+    ],
+    "aliases": [
+      "d7ecacd4a5fd682619c86ae0"
+    ]
+  },
+  {
+    "id": "b851d3f2a487feb82c8cada1",
+    "date": "2026-12-29",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Humane",
+    "published_at": "2026-12-29T01:13:50.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.yanirnulman.com/humane",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51097400",
+        "points": 129,
+        "comments": 55
+      }
+    ],
+    "aliases": [
+      "d00f841b939b890a19979c81"
+    ]
+  },
+  {
+    "id": "e68c8e4e9479718e49fe6b44",
+    "date": "2026-12-29",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Old cRPGs on a Cheap Plastic Handheld",
+    "published_at": "2026-12-28T19:48:43.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://max.engineer/miyoo-flip-crpgs",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51093092",
+        "points": 109,
+        "comments": 34
+      }
+    ],
+    "aliases": [
+      "d6930f37adc4c6f80a6a9047"
+    ]
+  },
+  {
+    "id": "e881b2517440043b731acd58",
+    "date": "2026-12-29",
+    "feed_id": "tds",
+    "source": "Towards Data Science",
+    "title": "Extraction Models vs. Cheap LLMs: What You Get for the Lower Price",
+    "published_at": "2026-12-28T14:36:00.000Z",
+    "excerpt": "I tested GPT-6 Luna, Claude Haiku 5.5, Mistral 5 Nano and ten other models on extracting structured data from documents. The post Extraction Models vs. Cheap LLMs: What You Get for the Lower Price appeared first on Towards Data Science.",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://towardsdatascience.com/extraction-models-vs-cheap-llms-what-you-get-for-the-lower-price/",
+    "discussions": [],
+    "aliases": [
+      "19457c52eaf2eb3b952d9b9a"
+    ]
+  },
+  {
+    "id": "849bbbbc4fb9bc4bc53cacc0",
+    "date": "2026-12-29",
+    "feed_id": "tds",
+    "source": "Towards Data Science",
+    "title": "One \"Equals\" Sign Flips Claude's ChatGPT-Filename Gap From -26 to +117",
+    "published_at": "2026-12-28T12:00:00.000Z",
+    "excerpt": "All 143 tied scores went to Document.md, so failing a 5.0 cuts its pass rate by 23.5 points while the ChatGPT-named file holds at 25%. The post One \"Equals\" Sign Flips Claude's ChatGPT-Filename Gap From -26 to +117 appeared first on Towards Data Science.",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/",
+    "discussions": [],
+    "aliases": [
+      "ead57b96fdb63292e2d20c13"
+    ]
   }
 ]

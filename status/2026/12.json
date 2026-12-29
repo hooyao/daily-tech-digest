@@ -1017,5 +1017,132 @@
       "after": 36,
       "added": 28
     }
+  },
+  "2026-12-29": {
+    "generated_at": "2026-12-29T13:55:17+08:00",
+    "sources": [
+      {
+        "id": "ahead-of-ai",
+        "http": 200,
+        "redirects": [],
+        "format": "RSS",
+        "count": 20,
+        "since": "2026-12-27T13:55:17+08:00",
+        "invalid": 0,
+        "paywall": false
+      },
+      {
+        "id": "interconnects",
+        "http": 200,
+        "redirects": [],
+        "format": "RSS",
+        "count": 20,
+        "since": "2026-12-27T13:55:17+08:00",
+        "invalid": 0,
+        "paywall": false
+      },
+      {
+        "id": "simon-willison",
+        "http": 304,
+        "redirects": [],
+        "count": 0,
+        "since": "2026-12-27T13:55:17+08:00",
+        "invalid": 0,
+        "paywall": false
+      },
+      {
+        "id": "marc-brooker",
+        "http": 304,
+        "redirects": [],
+        "count": 0,
+        "since": "2026-12-27T13:55:17+08:00",
+        "invalid": 0,
+        "paywall": false
+      },
+      {
+        "id": "airbnb",
+        "http": 304,
+        "redirects": [],
+        "count": 0,
+        "since": "2026-12-27T13:55:17+08:00",
+        "invalid": 0,
+        "paywall": false
+      },
+      {
+        "id": "netflix",
+        "http": 200,
+        "redirects": [],
+        "format": "RSS",
+        "count": 10,
+        "since": "2026-12-27T13:55:17+08:00",
+        "invalid": 0,
+        "paywall": false
+      },
+      {
+        "id": "hillel-wayne",
+        "http": 304,
+        "redirects": [],
+        "count": 0,
+        "since": "2026-12-27T13:55:17+08:00",
+        "invalid": 0,
+        "paywall": false
+      },
+      {
+        "id": "computer-things",
+        "http": 304,
+        "redirects": [],
+        "count": 0,
+        "since": "2026-12-27T13:55:17+08:00",
+        "invalid": 0,
+        "paywall": false
+      },
+      {
+        "id": "lobsters",
+        "http": 200,
+        "redirects": [],
+        "format": "RSS",
+        "count": 25,
+        "since": "2026-12-27T13:55:17+08:00",
+        "invalid": 0,
+        "paywall": false
+      },
+      {
+        "id": "hn",
+        "http": 200,
+        "redirects": [],
+        "format": "HN JSON",
+        "count": 17,
+        "received": 20,
+        "available": 30,
+        "since": "2026-12-27T13:55:17+08:00",
+        "invalid": 0,
+        "paywall": false
+      },
+      {
+        "id": "tds",
+        "http": 200,
+        "redirects": [],
+        "format": "RSS",
+        "count": 20,
+        "since": "2026-12-27T13:55:17+08:00",
+        "invalid": 0,
+        "paywall": false
+      },
+      {
+        "id": "pragmatic-engineer",
+        "http": 200,
+        "redirects": [],
+        "format": "RSS",
+        "count": 20,
+        "since": "2026-12-27T13:55:17+08:00",
+        "invalid": 0,
+        "paywall": false
+      }
+    ],
+    "overview": {
+      "before": 45,
+      "after": 44,
+      "added": 35
+    }
   }
 }
