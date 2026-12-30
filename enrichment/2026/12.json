@@ -1915,5 +1915,235 @@
     "model": "gpt-6-luna",
     "prompt_version": 4,
     "generated_at": "2026-12-29T15:30:12+08:00"
+  },
+  "561e5d39f94ce740a7876db6": {
+    "title": "用网格提示词让 Gemini 生成的分镜镜头差异度提升 1.57 倍",
+    "category": "ai",
+    "tags": [
+      "评估",
+      "Agent"
+    ],
+    "order": 0,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00",
+    "intro": "分层评测模型、任务和代理后，作者发现重试机制掩盖了首轮生成中 57% 的失败率。"
+  },
+  "9ac0ed51ac7d58fbf76df3a0": {
+    "title": "如何用不完美的 LLM 评审估算 AI 应用的真实质量",
+    "category": "ai",
+    "tags": [
+      "LLM评估",
+      "评审模型"
+    ],
+    "order": 1,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00",
+    "intro": "文章讨论如何在衡量产品质量时纳入 LLM 评审的误差与不确定性。"
+  },
+  "70961d99ec51cab74dd121b1": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00"
+  },
+  "b52f3959d2476ee58b2044f9": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00"
+  },
+  "73c7eed856f083284f3235d4": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00"
+  },
+  "7ab920b4c68309131bcfc8c4": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00"
+  },
+  "ce72c5aca89bd396bf58221b": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00"
+  },
+  "d650f2661158fe482b090a39": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00"
+  },
+  "697a24d6f48c14055b68592f": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00"
+  },
+  "c990b185b83d553effeb3c0f": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00"
+  },
+  "2be21c742c5144f6013139b3": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00"
+  },
+  "59acb723d8695c5fda03964a": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00"
+  },
+  "93be99a61526971a8e676a20": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00"
+  },
+  "5bb250c34155386a894e5c68": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00"
+  },
+  "5f58fa730940db2cd01edd00": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00"
+  },
+  "124e652b244193b556280726": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00"
+  },
+  "e910c4689f3bc76f60188ca2": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00"
+  },
+  "64097935d1203ba46d7a19b5": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00"
+  },
+  "6cbcf375318448523079bf30": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00"
+  },
+  "ef3ced1aa6096be01ebbcfa2": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00"
+  },
+  "d8080bcd934050fe9aa4a139": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00"
+  },
+  "baca2b7d9f90a958cea2e21e": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00"
+  },
+  "822dce51f81722f576c0e772": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00"
+  },
+  "b632104c08e37fb8886a90df": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00"
+  },
+  "f253964bfcd8cbef7a91539b": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00"
+  },
+  "40ca5041fcdd22aeb1fc9d4a": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00"
+  },
+  "123a25d231950b9640d9b68d": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00"
+  },
+  "552c0ae5b98dca6200c2476a": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00"
+  },
+  "3490bd1d89ccca9b17bc60fd": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00"
+  },
+  "06faff96d109c16e45dff24e": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00"
+  },
+  "e37a7ef576f088521cecb1ab": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00"
+  },
+  "76179cc11d9b4f565472d7a5": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00"
+  },
+  "8def88cece652c81ca590634": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00"
+  },
+  "03065ba63c12c47010362b50": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00"
+  },
+  "dd6aa03b54e9a226e3010b07": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00"
+  },
+  "9de6eff36d51d6e66b861766": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-30T14:56:31+08:00"
   }
 }
