@@ -7372,5 +7372,863 @@
     "aliases": [
       "ead57b96fdb63292e2d20c13"
     ]
+  },
+  {
+    "id": "70961d99ec51cab74dd121b1",
+    "date": "2026-12-30",
+    "feed_id": "interconnects",
+    "source": "Interconnects",
+    "title": "2026 Interconnects year in review",
+    "published_at": "2026-12-29T21:40:05.000Z",
+    "excerpt": "Four years writing every week about AI.",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+    "discussions": [],
+    "aliases": [
+      "858e5b408c4a02f9997d761a"
+    ]
+  },
+  {
+    "id": "b52f3959d2476ee58b2044f9",
+    "date": "2026-12-30",
+    "feed_id": "simon-willison",
+    "source": "Simon Willison's Weblog",
+    "title": "Datasette video advent calendar retrospective",
+    "published_at": "2026-12-29T20:24:35.000Z",
+    "excerpt": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature",
+    "quality": "excerpt",
+    "truncated": true,
+    "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+    "discussions": [],
+    "aliases": [
+      "1c91c1192218ef0450143fd1"
+    ]
+  },
+  {
+    "id": "dd6aa03b54e9a226e3010b07",
+    "date": "2026-12-30",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Why is everyone excited to be unemployed?",
+    "published_at": "2026-12-29T10:21:24.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://foal.neocities.org/post/llm_programming",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/b4ne78/why_is_everyone_excited_be_unemployed",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "1cb67e21542393a253eb2805"
+    ]
+  },
+  {
+    "id": "552c0ae5b98dca6200c2476a",
+    "date": "2026-12-30",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "The next wave of software innovation will come from removing layers",
+    "published_at": "2026-12-29T15:20:08.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/ohjgm2/next_wave_software_innovation_will_come",
+        "points": null,
+        "comments": null
+      },
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51105149",
+        "points": 170,
+        "comments": 86
+      }
+    ],
+    "aliases": [
+      "cfa1c12932b9d24ef0390461",
+      "f964e7e9c5e44940ee33990b"
+    ]
+  },
+  {
+    "id": "124e652b244193b556280726",
+    "date": "2026-12-30",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "glibc local privilege escalation bug",
+    "published_at": "2026-12-29T20:41:35.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug",
+        "points": null,
+        "comments": null
+      },
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51109070",
+        "points": 893,
+        "comments": 365
+      }
+    ],
+    "aliases": [
+      "62ae2350b3bf59fe28cd2fdc",
+      "c9f1b57f90c89adf0624a202"
+    ]
+  },
+  {
+    "id": "8def88cece652c81ca590634",
+    "date": "2026-12-30",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Building a statically typed shell",
+    "published_at": "2026-12-29T13:14:05.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://crowdhailer.me/2026-12-29/statically-typed-shell/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/dcizs5/building_statically_typed_shell",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "089becdd2303e120831bd54f"
+    ]
+  },
+  {
+    "id": "822dce51f81722f576c0e772",
+    "date": "2026-12-30",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "niri v26.12 released",
+    "published_at": "2026-12-29T17:00:23.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://mastodon.online/@YaLTeR/117870110467920545",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/zlspto/niri_v26_12_released",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "9af72281f256b27c2cbf810f"
+    ]
+  },
+  {
+    "id": "d8080bcd934050fe9aa4a139",
+    "date": "2026-12-30",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Nice Plaintext Formats",
+    "published_at": "2026-12-29T17:08:16.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://aartaka.me/plaintext-formats.html",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/c8ufwt/nice_plaintext_formats",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "94c4a462cb5cfea1d2637c91"
+    ]
+  },
+  {
+    "id": "06faff96d109c16e45dff24e",
+    "date": "2026-12-30",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Unauthorized exfiltration from a testing environment",
+    "published_at": "2026-12-29T15:03:43.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/gr2lrw/unauthorized_exfiltration_from_testing",
+        "points": null,
+        "comments": null
+      },
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51104011",
+        "points": 1590,
+        "comments": 799
+      }
+    ],
+    "aliases": [
+      "28b50ebaf877426d9fd3edec",
+      "d843f68b0f9dde8839ebf257"
+    ]
+  },
+  {
+    "id": "93be99a61526971a8e676a20",
+    "date": "2026-12-30",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "oss-security - CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4",
+    "published_at": "2026-12-29T22:02:02.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/0jq2xi/oss_security_cve_2026_157840_confusedtcp",
+        "points": null,
+        "comments": null
+      },
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51109304",
+        "points": 186,
+        "comments": 31
+      }
+    ],
+    "aliases": [
+      "a2248daedd3ba9795f670426",
+      "97d97db3bab340f6475319e9"
+    ]
+  },
+  {
+    "id": "697a24d6f48c14055b68592f",
+    "date": "2026-12-30",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "I'm Leaving GitHub, Personally",
+    "published_at": "2026-12-30T01:32:46.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://matthewsanabria.com/posts/leaving-github-personally/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/yyyevd/i_m_leaving_github_personally",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "a0a43651aba865da63bccc78"
+    ]
+  },
+  {
+    "id": "f253964bfcd8cbef7a91539b",
+    "date": "2026-12-30",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "How Quake 3 changed my life",
+    "published_at": "2026-12-29T16:55:25.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://microfox.dev/blog/12-09-btx",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/5bbpgl/how_quake_3_changed_my_life",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "d517a210da7fb1d64a79f4db"
+    ]
+  },
+  {
+    "id": "5bb250c34155386a894e5c68",
+    "date": "2026-12-30",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "BeanDeck: a Z80 SBC \"cyber deck\"",
+    "published_at": "2026-12-29T21:27:00.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/dgxkqb/beandeck_z80_sbc_cyber_deck",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "914e14586c246bb5d8a4411c"
+    ]
+  },
+  {
+    "id": "c4ce958d1d5e15345f8bd5f7",
+    "date": "2026-12-30",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "HTML Cheat Sheet",
+    "published_at": "2026-12-29T05:58:05.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/jqfali/html_cheat_sheet",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "3d968a1ea6ab0d3ac6ff3bf9"
+    ]
+  },
+  {
+    "id": "7ab920b4c68309131bcfc8c4",
+    "date": "2026-12-30",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "String operations are evil (2025)",
+    "published_at": "2026-12-30T03:20:37.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://boppreh.com/strings",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/jyoe2x/string_operations_are_evil_2025",
+        "points": null,
+        "comments": null
+      },
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51110347",
+        "points": 121,
+        "comments": 61
+      }
+    ],
+    "aliases": [
+      "6aad7f46428f1be3f8c4a59b",
+      "0cbb5c67a60068b824b32fdc"
+    ]
+  },
+  {
+    "id": "e910c4689f3bc76f60188ca2",
+    "date": "2026-12-30",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "The Birth of 386BSD",
+    "published_at": "2026-12-29T20:24:40.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/nherrd/birth_386bsd",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "033e5d1896334c515579e0dd"
+    ]
+  },
+  {
+    "id": "d650f2661158fe482b090a39",
+    "date": "2026-12-30",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Latch",
+    "published_at": "2026-12-30T01:35:53.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://latch.starlightnet.work/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/m1g6ps/latch",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "4da8e2bbcf14d81223322420"
+    ]
+  },
+  {
+    "id": "9de6eff36d51d6e66b861766",
+    "date": "2026-12-30",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Tips for git e-mail patch workflows in meli",
+    "published_at": "2026-12-29T08:43:37.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://meli-email.org/posts/2026-12-28-Patch-workflow.html",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/m2bjb4/tips_for_git_e_mail_patch_workflows_meli",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "ff327939cb053492f8f587ee"
+    ]
+  },
+  {
+    "id": "2be21c742c5144f6013139b3",
+    "date": "2026-12-30",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+    "published_at": "2026-12-29T22:27:32.000Z",
+    "excerpt": "Repo: https://github.com/kpdyer/dualcoll Comments",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://kpdyer.com/publications/dualcoll.pdf",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/6sndty/first_collisions_for_md5_sha_1_md5_sha_0",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "b1a775fba8b9fa68c7798d2f"
+    ]
+  },
+  {
+    "id": "76179cc11d9b4f565472d7a5",
+    "date": "2026-12-30",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "deployhut: Deploy configs for sourcehut pages",
+    "published_at": "2026-12-29T13:33:45.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://deployhut.site/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/dkuutk/deployhut_deploy_configs_for_sourcehut",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "279a557942437184fa417717"
+    ]
+  },
+  {
+    "id": "ce72c5aca89bd396bf58221b",
+    "date": "2026-12-30",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "File descriptors with strings attached",
+    "published_at": "2026-12-30T02:08:21.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/e7iwsj/file_descriptors_with_strings_attached",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "5e46cd9733b5f60afeccfcb3"
+    ]
+  },
+  {
+    "id": "ef3ced1aa6096be01ebbcfa2",
+    "date": "2026-12-30",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "When a Google AI Overview sends you to Baidu URLs and… there's something “strange”",
+    "published_at": "2026-12-29T17:59:41.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.mjcachon.com/en/blog/ai-overviews-baidu/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/vsnifk/when_google_ai_overview_sends_you_baidu",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "f8843e7e48e162947be6d295"
+    ]
+  },
+  {
+    "id": "73c7eed856f083284f3235d4",
+    "date": "2026-12-30",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "What are Capability-Based Systems? (2016)",
+    "published_at": "2026-12-30T04:33:56.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www2.seas.gwu.edu/~parmer/posts/2016-10-31-capability-based-systems.html",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/y741d8/what_are_capability_based_systems_2016",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "dce737d7cf8376fe455266d5"
+    ]
+  },
+  {
+    "id": "b632104c08e37fb8886a90df",
+    "date": "2026-12-30",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Europe's Electricity, Live",
+    "published_at": "2026-12-29T16:56:17.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://380kv.eu/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51106419",
+        "points": 635,
+        "comments": 259
+      }
+    ],
+    "aliases": [
+      "d47e2b36cf54326852df086d"
+    ]
+  },
+  {
+    "id": "123a25d231950b9640d9b68d",
+    "date": "2026-12-30",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+    "published_at": "2026-12-29T15:45:09.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://github.com/simeronAI/marlin",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51105330",
+        "points": 483,
+        "comments": 123
+      }
+    ],
+    "aliases": [
+      "e179a458914e69c7b07efe0e"
+    ]
+  },
+  {
+    "id": "e37a7ef576f088521cecb1ab",
+    "date": "2026-12-30",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "1700 rave tapes uploaded to the Internet Archive",
+    "published_at": "2026-12-29T14:34:50.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51104263",
+        "points": 419,
+        "comments": 131
+      }
+    ],
+    "aliases": [
+      "64d804c4e66893b049726842"
+    ]
+  },
+  {
+    "id": "5f58fa730940db2cd01edd00",
+    "date": "2026-12-30",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Ask HN: Best short but information dense books?",
+    "published_at": "2026-12-29T20:50:58.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://news.ycombinator.com/item?id=51109767",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51109767",
+        "points": 414,
+        "comments": 312
+      }
+    ],
+    "aliases": [
+      "46985c0ac8ea371be479186c"
+    ]
+  },
+  {
+    "id": "59acb723d8695c5fda03964a",
+    "date": "2026-12-30",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Why is everyone making the same game?",
+    "published_at": "2026-12-29T22:09:08.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51110905",
+        "points": 406,
+        "comments": 279
+      }
+    ],
+    "aliases": [
+      "fd6bc614098aae4ceaa3fd5d"
+    ]
+  },
+  {
+    "id": "03065ba63c12c47010362b50",
+    "date": "2026-12-30",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+    "published_at": "2026-12-29T11:58:22.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://github.com/constantterm/gln",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51102377",
+        "points": 309,
+        "comments": 209
+      }
+    ],
+    "aliases": [
+      "1702b064b5021a2fb38f67d9"
+    ]
+  },
+  {
+    "id": "40ca5041fcdd22aeb1fc9d4a",
+    "date": "2026-12-30",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Small, quirky, needy: building language models from scratch [video]",
+    "published_at": "2026-12-29T16:30:26.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51106023",
+        "points": 249,
+        "comments": 27
+      }
+    ],
+    "aliases": [
+      "94de9c87f83238ddf6904bcb"
+    ]
+  },
+  {
+    "id": "baca2b7d9f90a958cea2e21e",
+    "date": "2026-12-30",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+    "published_at": "2026-12-29T17:06:32.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51106581",
+        "points": 233,
+        "comments": 28
+      }
+    ],
+    "aliases": [
+      "597904626ea51ea7a14e7453"
+    ]
+  },
+  {
+    "id": "64097935d1203ba46d7a19b5",
+    "date": "2026-12-30",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "We have forgotten that privacy is a means, not a goal [video]",
+    "published_at": "2026-12-29T19:14:09.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51108394",
+        "points": 177,
+        "comments": 94
+      }
+    ],
+    "aliases": [
+      "33dffaff3dd51293f1a2cb42"
+    ]
+  },
+  {
+    "id": "6cbcf375318448523079bf30",
+    "date": "2026-12-30",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+    "published_at": "2026-12-29T19:11:52.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://pentester.ca/blog/troomi",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51108351",
+        "points": 139,
+        "comments": 50
+      }
+    ],
+    "aliases": [
+      "0571810d732e66268e37ae0e"
+    ]
+  },
+  {
+    "id": "c990b185b83d553effeb3c0f",
+    "date": "2026-12-30",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "ChatGPT is not your friend",
+    "published_at": "2026-12-30T01:09:28.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51112813",
+        "points": 138,
+        "comments": 146
+      }
+    ],
+    "aliases": [
+      "99b6b6c650bc244b903b5ae8"
+    ]
+  },
+  {
+    "id": "3490bd1d89ccca9b17bc60fd",
+    "date": "2026-12-30",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+    "published_at": "2026-12-29T15:16:26.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://john-leitch.github.io/win31.html",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51104864",
+        "points": 117,
+        "comments": 60
+      }
+    ],
+    "aliases": [
+      "a2cdc2774f042a3b6cdedcab"
+    ]
+  },
+  {
+    "id": "561e5d39f94ce740a7876db6",
+    "date": "2026-12-30",
+    "feed_id": "tds",
+    "source": "Towards Data Science",
+    "title": "A Grid Prompt Made Gemini Storyboard Shots 1.57x More Distinct",
+    "published_at": "2026-12-29T18:00:00.000Z",
+    "excerpt": "Testing a storyboard product at three layers — the model, the task, and the agent — exposed retries that hid a 57% first-draw failure rate. The post A Grid Prompt Made Gemini Storyboard Shots 1.57x More Distinct appeared first on Towards Data Science.",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://towardsdatascience.com/a-grid-prompt-made-gemini-storyboard-shots-157x-more-distinct/",
+    "discussions": [],
+    "aliases": [
+      "79e8106fecbf8813a6501ce6"
+    ]
+  },
+  {
+    "id": "9ac0ed51ac7d58fbf76df3a0",
+    "date": "2026-12-30",
+    "feed_id": "tds",
+    "source": "Towards Data Science",
+    "title": "Estimating the True Quality of Your AI Application With an Imperfect LLM Judge",
+    "published_at": "2026-12-29T16:42:16.000Z",
+    "excerpt": "How to account for LLM judge errors and uncertainty when measuring product quality The post Estimating the True Quality of Your AI Application With an Imperfect LLM Judge appeared first on Towards Data Science.",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://towardsdatascience.com/estimating-the-true-quality-of-your-ai-application-with-an-imperfect-llm-judge/",
+    "discussions": [],
+    "aliases": [
+      "945bc6fc0e548146ebf8f4d6"
+    ]
   }
 ]
