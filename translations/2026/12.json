@@ -3825,5 +3825,438 @@
     "source_hash": "abd3018566509f575a66ded8",
     "model": "gpt-6-luna",
     "generated_at": "2026-12-29T14:58:30+08:00"
+  },
+  "70961d99ec51cab74dd121b1": {
+    "title": "2026 年 Interconnects 年度回顾",
+    "terms": [
+      "Interconnects",
+      "年度回顾",
+      "2026年"
+    ],
+    "source_hash": "0c6962b1f2c935defb91d0c8",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:00+08:00"
+  },
+  "b52f3959d2476ee58b2044f9": {
+    "title": "Datasette 视频圣诞倒数日历回顾",
+    "terms": [
+      "Datasette",
+      "视频",
+      "圣诞倒数日历",
+      "回顾"
+    ],
+    "source_hash": "bb4d13b9f63eadac7e339d88",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:00+08:00"
+  },
+  "dd6aa03b54e9a226e3010b07": {
+    "title": "为什么大家都兴奋地想要失业？",
+    "terms": [
+      "失业",
+      "兴奋",
+      "就业"
+    ],
+    "source_hash": "09c6727e5955e04d02e10249",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:00+08:00"
+  },
+  "552c0ae5b98dca6200c2476a": {
+    "title": "软件创新的下一波将来自移除层级",
+    "terms": [
+      "软件创新",
+      "下一波",
+      "移除层级",
+      "软件架构"
+    ],
+    "source_hash": "6f9be2af9f732c5033d8ab16",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:00+08:00"
+  },
+  "124e652b244193b556280726": {
+    "title": "glibc 本地权限提升缺陷",
+    "terms": [
+      "glibc",
+      "本地权限提升",
+      "权限提升",
+      "缺陷"
+    ],
+    "source_hash": "6bb2fbf4797f6a9fe9654e34",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:00+08:00"
+  },
+  "8def88cece652c81ca590634": {
+    "title": "构建静态类型 Shell",
+    "terms": [
+      "静态类型",
+      "Shell",
+      "构建"
+    ],
+    "source_hash": "d674c23d98d22aed971e0119",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:00+08:00"
+  },
+  "822dce51f81722f576c0e772": {
+    "title": "niri v26.12 已发布",
+    "terms": [
+      "niri",
+      "v26.12",
+      "发布"
+    ],
+    "source_hash": "f98f56c1cd522bffa9519d02",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:00+08:00"
+  },
+  "d8080bcd934050fe9aa4a139": {
+    "title": "简洁的纯文本格式",
+    "terms": [
+      "纯文本",
+      "文本格式",
+      "简洁"
+    ],
+    "source_hash": "32ae21df36821b36c88b3ec3",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:00+08:00"
+  },
+  "06faff96d109c16e45dff24e": {
+    "title": "来自测试环境的未授权数据外泄",
+    "terms": [
+      "测试环境",
+      "未授权",
+      "数据外泄"
+    ],
+    "source_hash": "d0e76ef73ddd3feb91ded4df",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:00+08:00"
+  },
+  "93be99a61526971a8e676a20": {
+    "title": "oss-security - CVE-2026-157840“ConfusedTCP”：从 v3.6（2012-09-30）到 v7.4 的默认配置下 Linux 远程内核内存损坏",
+    "terms": [
+      "oss-security",
+      "CVE-2026-157840",
+      "ConfusedTCP",
+      "Linux",
+      "远程内核",
+      "内存损坏",
+      "默认配置",
+      "v3.6",
+      "v7.4"
+    ],
+    "source_hash": "29954d0a9521d17b0115ab1a",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:00+08:00"
+  },
+  "697a24d6f48c14055b68592f": {
+    "title": "我个人要离开 GitHub 了",
+    "terms": [
+      "GitHub",
+      "离开",
+      "个人"
+    ],
+    "source_hash": "35143d79e175bd6d2fe83cce",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:00+08:00"
+  },
+  "f253964bfcd8cbef7a91539b": {
+    "title": "Quake 3 如何改变了我的人生",
+    "terms": [
+      "Quake 3",
+      "改变人生"
+    ],
+    "source_hash": "9d90125f2e6984aa4cb497e1",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:00+08:00"
+  },
+  "5bb250c34155386a894e5c68": {
+    "title": "BeanDeck：一款 Z80 单板计算机“赛博甲板”",
+    "terms": [
+      "BeanDeck",
+      "Z80",
+      "单板计算机",
+      "赛博甲板"
+    ],
+    "source_hash": "67a1de298355a9c3ac0cc00b",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:00+08:00"
+  },
+  "c4ce958d1d5e15345f8bd5f7": {
+    "title": "HTML 速查表",
+    "terms": [
+      "HTML",
+      "速查表"
+    ],
+    "source_hash": "ffa7ad984dee2f8af89fad0e",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:00+08:00"
+  },
+  "7ab920b4c68309131bcfc8c4": {
+    "title": "字符串操作是邪恶的（2025）",
+    "terms": [
+      "字符串操作",
+      "字符串",
+      "2025"
+    ],
+    "source_hash": "caa388e3e35315b10ea9ac0a",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:00+08:00"
+  },
+  "e910c4689f3bc76f60188ca2": {
+    "title": "386BSD 的诞生",
+    "terms": [
+      "386BSD",
+      "诞生"
+    ],
+    "source_hash": "85e2bc6e84420df14b7c306b",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:00+08:00"
+  },
+  "d650f2661158fe482b090a39": {
+    "title": "Latch",
+    "terms": [
+      "Latch"
+    ],
+    "source_hash": "1085bd3674b815f2722f69de",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:00+08:00"
+  },
+  "9de6eff36d51d6e66b861766": {
+    "title": "meli 中 git 电子邮件补丁工作流的技巧",
+    "terms": [
+      "meli",
+      "git",
+      "电子邮件补丁",
+      "补丁工作流"
+    ],
+    "source_hash": "6d3baafa325a8f418dbca7d2",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:00+08:00"
+  },
+  "2be21c742c5144f6013139b3": {
+    "title": "MD5 + SHA-1 与 MD5 + SHA-0 的首次碰撞",
+    "terms": [
+      "MD5",
+      "SHA-1",
+      "SHA-0",
+      "碰撞"
+    ],
+    "source_hash": "70fc2ab7279a248220d94a28",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:00+08:00"
+  },
+  "76179cc11d9b4f565472d7a5": {
+    "title": "deployhut：用于 sourcehut 页面部署的配置",
+    "terms": [
+      "deployhut",
+      "sourcehut",
+      "页面部署",
+      "部署配置"
+    ],
+    "source_hash": "0efa8ead602d889fd94a2f11",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:00+08:00"
+  },
+  "ce72c5aca89bd396bf58221b": {
+    "title": "附带字符串的文件描述符",
+    "terms": [
+      "文件描述符",
+      "字符串"
+    ],
+    "source_hash": "a0556423e68ded9e6c3a4587",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:00+08:00"
+  },
+  "ef3ced1aa6096be01ebbcfa2": {
+    "title": "当 Google AI Overview 把你带到百度 URL 时……有些事情“很奇怪”",
+    "terms": [
+      "Google AI Overview",
+      "百度",
+      "URL",
+      "奇怪"
+    ],
+    "source_hash": "94c11a53c76420e2d497eb80",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:00+08:00"
+  },
+  "73c7eed856f083284f3235d4": {
+    "title": "什么是基于能力的系统？（2016）",
+    "terms": [
+      "基于能力的系统",
+      "能力",
+      "系统",
+      "2016"
+    ],
+    "source_hash": "5ed20abd40b5906d6481e410",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:00+08:00"
+  },
+  "b632104c08e37fb8886a90df": {
+    "title": "欧洲电力实况",
+    "terms": [
+      "欧洲",
+      "电力",
+      "实况"
+    ],
+    "source_hash": "5034220838e6762429d6b12e",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:00+08:00"
+  },
+  "123a25d231950b9640d9b68d": {
+    "title": "Marlin-4B：2.6 GB 模型以 115T/s 击败 Mistral 24B 和 Gemma 12B",
+    "terms": [
+      "Marlin-4B",
+      "2.6 GB",
+      "模型",
+      "115T/s",
+      "Mistral 24B",
+      "Gemma 12B"
+    ],
+    "source_hash": "8f3ecf4413b4f5e3e058c3f5",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:08+08:00"
+  },
+  "e37a7ef576f088521cecb1ab": {
+    "title": "1700 盘锐舞音乐磁带上传至 Internet Archive",
+    "terms": [
+      "锐舞",
+      "音乐磁带",
+      "1700",
+      "Internet Archive"
+    ],
+    "source_hash": "d1397349f45871802d0e2501",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:08+08:00"
+  },
+  "5f58fa730940db2cd01edd00": {
+    "title": "Ask HN：短小但信息密集的最佳书籍？",
+    "terms": [
+      "Ask HN",
+      "书籍",
+      "短小",
+      "信息密集"
+    ],
+    "source_hash": "7af5d9ff25771e164908ad74",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:08+08:00"
+  },
+  "59acb723d8695c5fda03964a": {
+    "title": "为什么大家都在制作同一款游戏？",
+    "terms": [
+      "游戏",
+      "制作游戏",
+      "相同"
+    ],
+    "source_hash": "b1c0b47ce316b12627cb6576",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:08+08:00"
+  },
+  "03065ba63c12c47010362b50": {
+    "title": "数域上 GL_n 的 Langlands 互反律与大黎曼猜想",
+    "terms": [
+      "数域",
+      "GL_n",
+      "Langlands 互反律",
+      "互反律",
+      "大黎曼猜想"
+    ],
+    "source_hash": "0cfa7c9c8b03b7d773e94107",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:08+08:00"
+  },
+  "40ca5041fcdd22aeb1fc9d4a": {
+    "title": "小巧、古怪又难伺候：从零构建语言模型 [视频]",
+    "terms": [
+      "语言模型",
+      "从零构建",
+      "小巧",
+      "古怪",
+      "难伺候"
+    ],
+    "source_hash": "7c318750626e33a960d36599",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:08+08:00"
+  },
+  "baca2b7d9f90a958cea2e21e": {
+    "title": "QR 码背后的日本工程师从与父亲下围棋中获得灵感",
+    "terms": [
+      "QR 码",
+      "日本工程师",
+      "围棋",
+      "灵感"
+    ],
+    "source_hash": "fa6cd7fab119a4b95966c198",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:08+08:00"
+  },
+  "64097935d1203ba46d7a19b5": {
+    "title": "我们忘了隐私是手段，不是目的 [视频]",
+    "terms": [
+      "隐私",
+      "手段",
+      "目的"
+    ],
+    "source_hash": "a2b5455672b1f81f2372373c",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:08+08:00"
+  },
+  "6cbcf375318448523079bf30": {
+    "title": "Troomi：儿童“军用级安全”，实际却是零级安全",
+    "terms": [
+      "Troomi",
+      "儿童安全",
+      "军用级安全",
+      "零级安全"
+    ],
+    "source_hash": "3f21cbc62e394f5015064099",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:08+08:00"
+  },
+  "c990b185b83d553effeb3c0f": {
+    "title": "ChatGPT 不是你的朋友",
+    "terms": [
+      "ChatGPT",
+      "朋友"
+    ],
+    "source_hash": "a43622e62fbee6a3469f352a",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:08+08:00"
+  },
+  "3490bd1d89ccca9b17bc60fd": {
+    "title": "Show HN：将 Windows 3.1 移植到 WebAssembly，无需模拟器或虚拟机",
+    "terms": [
+      "Show HN",
+      "Windows 3.1",
+      "WebAssembly",
+      "移植",
+      "模拟器",
+      "虚拟机"
+    ],
+    "source_hash": "3e8620b8165ff6370f090b17",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:08+08:00"
+  },
+  "561e5d39f94ce740a7876db6": {
+    "title": "网格提示让 Gemini 故事板镜头的差异度提升 1.57 倍",
+    "terms": [
+      "网格提示",
+      "Gemini",
+      "故事板",
+      "镜头",
+      "差异度",
+      "1.57 倍"
+    ],
+    "source_hash": "baa88cbfb255092811f92552",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:08+08:00"
+  },
+  "9ac0ed51ac7d58fbf76df3a0": {
+    "title": "借助不完美的 LLM 评审器，估算 AI 应用的真实质量",
+    "terms": [
+      "AI 应用",
+      "真实质量",
+      "LLM 评审器",
+      "质量估算"
+    ],
+    "source_hash": "48085ac00d59ea81328ff349",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-30T14:08:08+08:00"
   }
 }
