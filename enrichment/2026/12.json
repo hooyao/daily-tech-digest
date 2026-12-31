@@ -2145,5 +2145,213 @@
     "model": "gpt-6-luna",
     "prompt_version": 4,
     "generated_at": "2026-12-30T14:56:31+08:00"
+  },
+  "bccdc19394d8b7dfba3f413e": {
+    "title": "LLM 编写的 Prolog 知识库胜过 RAG：F1 为 0.968 对 0.861",
+    "category": "ai",
+    "tags": [
+      "Prolog",
+      "RAG",
+      "评估"
+    ],
+    "order": 0,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-31T14:59:27+08:00",
+    "intro": "文章称，Claude 将文本编码为 Prolog 事实，由 SWI-Prolog 回答问题并提供可检查的证明；在 84 种形式化系统上的比较中，查询 grounding 影响最大。"
+  },
+  "f91c29dc567b3718c559f62e": {
+    "title": "多步机器",
+    "category": "formal",
+    "tags": [
+      "Agda",
+      "函子",
+      "状态机"
+    ],
+    "order": 1,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-31T14:59:27+08:00",
+    "intro": "作者分享了用 Agda 形式化多项式函子的笔记，并探索如何利用 Poly 的结构实现 Moore 机器和透镜。"
+  },
+  "c1f48aa8fbaf400b1c89b696": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-31T14:59:27+08:00"
+  },
+  "1493233f1a318c9f4037e80c": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-31T14:59:27+08:00"
+  },
+  "41623f2ea231444b240295b1": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-31T14:59:27+08:00"
+  },
+  "3f5565af2f0afc731ebe8f3d": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-31T14:59:27+08:00"
+  },
+  "a318232574cdff450f6241c7": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-31T14:59:27+08:00"
+  },
+  "a678322afce4a77c73e4cbd8": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-31T14:59:27+08:00"
+  },
+  "ca309eaf5bf30e9384e8c9d5": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-31T14:59:27+08:00"
+  },
+  "1286fb6372df8d2d0a61e7d8": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-31T14:59:27+08:00"
+  },
+  "57a598dafedce850a5035bfe": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-31T14:59:27+08:00"
+  },
+  "5caebb96f7eb1f69877b93c6": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-31T14:59:27+08:00"
+  },
+  "22deb240acba595a9694ab90": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-31T14:59:27+08:00"
+  },
+  "45196804f947b137674601ee": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-31T14:59:27+08:00"
+  },
+  "0454ada1f75e0e90918bf88a": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-31T14:59:27+08:00"
+  },
+  "f87bfa9815963022f7be5ba0": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-31T14:59:27+08:00"
+  },
+  "c8dd3839a623f144440a0fc6": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-31T14:59:27+08:00"
+  },
+  "dad85e551b97969351037522": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-31T14:59:27+08:00"
+  },
+  "14b6e0c5af3e65e46e88b194": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-31T14:59:27+08:00"
+  },
+  "c7df548aaf920869b181637c": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-31T14:59:27+08:00"
+  },
+  "28164b2aad8fdf2cef762bf8": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-31T14:59:27+08:00"
+  },
+  "0c33e5b94be3f50ed8ad1cd3": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-31T14:59:27+08:00"
+  },
+  "2d9632a92283dfda8d387bd7": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-31T14:59:27+08:00"
+  },
+  "7c204af60e06929132659159": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-31T14:59:27+08:00"
+  },
+  "542cfd84c15b0480e40caddd": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-31T14:59:27+08:00"
+  },
+  "dc6ef7adb4f743a8d4cc30e9": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-31T14:59:27+08:00"
+  },
+  "e89f970c0da4ce932719b250": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-31T14:59:27+08:00"
+  },
+  "16c2c0c177671debd8749de4": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-31T14:59:27+08:00"
+  },
+  "b8fe32c873b24c520148f0cb": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-31T14:59:27+08:00"
+  },
+  "304663f90218babfab8f1165": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-31T14:59:27+08:00"
+  },
+  "2fe1c20379334ee31b618bb2": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-31T14:59:27+08:00"
+  },
+  "f638e61110b91c87d82cbc0d": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2026-12-31T14:59:27+08:00"
   }
 }
