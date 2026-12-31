@@ -4258,5 +4258,377 @@
     "source_hash": "48085ac00d59ea81328ff349",
     "model": "gpt-6-luna",
     "generated_at": "2026-12-30T14:08:08+08:00"
+  },
+  "dc6ef7adb4f743a8d4cc30e9": {
+    "title": "禁用 ZeroVer 并验证 SemVer | Gleam v1.20.0",
+    "terms": [
+      "ZeroVer",
+      "SemVer",
+      "Gleam",
+      "版本号",
+      "验证"
+    ],
+    "source_hash": "2e44d9d7f3a954fab896cd52",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-31T14:07:23+08:00"
+  },
+  "a318232574cdff450f6241c7": {
+    "title": "我刚从 lemmy.1095.me 的垃圾邮件机器人那里偷了 960 美元",
+    "terms": [
+      "lemmy.1095.me",
+      "垃圾邮件机器人",
+      "偷窃",
+      "960 美元"
+    ],
+    "source_hash": "da15d43ed721fb8dcb8a79eb",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-31T14:07:23+08:00"
+  },
+  "ca309eaf5bf30e9384e8c9d5": {
+    "title": "如何在 SteamOS 上安装 Anubis",
+    "terms": [
+      "SteamOS",
+      "Anubis",
+      "安装"
+    ],
+    "source_hash": "f58b0839906dd9fbb6861aee",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-31T14:07:23+08:00"
+  },
+  "16c2c0c177671debd8749de4": {
+    "title": "升级 SSH 密钥",
+    "terms": [
+      "SSH",
+      "密钥",
+      "升级"
+    ],
+    "source_hash": "eca963345fd2aa432883170d",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-31T14:07:23+08:00"
+  },
+  "1286fb6372df8d2d0a61e7d8": {
+    "title": "将 2D SDF 绘制得如同矢量图形",
+    "terms": [
+      "2D",
+      "SDF",
+      "矢量图形",
+      "绘制"
+    ],
+    "source_hash": "47101a4877bb167f647f3338",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-31T14:07:23+08:00"
+  },
+  "304663f90218babfab8f1165": {
+    "title": "我为什么喜欢 Julia",
+    "terms": [
+      "Julia",
+      "喜爱",
+      "编程语言"
+    ],
+    "source_hash": "38b2f001b3be25ebcb56cadb",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-31T14:07:23+08:00"
+  },
+  "b8fe32c873b24c520148f0cb": {
+    "title": "我收到 Don Knuth 奖励支票的故事",
+    "terms": [
+      "Don Knuth",
+      "奖励支票",
+      "故事"
+    ],
+    "source_hash": "7cae76fdbad218479e543205",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-31T14:07:23+08:00"
+  },
+  "c1f48aa8fbaf400b1c89b696": {
+    "title": "使用 Gistish 进行超维计算简介",
+    "terms": [
+      "Gistish",
+      "超维计算",
+      "计算简介"
+    ],
+    "source_hash": "89c71157ec3ddc5125644d96",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-31T14:07:23+08:00"
+  },
+  "f91c29dc567b3718c559f62e": {
+    "title": "多步机器",
+    "terms": [
+      "多步机器",
+      "机器"
+    ],
+    "source_hash": "9e8c1d2904d64f5525dcac2f",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-31T14:07:23+08:00"
+  },
+  "f87bfa9815963022f7be5ba0": {
+    "title": "字体还能做什么？！",
+    "terms": [
+      "字体",
+      "字体技术"
+    ],
+    "source_hash": "936fe9f6db4196bd888f1308",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-31T14:07:23+08:00"
+  },
+  "1493233f1a318c9f4037e80c": {
+    "title": "VLC 的圣诞帽下面藏着什么？",
+    "terms": [
+      "VLC",
+      "圣诞帽"
+    ],
+    "source_hash": "eff05da6e6fd2a9e4278f476",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-31T14:07:23+08:00"
+  },
+  "3f5565af2f0afc731ebe8f3d": {
+    "title": "密码算法迁移",
+    "terms": [
+      "密码算法",
+      "算法迁移",
+      "密码学"
+    ],
+    "source_hash": "918cb2ad2962287fcab1b9f0",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-31T14:07:23+08:00"
+  },
+  "7c204af60e06929132659159": {
+    "title": "伦敦聚会——2027 年 1 月 24 日",
+    "terms": [
+      "伦敦",
+      "聚会",
+      "2027 年 1 月 24 日"
+    ],
+    "source_hash": "6496d3446d5c71d6afbbcdaf",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-31T14:07:23+08:00"
+  },
+  "2d9632a92283dfda8d387bd7": {
+    "title": "排名前 100 的 Clojure 项目中有 32 个存在许可或来源信息缺口",
+    "terms": [
+      "Clojure",
+      "许可",
+      "来源信息",
+      "项目",
+      "32 个"
+    ],
+    "source_hash": "3960421f2b6f1eac40ef25fb",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-31T14:07:23+08:00"
+  },
+  "e89f970c0da4ce932719b250": {
+    "title": "Kol-Ot：一款可离线为希伯来语元音添加语音的 OpenType 字体",
+    "terms": [
+      "Kol-Ot",
+      "OpenType",
+      "字体",
+      "希伯来语",
+      "元音",
+      "离线语音"
+    ],
+    "source_hash": "893568d208661c6f4956e319",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-31T14:07:23+08:00"
+  },
+  "a678322afce4a77c73e4cbd8": {
+    "title": "在 Macintosh Plus 上运行 TinyGo",
+    "terms": [
+      "TinyGo",
+      "Macintosh Plus",
+      "运行"
+    ],
+    "source_hash": "0516eb8acb70f5fa8656b9ed",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-31T14:07:23+08:00"
+  },
+  "c8dd3839a623f144440a0fc6": {
+    "title": "深入剖析 NSO 的 iMessage 零点击漏洞利用（2021）",
+    "terms": [
+      "NSO",
+      "iMessage",
+      "零点击",
+      "漏洞利用",
+      "2021"
+    ],
+    "source_hash": "4eacf5e30b97d85e062cf8f0",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-31T14:07:23+08:00"
+  },
+  "14b6e0c5af3e65e46e88b194": {
+    "title": "Ladybird 现已可用于 Windows",
+    "terms": [
+      "Ladybird",
+      "Windows",
+      "浏览器"
+    ],
+    "source_hash": "4688f474950de73acc94d1d4",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-31T14:07:23+08:00"
+  },
+  "28164b2aad8fdf2cef762bf8": {
+    "title": "LLM 如何工作：直观的可视化指南",
+    "terms": [
+      "LLM",
+      "工作原理",
+      "可视化",
+      "指南"
+    ],
+    "source_hash": "1a7b1d2d60d078518c357626",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-31T14:07:23+08:00"
+  },
+  "45196804f947b137674601ee": {
+    "title": "SpaceX 使用 Anthropic AI 训练 Grok",
+    "terms": [
+      "SpaceX",
+      "Anthropic AI",
+      "Grok",
+      "训练"
+    ],
+    "source_hash": "acfde72c3f679e0cba8a951c",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-31T14:07:23+08:00"
+  },
+  "0c33e5b94be3f50ed8ad1cd3": {
+    "title": "Shrooms.md：给你的智能体准备的娱乐性药物",
+    "terms": [
+      "Shrooms.md",
+      "智能体",
+      "娱乐性药物"
+    ],
+    "source_hash": "ec102af090f110e628f242c4",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-31T14:07:23+08:00"
+  },
+  "dad85e551b97969351037522": {
+    "title": "深入探索 USB-C",
+    "terms": [
+      "USB-C",
+      "深入探索"
+    ],
+    "source_hash": "17e719b67a41cfa84e9ff32e",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-31T14:07:23+08:00"
+  },
+  "5caebb96f7eb1f69877b93c6": {
+    "title": "RSS 是节奏更合理的现代网络",
+    "terms": [
+      "RSS",
+      "现代网络",
+      "阅读节奏"
+    ],
+    "source_hash": "54159824c8d294542a541cc9",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-31T14:07:23+08:00"
+  },
+  "0454ada1f75e0e90918bf88a": {
+    "title": "IBM 终止为其咨询部门的大多数职位提供美国签证担保",
+    "terms": [
+      "IBM",
+      "咨询部门",
+      "美国签证担保",
+      "职位"
+    ],
+    "source_hash": "7168a91636f3dfd2c44498ab",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-31T14:07:23+08:00"
+  },
+  "41623f2ea231444b240295b1": {
+    "title": "Anthropic 用另一种间谍软件替换了 Umber Finch：Glistening Summit",
+    "terms": [
+      "Anthropic",
+      "间谍软件",
+      "Umber Finch",
+      "Glistening Summit"
+    ],
+    "source_hash": "cc71442a96f82b6c38cad67f",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-31T14:07:31+08:00"
+  },
+  "c7df548aaf920869b181637c": {
+    "title": "蔬菜的营养如今只有 60 年前的一半",
+    "terms": [
+      "蔬菜",
+      "营养",
+      "60 年前",
+      "一半"
+    ],
+    "source_hash": "1705011378be5f8e62e7df99",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-31T14:07:31+08:00"
+  },
+  "542cfd84c15b0480e40caddd": {
+    "title": "为终日在线者做指纹识别：谎言、该死的谎言，以及 Term=Xterm-256color [视频]",
+    "terms": [
+      "终日在线",
+      "指纹识别",
+      "谎言",
+      "Term=Xterm-256color",
+      "视频"
+    ],
+    "source_hash": "337982f06c83934ffc16947b",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-31T14:07:31+08:00"
+  },
+  "22deb240acba595a9694ab90": {
+    "title": "终端图形工具包",
+    "terms": [
+      "终端",
+      "图形",
+      "工具包"
+    ],
+    "source_hash": "4d7b9bbd494c9b58e14459d4",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-31T14:07:31+08:00"
+  },
+  "57a598dafedce850a5035bfe": {
+    "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+    "terms": [
+      "BBB(3, 3)",
+      "10",
+      "↑↑↑",
+      "3"
+    ],
+    "source_hash": "7dd22648debafdf09cd2708a",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-31T14:07:31+08:00"
+  },
+  "bccdc19394d8b7dfba3f413e": {
+    "title": "LLM 编写的 Prolog 知识库胜过 RAG：F1 为 0.968，RAG 为 0.861",
+    "terms": [
+      "LLM",
+      "Prolog",
+      "知识库",
+      "RAG",
+      "F1",
+      "0.968",
+      "0.861"
+    ],
+    "source_hash": "3aa7c6e3f1cf4e41c320248b",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-31T14:07:31+08:00"
+  },
+  "f638e61110b91c87d82cbc0d": {
+    "title": "仿射变换与单应性详解",
+    "terms": [
+      "仿射变换",
+      "仿射",
+      "变换",
+      "单应性"
+    ],
+    "source_hash": "5b17ed66a6bc76c2b5ec2ae9",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-31T14:07:31+08:00"
+  },
+  "2fe1c20379334ee31b618bb2": {
+    "title": "与 swyx 一起在科技行业创造自己的好运",
+    "terms": [
+      "swyx",
+      "科技行业",
+      "创造好运"
+    ],
+    "source_hash": "808d644b2b7bcb184379b09b",
+    "model": "gpt-6-luna",
+    "generated_at": "2026-12-31T14:07:31+08:00"
   }
 }
