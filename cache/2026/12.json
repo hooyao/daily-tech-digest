@@ -8147,10 +8147,17 @@
         "url": "https://news.ycombinator.com/item?id=51108351",
         "points": 139,
         "comments": 50
+      },
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/li5lgt/troomi_wireless_military_grade_security",
+        "points": null,
+        "comments": null
       }
     ],
     "aliases": [
-      "0571810d732e66268e37ae0e"
+      "0571810d732e66268e37ae0e",
+      "9148417eb136dbf3ec343799"
     ]
   },
   {
@@ -8229,6 +8236,728 @@
     "discussions": [],
     "aliases": [
       "945bc6fc0e548146ebf8f4d6"
+    ]
+  },
+  {
+    "id": "dc6ef7adb4f743a8d4cc30e9",
+    "date": "2026-12-31",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
+    "published_at": "2026-12-30T13:00:26.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://gleam.run/news/banning-zerover-and-verifying-semver/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "3cf8caf08acb7ac69e8ead42"
+    ]
+  },
+  {
+    "id": "a318232574cdff450f6241c7",
+    "date": "2026-12-31",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "I just stole $960 from the lemmy.1095.me spambots",
+    "published_at": "2026-12-31T00:07:36.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/qx84tq/i_just_stole_960_from_lemmy_1095_me",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "059aa72d7fff380e58b5f5a3"
+    ]
+  },
+  {
+    "id": "ca309eaf5bf30e9384e8c9d5",
+    "date": "2026-12-31",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "How to install Anubis on SteamOS",
+    "published_at": "2026-12-30T23:09:34.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/oycu6b/how_install_anubis_on_steamos",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "2b4114c7344806651bcb095e"
+    ]
+  },
+  {
+    "id": "16c2c0c177671debd8749de4",
+    "date": "2026-12-31",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Upgrading SSH keys",
+    "published_at": "2026-12-30T12:03:40.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://hugovk.dev/blog/2026/upgrading-ssh-keys/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/cyikc0/upgrading_ssh_keys",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "1bd9ede53eeaea842f1522b5"
+    ]
+  },
+  {
+    "id": "1286fb6372df8d2d0a61e7d8",
+    "date": "2026-12-31",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Drawing 2D SDFs as if they were vector shapes",
+    "published_at": "2026-12-30T22:52:05.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/erkoqx/drawing_2d_sdfs_as_if_they_were_vector",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "bfa014c9f03cd3127401fc8d"
+    ]
+  },
+  {
+    "id": "304663f90218babfab8f1165",
+    "date": "2026-12-31",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Why I love Julia",
+    "published_at": "2026-12-30T08:26:57.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://blog.ofdisorder.de/blogs/006.html",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/hmqabp/why_i_love_julia",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "10c865218bf2e5cf0a1b1dcc"
+    ]
+  },
+  {
+    "id": "b8fe32c873b24c520148f0cb",
+    "date": "2026-12-31",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "The story of my reward check from Don Knuth",
+    "published_at": "2026-12-30T10:58:40.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://mathstodon.xyz/@byorgey/117673139818437657",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/t48tin/story_my_reward_check_from_don_knuth",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "834ca765eb9b8651c82235a0"
+    ]
+  },
+  {
+    "id": "c1f48aa8fbaf400b1c89b696",
+    "date": "2026-12-31",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Introduction to Hyperdimensional Computing with Gistish",
+    "published_at": "2026-12-31T02:27:41.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://alexalejandre.com/programming/lisp/gistish-intro/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/lilq3f/introduction_hyperdimensional",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "75b8a186b1347da8fae0c95a"
+    ]
+  },
+  {
+    "id": "f91c29dc567b3718c559f62e",
+    "date": "2026-12-31",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Multistep Machines",
+    "published_at": "2026-12-31T03:00:43.000Z",
+    "excerpt": "I've been working through formalizing the category of Polynomial Functors in Agda. This is a notebook that came out of the work on using the structure on Poly to run Moore machines (and lenses in general). Comments",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://blog.cofree.coffee/2026-12-30-multistep-machines/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/aa6hsx/multistep_machines",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "203c8ec0735f82068529e365"
+    ]
+  },
+  {
+    "id": "f87bfa9815963022f7be5ba0",
+    "date": "2026-12-31",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Fonts can do WHAT?",
+    "published_at": "2026-12-30T17:38:27.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://techiavellian.com/fonts-can-do-what/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/fzmi8w/fonts_can_do_what",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "871888a39d79d2b8903d9335"
+    ]
+  },
+  {
+    "id": "1493233f1a318c9f4037e80c",
+    "date": "2026-12-31",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "What's under VLC's Santa Hat?",
+    "published_at": "2026-12-31T01:31:20.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://priyavr.at/blog/vlc-santa-hat/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/i7fvar/what_s_under_vlc_s_santa_hat",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "c9057c103315cebd1538678b"
+    ]
+  },
+  {
+    "id": "3f5565af2f0afc731ebe8f3d",
+    "date": "2026-12-31",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Cryptographic Algorithm Transitions",
+    "published_at": "2026-12-31T00:47:14.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://csrc.nist.gov/projects/crypto-transitions",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/pos6bh/cryptographic_algorithm_transitions",
+        "points": null,
+        "comments": null
+      },
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51125724",
+        "points": 436,
+        "comments": 271
+      }
+    ],
+    "aliases": [
+      "f827a5615155e23eec1980b5",
+      "0c3bb6171258948df782737e"
+    ]
+  },
+  {
+    "id": "7c204af60e06929132659159",
+    "date": "2026-12-31",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "London meetup - 24th Jan 2027",
+    "published_at": "2026-12-30T14:19:12.000Z",
+    "excerpt": "Pub Address: The Counting House, 50 Cornhill, London, EC3V 3PD Date: Sunday 24th January 2027. Time: 2pm. Please do send me a direct message if you want to be added to the London Lobsters Signal group.",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://lobste.rs/s/nsavgg/london_meetup_24th_jan_2027",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/nsavgg/london_meetup_24th_jan_2027",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "72129c373e04de6e32aba2b7"
+    ]
+  },
+  {
+    "id": "2d9632a92283dfda8d387bd7",
+    "date": "2026-12-31",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "32 of the top 100 Clojure projects have licensing or provenance gaps",
+    "published_at": "2026-12-30T15:06:20.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://tomekw.com/clojure-licensing-gaps/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/7lniyd/32_top_100_clojure_projects_have",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "073bd76d11964c44a9573eca"
+    ]
+  },
+  {
+    "id": "e89f970c0da4ce932719b250",
+    "date": "2026-12-31",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Kol-Ot: an OpenType font that adds spoken Hebrew vowels offline",
+    "published_at": "2026-12-30T12:10:24.000Z",
+    "excerpt": "I built this after watching my kid struggle with the jump from pointed books to regular unpointed Hebrew. Seeing Say Sans (for English) made me wonder how far OpenType shaping tables could be pushed for an abjad. The main constraint is that Hebrew stacks clitic prefixes (ו/ש/ה/ב/כ/ל/מ and combinations), so a flat dicti",
+    "quality": "excerpt",
+    "truncated": true,
+    "url": "https://kol-ot.org/en/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/qhmynj/kol_ot_opentype_font_adds_spoken_hebrew",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "599b0c679066a005f41fb318"
+    ]
+  },
+  {
+    "id": "a678322afce4a77c73e4cbd8",
+    "date": "2026-12-31",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "TinyGo on a Macintosh Plus",
+    "published_at": "2026-12-30T23:12:33.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://dave.cheney.net/tinygo-m68k/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/kwb0tg/tinygo_on_macintosh_plus",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "6c78cb19986b51228a68156b"
+    ]
+  },
+  {
+    "id": "c8dd3839a623f144440a0fc6",
+    "date": "2026-12-31",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "A deep dive into an NSO zero-click iMessage exploit (2021)",
+    "published_at": "2026-12-30T17:33:10.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/malllr/deep_dive_into_nso_zero_click_imessage",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "c49ee618e06ff78e9306922a"
+    ]
+  },
+  {
+    "id": "14b6e0c5af3e65e46e88b194",
+    "date": "2026-12-31",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Ladybird is now available for Windows",
+    "published_at": "2026-12-30T16:50:14.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://ladybird.org/posts/windows-alpha/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51120999",
+        "points": 1019,
+        "comments": 479
+      }
+    ],
+    "aliases": [
+      "42c629e464d581bb42984cde"
+    ]
+  },
+  {
+    "id": "28164b2aad8fdf2cef762bf8",
+    "date": "2026-12-31",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "How LLMs work, an intuitive and visual guide",
+    "published_at": "2026-12-30T16:38:29.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.jonathanlhuang.com/llms/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51120884",
+        "points": 867,
+        "comments": 185
+      }
+    ],
+    "aliases": [
+      "655dbc982d27aa220d1e5e11"
+    ]
+  },
+  {
+    "id": "45196804f947b137674601ee",
+    "date": "2026-12-31",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "SpaceX used Anthropic AI to train Grok",
+    "published_at": "2026-12-30T18:09:34.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51121955",
+        "points": 489,
+        "comments": 402
+      }
+    ],
+    "aliases": [
+      "c35de82650298cf6fc91ad2b"
+    ]
+  },
+  {
+    "id": "0c33e5b94be3f50ed8ad1cd3",
+    "date": "2026-12-31",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Shrooms.md – recreational drugs for your agent",
+    "published_at": "2026-12-30T16:34:35.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://github.com/xraymemory/shrooms.md",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51120843",
+        "points": 466,
+        "comments": 145
+      }
+    ],
+    "aliases": [
+      "cfe1c84b781c1463e88485c2"
+    ]
+  },
+  {
+    "id": "dad85e551b97969351037522",
+    "date": "2026-12-31",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Down the USB-C rabbit hole",
+    "published_at": "2026-12-30T17:21:28.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://chuck.is/usb-c/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51121362",
+        "points": 366,
+        "comments": 224
+      }
+    ],
+    "aliases": [
+      "fc014d199bd3c320ad61e8c0"
+    ]
+  },
+  {
+    "id": "5caebb96f7eb1f69877b93c6",
+    "date": "2026-12-31",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "RSS is the modern web at a more sensible pace",
+    "published_at": "2026-12-30T20:12:23.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51123718",
+        "points": 363,
+        "comments": 139
+      }
+    ],
+    "aliases": [
+      "d6cb977af42800fa5037ef36"
+    ]
+  },
+  {
+    "id": "0454ada1f75e0e90918bf88a",
+    "date": "2026-12-31",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+    "published_at": "2026-12-30T17:52:33.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51121758",
+        "points": 287,
+        "comments": 238
+      }
+    ],
+    "aliases": [
+      "6ed2415b4b076aa190b3866b"
+    ]
+  },
+  {
+    "id": "41623f2ea231444b240295b1",
+    "date": "2026-12-31",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+    "published_at": "2026-12-31T01:14:32.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51127182",
+        "points": 264,
+        "comments": 66
+      }
+    ],
+    "aliases": [
+      "374b418dfe14b487c55695db"
+    ]
+  },
+  {
+    "id": "c7df548aaf920869b181637c",
+    "date": "2026-12-31",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Vegetables are now half as nutritious than 60 years ago",
+    "published_at": "2026-12-30T16:38:42.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51120890",
+        "points": 262,
+        "comments": 119
+      }
+    ],
+    "aliases": [
+      "a9475afaf99f05c035f3e727"
+    ]
+  },
+  {
+    "id": "542cfd84c15b0480e40caddd",
+    "date": "2026-12-31",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+    "published_at": "2026-12-30T13:37:33.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51118740",
+        "points": 187,
+        "comments": 53
+      }
+    ],
+    "aliases": [
+      "285700b68086fb66408a9b2b"
+    ]
+  },
+  {
+    "id": "22deb240acba595a9694ab90",
+    "date": "2026-12-31",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Terminal Graphics Kit",
+    "published_at": "2026-12-30T19:51:05.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.tgk.dev/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51123381",
+        "points": 139,
+        "comments": 73
+      }
+    ],
+    "aliases": [
+      "b6e9b7b35b3a906595f2a3d5"
+    ]
+  },
+  {
+    "id": "57a598dafedce850a5035bfe",
+    "date": "2026-12-31",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+    "published_at": "2026-12-30T22:09:49.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51125212",
+        "points": 135,
+        "comments": 43
+      }
+    ],
+    "aliases": [
+      "e026e9769332013f066f529a"
+    ]
+  },
+  {
+    "id": "bccdc19394d8b7dfba3f413e",
+    "date": "2026-12-31",
+    "feed_id": "tds",
+    "source": "Towards Data Science",
+    "title": "LLM-Written Prolog Knowledge Bases Beat RAG, 0.968 F1 to 0.861",
+    "published_at": "2026-12-30T14:00:00.000Z",
+    "excerpt": "Claude encodes text as Prolog facts and SWI-Prolog answers each question with a checkable proof; across 84 formalisms, query grounding mattered most. The post LLM-Written Prolog Knowledge Bases Beat RAG, 0.968 F1 to 0.861 appeared first on Towards Data Science.",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://towardsdatascience.com/llm-written-prolog-knowledge-bases-beat-rag-0968-f1-to-0861/",
+    "discussions": [],
+    "aliases": [
+      "c2ea91b06fc8b5d7cd1431f2"
+    ]
+  },
+  {
+    "id": "f638e61110b91c87d82cbc0d",
+    "date": "2026-12-31",
+    "feed_id": "tds",
+    "source": "Towards Data Science",
+    "title": "Affine Transformations and Homography, Explained",
+    "published_at": "2026-12-30T11:45:00.000Z",
+    "excerpt": "A visual derivation, from simple 2x2 transformations to the eigenvector that gives you the homography matrix The post Affine Transformations and Homography, Explained appeared first on Towards Data Science.",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://towardsdatascience.com/affine-transformations-and-homography-explained/",
+    "discussions": [],
+    "aliases": [
+      "f2cf0ad8921f7335c7ab5e32"
+    ]
+  },
+  {
+    "id": "2fe1c20379334ee31b618bb2",
+    "date": "2026-12-31",
+    "feed_id": "pragmatic-engineer",
+    "source": "The Pragmatic Engineer",
+    "title": "Creating your own luck in the tech industry with swyx",
+    "published_at": "2026-12-30T16:11:37.000Z",
+    "excerpt": "Shawn “swyx” Wang shares how learning in public helped him break into software engineering at 30, why he bet early on AI engineering, and what he learned from passing up opportunities at Anthropic and Vercel.",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+    "discussions": [],
+    "aliases": [
+      "a5494cb20cdc38b9c795ca75"
     ]
   }
 ]
