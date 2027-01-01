@@ -1,0 +1,363 @@
+{
+  "1c49c8b3fb0eefbb1d7be019": {
+    "title": "2026 年 LLM 现状：发生了什么变化、哪些方法奏效，以及接下来会怎样",
+    "terms": [
+      "LLM",
+      "大语言模型",
+      "2026 年",
+      "现状",
+      "变化",
+      "奏效",
+      "未来"
+    ],
+    "source_hash": "908a459b2899a0f1efbea4f0",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-01T14:41:34+08:00"
+  },
+  "c63b89b5cd01be8943da0019": {
+    "title": "Grok 5 和 River-1-Base",
+    "terms": [
+      "Grok 5",
+      "River-1-Base"
+    ],
+    "source_hash": "05d79649c4a810b59792b40b",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-01T14:41:34+08:00"
+  },
+  "88a997527d2582c1bddd0038": {
+    "title": "我发送 HTML 邮件，你可能也应该这么做",
+    "terms": [
+      "HTML",
+      "邮件",
+      "HTML 邮件"
+    ],
+    "source_hash": "31236bd15b2dc74f0272fc0d",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-01T14:41:34+08:00"
+  },
+  "116789b699675bad2a3bbf52": {
+    "title": "我想要的 Mac 是 Linux",
+    "terms": [
+      "Mac",
+      "Linux",
+      "操作系统"
+    ],
+    "source_hash": "3dd37f414d8de811c5364851",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-01T14:41:34+08:00"
+  },
+  "26fa0aa0cf7469469a0810d7": {
+    "title": "系统管理员：直接用 RSA-4096，别再操心",
+    "terms": [
+      "系统管理员",
+      "RSA-4096",
+      "加密",
+      "密钥"
+    ],
+    "source_hash": "98eecdeeb5ddcccbaf18ada6",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-01T14:41:34+08:00"
+  },
+  "bbaaabbdf4ce56b106a781fa": {
+    "title": "NetBSD 已在 Wii U 上实现硬件 3D 加速",
+    "terms": [
+      "NetBSD",
+      "Wii U",
+      "硬件加速",
+      "3D 加速"
+    ],
+    "source_hash": "2fec253aff5ff6df499b850d",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-01T14:41:34+08:00"
+  },
+  "10c1d8010a8387cffc02160d": {
+    "title": "构建一个小型证明检查器",
+    "terms": [
+      "证明检查器",
+      "形式化验证",
+      "构建"
+    ],
+    "source_hash": "250d78c950471ff565866a26",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-01T14:41:34+08:00"
+  },
+  "c9d5eb6d50602f55f466f923": {
+    "title": "请不要将 LLM 生成的代码安装到 GNU 软件包中",
+    "terms": [
+      "LLM",
+      "大语言模型",
+      "代码生成",
+      "GNU",
+      "软件包"
+    ],
+    "source_hash": "877b78a83fc5dde630bb1d0b",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-01T14:41:34+08:00"
+  },
+  "08818c508a99bff2d7e80637": {
+    "title": "也许我们都有一点责任？",
+    "terms": [
+      "责任",
+      "可能性"
+    ],
+    "source_hash": "8326d649247cd457a374fb63",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-01T14:41:34+08:00"
+  },
+  "3c5aff063f6f568f344f7e7e": {
+    "title": "合同就是 DRM；或者，那次我担任专家证人的经历",
+    "terms": [
+      "合同",
+      "DRM",
+      "专家证人"
+    ],
+    "source_hash": "e8571ebf5fc23aaa2adc96de",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-01T14:41:34+08:00"
+  },
+  "d59d8da9730c08063c2dde91": {
+    "title": "即使关闭训练和分析功能，ChatGPT Desktop 仍会上传本地代码",
+    "terms": [
+      "ChatGPT Desktop",
+      "本地代码",
+      "上传",
+      "训练",
+      "分析功能"
+    ],
+    "source_hash": "8b324f082f34248c5a8331db",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-01T14:41:34+08:00"
+  },
+  "8f903fb848d15d9141a8e060": {
+    "title": "Lobsters 对 Doug Moen 的访谈",
+    "terms": [
+      "Lobsters",
+      "Doug Moen",
+      "访谈"
+    ],
+    "source_hash": "d397b9d5d3eb52e7a6e77654",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-01T14:41:34+08:00"
+  },
+  "e693b410c8b8f6c8dadc4c7c": {
+    "title": "Cookie 刷新：RFC 10025",
+    "terms": [
+      "Cookie",
+      "刷新",
+      "RFC 10025"
+    ],
+    "source_hash": "4c0c03d23cb1a4366565f7c0",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-01T14:41:34+08:00"
+  },
+  "4a918e375999d5884d2a7d75": {
+    "title": "永续计算入门（2025）",
+    "terms": [
+      "永续计算",
+      "计算",
+      "入门",
+      "2025 年"
+    ],
+    "source_hash": "59372d8b7926473559b202b5",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-01T14:41:34+08:00"
+  },
+  "322fecac2ca6bcfb59807f11": {
+    "title": "Ruby 4.1 的变化",
+    "terms": [
+      "Ruby",
+      "Ruby 4.1",
+      "变化"
+    ],
+    "source_hash": "1dae83d0b8cdc099918f76e3",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-01T14:41:34+08:00"
+  },
+  "bd45e85b4afc8aa16f8ecac8": {
+    "title": "2026 年为 Firefox 做贡献",
+    "terms": [
+      "Firefox",
+      "开源贡献",
+      "2026 年"
+    ],
+    "source_hash": "17f3fc08240cf41d38b3c683",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-01T14:41:34+08:00"
+  },
+  "d0c783041c102a5e6e1b0855": {
+    "title": "FOSSY 2026：版权其实很糟，而且或许并非所有 LLM 都是 Matthew Garrett 创作的",
+    "terms": [
+      "FOSSY 2026",
+      "版权",
+      "LLM",
+      "大语言模型",
+      "Matthew Garrett"
+    ],
+    "source_hash": "f9f663bb3db0bef79643cbe2",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-01T14:41:34+08:00"
+  },
+  "2943f354250201cfda6980c5": {
+    "title": "Anchorsort：简单、稳定的原地 O(n log n) 排序",
+    "terms": [
+      "Anchorsort",
+      "稳定排序",
+      "原地排序",
+      "O(n log n)",
+      "排序算法"
+    ],
+    "source_hash": "9805be1196a9190ad3d67f95",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-01T14:41:34+08:00"
+  },
+  "e5d1edd10ffbbc9fb9787571": {
+    "title": "关于记号法的两则札记（1992）",
+    "terms": [
+      "记号法",
+      "数学记号",
+      "札记",
+      "1992 年"
+    ],
+    "source_hash": "1d13983912d1428c44e9f464",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-01T14:41:34+08:00"
+  },
+  "57dd37371c9fb579e45053a9": {
+    "title": "元讨论：Lobsters 应该允许在评论中使用 LaTeX 吗？",
+    "terms": [
+      "Lobsters",
+      "LaTeX",
+      "评论",
+      "数学排版"
+    ],
+    "source_hash": "3532f461541408216b36cc6b",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-01T14:41:34+08:00"
+  },
+  "b0bb0fa2731918e9ddf3a90f": {
+    "title": "在哪里能找到我",
+    "terms": [
+      "寻找",
+      "联系"
+    ],
+    "source_hash": "55b8344b7f3e28b03de3bff2",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-01T14:41:34+08:00"
+  },
+  "a9bb8718d103af4c394370db": {
+    "title": "Grok 5",
+    "terms": [
+      "Grok 5"
+    ],
+    "source_hash": "118bd6ee49f189a9327dcff5",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-01T14:41:34+08:00"
+  },
+  "d6da1f75ced862066da87851": {
+    "title": "Claude Sift Beacon Evidence",
+    "terms": [
+      "Claude",
+      "Sift",
+      "Beacon",
+      "Evidence"
+    ],
+    "source_hash": "ded6ce1cc95ec41f1e83fa27",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-01T14:41:34+08:00"
+  },
+  "37ed4be5160f9311afcd25ff": {
+    "title": "River-1-Base：2.66T 参数的开放权重模型",
+    "terms": [
+      "River-1-Base",
+      "2.66T 参数",
+      "开放权重模型",
+      "大语言模型"
+    ],
+    "source_hash": "db5e5d2d3dcc6260073c6098",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-01T14:41:34+08:00"
+  },
+  "352237b72561a0d128a7e529": {
+    "title": "HN 分享：Opus 5.5 正在积极检查许可证",
+    "terms": [
+      "HN",
+      "Opus 5.5",
+      "许可证",
+      "检查许可证"
+    ],
+    "source_hash": "965e556d3b663fe9a8ce993d",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-01T14:41:40+08:00"
+  },
+  "74cefcf0f3da4971ff28cdbc": {
+    "title": "人们整天都在做什么？",
+    "terms": [
+      "人们",
+      "整天",
+      "做什么"
+    ],
+    "source_hash": "c6e473208b70f21aa1782919",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-01T14:41:40+08:00"
+  },
+  "47bc13f02e6a31c32f7d016f": {
+    "title": "HN 提问：Claude 的好用替代品？",
+    "terms": [
+      "HN",
+      "Claude",
+      "替代品"
+    ],
+    "source_hash": "d389f4b9ab5b4986180bb2db",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-01T14:41:40+08:00"
+  },
+  "6503424f519c35ec7463388a": {
+    "title": "无心之失还是欺诈？AI 对科学论文的审计引发诸多问题",
+    "terms": [
+      "无心之失",
+      "欺诈",
+      "AI",
+      "科学论文",
+      "审计"
+    ],
+    "source_hash": "7a4e3e352591595a7161740e",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-01T14:41:40+08:00"
+  },
+  "bdaf61b066033ab03288b911": {
+    "title": "Home Assistant：不止是电灯开关",
+    "terms": [
+      "Home Assistant",
+      "智能家居",
+      "电灯开关"
+    ],
+    "source_hash": "ffd59c184714c4aac00b4a7f",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-01T14:41:40+08:00"
+  },
+  "4dea9335562c59e79ab137ea": {
+    "title": "历史中的开放问题",
+    "terms": [
+      "历史",
+      "开放问题"
+    ],
+    "source_hash": "f7b62cccc11d813e8655cbcd",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-01T14:41:40+08:00"
+  },
+  "1f2809ceaa15451d8bc31f61": {
+    "title": "用一台笔记本电脑和价值 30 美元的 GPU 从头训练 291M 参数的科学 LLM",
+    "terms": [
+      "291M",
+      "科学 LLM",
+      "LLM",
+      "从头训练",
+      "笔记本电脑",
+      "GPU",
+      "30 美元"
+    ],
+    "source_hash": "669fc07822bcebec5f764734",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-01T14:41:40+08:00"
+  }
+}
