@@ -1,0 +1,209 @@
+{
+  "1f2809ceaa15451d8bc31f61": {
+    "title": "用笔记本和 30 美元 GPU 从头训练 2.91 亿参数科学语言模型",
+    "category": "ai",
+    "tags": [
+      "预训练",
+      "SFT",
+      "强化学习"
+    ],
+    "order": 0,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2027-01-01T15:23:56+08:00",
+    "intro": "作者称预训练达到 0.864 bits per byte 的目标，SFT 和 RL 改善了格式，但没有带来新知识。"
+  },
+  "c63b89b5cd01be8943da0019": {
+    "title": "Grok 5 与 River-1-Base",
+    "category": "ai",
+    "tags": [
+      "大语言模型",
+      "模型评测"
+    ],
+    "order": 1,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2027-01-01T15:23:56+08:00",
+    "intro": "摘要提到两家实验室在年末发布新模型，并称 Grok 5 的内部基准排名靠前；具体结果未见。"
+  },
+  "10c1d8010a8387cffc02160d": {
+    "title": "构建一个微型证明检查器",
+    "category": "formal",
+    "tags": [
+      "证明检查器",
+      "形式化方法"
+    ],
+    "order": 2,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2027-01-01T15:23:56+08:00"
+  },
+  "1c49c8b3fb0eefbb1d7be019": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2027-01-01T15:23:56+08:00"
+  },
+  "e693b410c8b8f6c8dadc4c7c": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2027-01-01T15:23:56+08:00"
+  },
+  "57dd37371c9fb579e45053a9": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2027-01-01T15:23:56+08:00"
+  },
+  "74cefcf0f3da4971ff28cdbc": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2027-01-01T15:23:56+08:00"
+  },
+  "116789b699675bad2a3bbf52": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2027-01-01T15:23:56+08:00"
+  },
+  "352237b72561a0d128a7e529": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2027-01-01T15:23:56+08:00"
+  },
+  "4dea9335562c59e79ab137ea": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2027-01-01T15:23:56+08:00"
+  },
+  "6503424f519c35ec7463388a": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2027-01-01T15:23:56+08:00"
+  },
+  "47bc13f02e6a31c32f7d016f": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2027-01-01T15:23:56+08:00"
+  },
+  "bd45e85b4afc8aa16f8ecac8": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2027-01-01T15:23:56+08:00"
+  },
+  "a9bb8718d103af4c394370db": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2027-01-01T15:23:56+08:00"
+  },
+  "3c5aff063f6f568f344f7e7e": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2027-01-01T15:23:56+08:00"
+  },
+  "2943f354250201cfda6980c5": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2027-01-01T15:23:56+08:00"
+  },
+  "37ed4be5160f9311afcd25ff": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2027-01-01T15:23:56+08:00"
+  },
+  "322fecac2ca6bcfb59807f11": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2027-01-01T15:23:56+08:00"
+  },
+  "d0c783041c102a5e6e1b0855": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2027-01-01T15:23:56+08:00"
+  },
+  "d59d8da9730c08063c2dde91": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2027-01-01T15:23:56+08:00"
+  },
+  "bbaaabbdf4ce56b106a781fa": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2027-01-01T15:23:56+08:00"
+  },
+  "d6da1f75ced862066da87851": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2027-01-01T15:23:56+08:00"
+  },
+  "26fa0aa0cf7469469a0810d7": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2027-01-01T15:23:56+08:00"
+  },
+  "bdaf61b066033ab03288b911": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2027-01-01T15:23:56+08:00"
+  },
+  "08818c508a99bff2d7e80637": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2027-01-01T15:23:56+08:00"
+  },
+  "88a997527d2582c1bddd0038": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2027-01-01T15:23:56+08:00"
+  },
+  "b0bb0fa2731918e9ddf3a90f": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2027-01-01T15:23:56+08:00"
+  },
+  "e5d1edd10ffbbc9fb9787571": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2027-01-01T15:23:56+08:00"
+  },
+  "8f903fb848d15d9141a8e060": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2027-01-01T15:23:56+08:00"
+  },
+  "c9d5eb6d50602f55f466f923": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2027-01-01T15:23:56+08:00"
+  },
+  "4a918e375999d5884d2a7d75": {
+    "skip": true,
+    "model": "gpt-6-luna",
+    "prompt_version": 4,
+    "generated_at": "2027-01-01T15:23:56+08:00"
+  }
+}
