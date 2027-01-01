@@ -1,0 +1,694 @@
+[
+  {
+    "id": "1c49c8b3fb0eefbb1d7be019",
+    "date": "2027-01-01",
+    "feed_id": "ahead-of-ai",
+    "source": "Ahead of AI",
+    "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+    "published_at": "2026-12-31T12:06:14.000Z",
+    "excerpt": "A (Mostly) Technical Recap of 2026’s AI Highlights and My Predictions for 2027",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+    "discussions": [],
+    "aliases": [
+      "fea520e070a181564b8895d3"
+    ]
+  },
+  {
+    "id": "c63b89b5cd01be8943da0019",
+    "date": "2027-01-01",
+    "feed_id": "simon-willison",
+    "source": "Simon Willison's Weblog",
+    "title": "Grok 5 and River-1-Base",
+    "published_at": "2026-12-31T23:33:36.000Z",
+    "excerpt": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th) just announced Grok 5. Their internal benchmarks rank it highly: On r",
+    "quality": "excerpt",
+    "truncated": true,
+    "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+    "discussions": [],
+    "aliases": [
+      "dff34dec9131da31b0332c1d"
+    ]
+  },
+  {
+    "id": "88a997527d2582c1bddd0038",
+    "date": "2027-01-01",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "I send HTML email, and you probably should, too",
+    "published_at": "2026-12-31T13:38:29.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://roblillack.net/write-html-email",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/xgv2np/i_send_html_email_you_probably_should_too",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "d26817fc507bebffd0a35a7b"
+    ]
+  },
+  {
+    "id": "116789b699675bad2a3bbf52",
+    "date": "2027-01-01",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "The Mac I Want is Linux",
+    "published_at": "2026-12-31T22:35:04.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/ejjfrn/mac_i_want_is_linux",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "1c862494052c7b79f6af0033"
+    ]
+  },
+  {
+    "id": "26fa0aa0cf7469469a0810d7",
+    "date": "2027-01-01",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Sysadmins: Just use RSA-4096 and stop caring",
+    "published_at": "2026-12-31T16:04:45.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://just-use-rsa-4096-and-stop-caring.com/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/qudndk/sysadmins_just_use_rsa_4096_stop_caring",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "a860522c90d562dbcecafb96"
+    ]
+  },
+  {
+    "id": "bbaaabbdf4ce56b106a781fa",
+    "date": "2027-01-01",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "NetBSD with hardware 3d acceleration is working on the Wii U",
+    "published_at": "2026-12-31T16:48:41.000Z",
+    "excerpt": "Jared McNeill has been hacking on the NetBSD port of the Wii U hardware and has been making tons of progress. Here he demo's hardware 3d acceleration and the ability to play ioquake3. Comments",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://mstdn.ca/@jmcneill/117878391142282560",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/3lymhc/netbsd_with_hardware_3d_acceleration_is",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "aa87fc01e44707ad66dcbe87"
+    ]
+  },
+  {
+    "id": "10c1d8010a8387cffc02160d",
+    "date": "2027-01-01",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Building a tiny proof checker",
+    "published_at": "2026-12-31T17:51:55.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://bernsteinbear.com/blog/tiny-proof/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/yapdmp/building_tiny_proof_checker",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "4837474e87ed7d7a6c4f3a78"
+    ]
+  },
+  {
+    "id": "c9d5eb6d50602f55f466f923",
+    "date": "2027-01-01",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Please Do Not Install Code Generated By LLMs Into GNU Packages",
+    "published_at": "2026-12-31T07:19:44.000Z",
+    "excerpt": "I asked rms what the current stand of GNU project on LLM generated code is, he said he posted a message on gnu-prog mailing list last week and also into gnu.org. I didn't find anything on gnu.org other than the above link (which has a May '26 date). This is mostly a legal-only perspective on LLMs from GNU project. Comm",
+    "quality": "excerpt",
+    "truncated": true,
+    "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/0fidy2/please_do_not_install_code_generated_by",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "a0febbaee88d1bf7099828c4"
+    ]
+  },
+  {
+    "id": "08818c508a99bff2d7e80637",
+    "date": "2027-01-01",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Maybe We're All A Bit Liable?",
+    "published_at": "2026-12-31T14:24:59.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://leejo.github.io/2026/12/31/liability/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/0sdx8h/maybe_we_re_all_bit_liable",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "099c8d93bf38059415ad44cb"
+    ]
+  },
+  {
+    "id": "3c5aff063f6f568f344f7e7e",
+    "date": "2027-01-01",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "The Contract Is the DRM, or, That One Time I Was an Expert Witness",
+    "published_at": "2026-12-31T20:13:39.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://zyghost.com/articles/expert-witness.html",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/z0phqc/contract_is_drm_one_time_i_was_expert",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "7025466bccf02697d39955d0"
+    ]
+  },
+  {
+    "id": "d59d8da9730c08063c2dde91",
+    "date": "2027-01-01",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "published_at": "2026-12-31T16:52:31.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/wmwpyr/chatgpt_desktop_uploads_local_code_with",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "9a4e7297fe3fef00640d6592"
+    ]
+  },
+  {
+    "id": "8f903fb848d15d9141a8e060",
+    "date": "2027-01-01",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Lobsters Interview with Doug Moen",
+    "published_at": "2026-12-31T10:02:48.000Z",
+    "excerpt": "@doug-moen created Curv to make and 3D print mathematical art. As a teenager, Doug learnt APL which influenced Curv along with Haskell and Scheme. In multiple 3-4 hour calls, we discussed: how computers could serve their users, like Alan Kay's STEPS sought document-oriented systems, where you can see and edit the sourc",
+    "quality": "excerpt",
+    "truncated": true,
+    "url": "https://alexalejandre.com/interviews/doug-moen/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/szojpw/lobsters_interview_with_doug_moen",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "ccdd5b1b22c04d9dc4851680"
+    ]
+  },
+  {
+    "id": "e693b410c8b8f6c8dadc4c7c",
+    "date": "2027-01-01",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Cookies refreshed: RFC 10025",
+    "published_at": "2027-01-01T00:34:36.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/yvvcny/cookies_refreshed_rfc_10025",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "b5f9d5b8f65023de9224f8b2"
+    ]
+  },
+  {
+    "id": "4a918e375999d5884d2a7d75",
+    "date": "2027-01-01",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "permacomputing 101 (2025)",
+    "published_at": "2026-12-31T07:19:40.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://100r.co/site/permacomputing_101.html",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/ousfca/permacomputing_101_2025",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "30521758dba84fc6ab41a72b"
+    ]
+  },
+  {
+    "id": "322fecac2ca6bcfb59807f11",
+    "date": "2027-01-01",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Ruby 4.1 changes",
+    "published_at": "2026-12-31T18:26:15.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://rubyreferences.github.io/rubychanges/4.1.html",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/leains/ruby_4_1_changes",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "ac82bad9ea78a1071848cb50"
+    ]
+  },
+  {
+    "id": "bd45e85b4afc8aa16f8ecac8",
+    "date": "2027-01-01",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Contributing to Firefox in 2026",
+    "published_at": "2026-12-31T21:55:45.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://sajidanwar.com/blog/2026/contributing-to-firefox/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/eh6zyr/contributing_firefox_2026",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "c279931a81982f8fee2296ec"
+    ]
+  },
+  {
+    "id": "d0c783041c102a5e6e1b0855",
+    "date": "2027-01-01",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett",
+    "published_at": "2026-12-31T16:59:06.000Z",
+    "excerpt": "A review of Free Software philosophy, Copyright, Copyleft, local models and whether such local LLMs are a way to give the same freedoms for people to make computer more accessible to people rather than think about source code. Comments",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://www.youtube.com/watch?v=ec9bL6xDotI",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/dfykch/fossy_2026_copyright_is_bad_actually",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "5435c5a36e66709ee9288bf0"
+    ]
+  },
+  {
+    "id": "2943f354250201cfda6980c5",
+    "date": "2027-01-01",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+    "published_at": "2026-12-31T19:55:40.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://orlp.net/blog/anchorsort/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/wxgxpq/anchorsort_simple_stable_place_o_n_log_n",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "da2fcb6aea1d196333833035"
+    ]
+  },
+  {
+    "id": "e5d1edd10ffbbc9fb9787571",
+    "date": "2027-01-01",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Two notes on notation (1992)",
+    "published_at": "2026-12-31T12:10:32.000Z",
+    "excerpt": "The reading list of papers of DEK on arXiv is a treasure. Comments",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://arxiv.org/abs/math/9205211",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/bd3lrb/two_notes_on_notation_1992",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "f3fe8cf79b2b77f4850cdca6"
+    ]
+  },
+  {
+    "id": "57dd37371c9fb579e45053a9",
+    "date": "2027-01-01",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Meta: Should Lobsters allow LaTeX in comments?",
+    "published_at": "2026-12-31T23:56:15.000Z",
+    "excerpt": "I believe LaTeX in comments could elevate the presentation quality of discussion on Lobsters. For example, today I came across this comment by ~thasso: https://lobste.rs/s/bd3lrb/two_notes_on_notation_1992#c_b54ybq It's a wonderful comment, and as a student studying math I can read LaTeX. Even then, I greatly appreciat",
+    "quality": "excerpt",
+    "truncated": true,
+    "url": "https://lobste.rs/s/aosbir/meta_should_lobsters_allow_latex",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/aosbir/meta_should_lobsters_allow_latex",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "7e638423ca51689f6dd22450"
+    ]
+  },
+  {
+    "id": "b0bb0fa2731918e9ddf3a90f",
+    "date": "2027-01-01",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Where to find me",
+    "published_at": "2026-12-31T12:34:56.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://fasterthanli.me/articles/where-to-find-me-2027",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/k5ermq/where_find_me",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "11c5fa5a5a02a2a949cdd5d5"
+    ]
+  },
+  {
+    "id": "a9bb8718d103af4c394370db",
+    "date": "2027-01-01",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Grok 5",
+    "published_at": "2026-12-31T20:43:39.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://spacexsi.com/news/grok-5",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51138528",
+        "points": 834,
+        "comments": 602
+      }
+    ],
+    "aliases": [
+      "c2c8956782b4d743dc28dde3"
+    ]
+  },
+  {
+    "id": "d6da1f75ced862066da87851",
+    "date": "2027-01-01",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Claude Sift Beacon Evidence",
+    "published_at": "2026-12-31T16:22:24.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51134890",
+        "points": 771,
+        "comments": 596
+      }
+    ],
+    "aliases": [
+      "7b6271cf8214653876ccb08e"
+    ]
+  },
+  {
+    "id": "37ed4be5160f9311afcd25ff",
+    "date": "2027-01-01",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "River-1-Base: 2.66T-parameter open-weight model",
+    "published_at": "2026-12-31T18:35:42.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://river.ai/river-1-base",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51136885",
+        "points": 706,
+        "comments": 176
+      }
+    ],
+    "aliases": [
+      "57bd38a10e346d1703b9de74"
+    ]
+  },
+  {
+    "id": "352237b72561a0d128a7e529",
+    "date": "2027-01-01",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+    "published_at": "2026-12-31T22:33:02.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://news.ycombinator.com/item?id=51139671",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51139671",
+        "points": 419,
+        "comments": 312
+      }
+    ],
+    "aliases": [
+      "97c029b0d4f30f746ff87533"
+    ]
+  },
+  {
+    "id": "74cefcf0f3da4971ff28cdbc",
+    "date": "2027-01-01",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "What do people do all day?",
+    "published_at": "2026-12-31T23:45:18.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51140369",
+        "points": 293,
+        "comments": 252
+      }
+    ],
+    "aliases": [
+      "3f7780af45c255054f562b5a"
+    ]
+  },
+  {
+    "id": "47bc13f02e6a31c32f7d016f",
+    "date": "2027-01-01",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Ask HN: Good alternatives to Claude?",
+    "published_at": "2026-12-31T22:05:00.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://news.ycombinator.com/item?id=51139409",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51139409",
+        "points": 234,
+        "comments": 149
+      }
+    ],
+    "aliases": [
+      "78d61f0aeaf07e4119f5f997"
+    ]
+  },
+  {
+    "id": "6503424f519c35ec7463388a",
+    "date": "2027-01-01",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+    "published_at": "2026-12-31T22:05:10.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51139415",
+        "points": 157,
+        "comments": 117
+      }
+    ],
+    "aliases": [
+      "2dc21874cbd2c5b658305995"
+    ]
+  },
+  {
+    "id": "bdaf61b066033ab03288b911",
+    "date": "2027-01-01",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Home Assistant, beyond the light switch",
+    "published_at": "2026-12-31T14:51:14.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://dr-knz.net/ha/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51133521",
+        "points": 146,
+        "comments": 81
+      }
+    ],
+    "aliases": [
+      "27797bb514871f0d90461207"
+    ]
+  },
+  {
+    "id": "4dea9335562c59e79ab137ea",
+    "date": "2027-01-01",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Open Problems in History",
+    "published_at": "2026-12-31T22:28:34.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://historyproblems.com/about",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51139625",
+        "points": 123,
+        "comments": 40
+      }
+    ],
+    "aliases": [
+      "173ca889f3d604d1ceecf63a"
+    ]
+  },
+  {
+    "id": "1f2809ceaa15451d8bc31f61",
+    "date": "2027-01-01",
+    "feed_id": "tds",
+    "source": "Towards Data Science",
+    "title": "Train a 291M Science LLM From Scratch on a Laptop and $30 of GPUs",
+    "published_at": "2026-12-31T12:00:00.000Z",
+    "excerpt": "Every run started with a written prediction: pretraining landed on target at 0.864 bits per byte, while SFT and RL taught format but no new knowledge. The post Train a 291M Science LLM From Scratch on a Laptop and $30 of GPUs appeared first on Towards Data Science.",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://towardsdatascience.com/train-a-291m-science-llm-from-scratch-on-a-laptop-and-30-of-gpus/",
+    "discussions": [],
+    "aliases": [
+      "f5b109e14ca7402ed884e940"
+    ]
+  }
+]
