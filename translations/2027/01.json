@@ -359,5 +359,345 @@
     "source_hash": "669fc07822bcebec5f764734",
     "model": "gpt-6-luna",
     "generated_at": "2027-01-01T14:41:40+08:00"
+  },
+  "48c651256a39aa02332e5237": {
+    "title": "2026 年的 LLM：循环调用工具之年",
+    "terms": [
+      "LLM",
+      "大语言模型",
+      "工具调用",
+      "循环调用",
+      "2026 年"
+    ],
+    "source_hash": "0c5f4601cc083b23022dd696",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-02T13:58:10+08:00"
+  },
+  "71794e08255710c65d7ce08e": {
+    "title": "智能体不会产生幻觉",
+    "terms": [
+      "智能体",
+      "幻觉",
+      "AI"
+    ],
+    "source_hash": "4834752cba0cc51b64462607",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-02T13:58:10+08:00"
+  },
+  "665d04f26c8f2cb56698521c": {
+    "title": "AI 时代如何以少胜多",
+    "terms": [
+      "AI",
+      "人工智能",
+      "以少胜多"
+    ],
+    "source_hash": "23fcf460a21015a21a877ef3",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-02T13:58:10+08:00"
+  },
+  "7771ed0dd96b15007d7b3f3f": {
+    "title": "Qubes virtio-gpu 技术预览",
+    "terms": [
+      "Qubes",
+      "virtio-gpu",
+      "技术预览"
+    ],
+    "source_hash": "45d7e89ed8826beb3db1611c",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-02T13:58:10+08:00"
+  },
+  "fb00ddea233d2ec673de73bf": {
+    "title": "函子、应用函子、单子",
+    "terms": [
+      "函子",
+      "Functor",
+      "应用函子",
+      "Applicative",
+      "单子",
+      "Monad"
+    ],
+    "source_hash": "5f455d9d4c64b476a3a3a4a7",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-02T13:58:10+08:00"
+  },
+  "c70ec139417a4a2ff8a636ea": {
+    "title": "这个周末你打算做什么？",
+    "terms": [
+      "周末",
+      "计划"
+    ],
+    "source_hash": "5e4ee8343e08afaeddb8d962",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-02T13:58:10+08:00"
+  },
+  "4dd7ed700a563401de254dda": {
+    "title": "meta：新增中立的“我不同意”标记",
+    "terms": [
+      "meta",
+      "我不同意",
+      "标记",
+      "中立"
+    ],
+    "source_hash": "9d11be9f3162264972e0040b",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-02T13:58:10+08:00"
+  },
+  "7bfd8bb3d69d9466bb094494": {
+    "title": "算法系统的综合（1966）",
+    "terms": [
+      "算法系统",
+      "综合",
+      "1966"
+    ],
+    "source_hash": "b413bae2e1c47468ef3637db",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-02T13:58:10+08:00"
+  },
+  "27309b4e658de7b64ad96947": {
+    "title": "SQL 中的 Lisp 解释器",
+    "terms": [
+      "SQL",
+      "Lisp",
+      "解释器"
+    ],
+    "source_hash": "c81aaf1ec2915dc1b2760489",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-02T13:58:10+08:00"
+  },
+  "fcac719b15c6297747e3bb38": {
+    "title": "使用 Lean 介绍依赖类型",
+    "terms": [
+      "Lean",
+      "依赖类型",
+      "类型论"
+    ],
+    "source_hash": "5ba72ed0a85f1a000bec1c86",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-02T13:58:10+08:00"
+  },
+  "c6de053b689316b0c931b9e5": {
+    "title": "软件开发如何迷失方向，以及我们如何继续打造严肃软件",
+    "terms": [
+      "软件开发",
+      "迷失方向",
+      "严肃软件"
+    ],
+    "source_hash": "79e0c2df7b37e476e3cf9278",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-02T13:58:10+08:00"
+  },
+  "1c4f45fedc0d3a4010794650": {
+    "title": "用 Co 解决 Advent of Code 的“放大电路”题",
+    "terms": [
+      "Co",
+      "Advent of Code",
+      "放大电路",
+      "编程竞赛"
+    ],
+    "source_hash": "a22b6371454eecec7ec8b5c7",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-02T13:58:10+08:00"
+  },
+  "5bb8de96f5d9bb93b2d49553": {
+    "title": "pg_statement_rollback v1.7 已发布",
+    "terms": [
+      "pg_statement_rollback",
+      "v1.7",
+      "发布"
+    ],
+    "source_hash": "855f1d933a5fe8b38da2aaed",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-02T13:58:10+08:00"
+  },
+  "228c3fd03993758a9f65574f": {
+    "title": "localhost 支持自动子域名",
+    "terms": [
+      "localhost",
+      "自动子域名",
+      "子域名"
+    ],
+    "source_hash": "94af3a15dbe3711f5e9a3ba0",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-02T13:58:10+08:00"
+  },
+  "40df58faa15bc3a743bf8f6d": {
+    "title": "TRELLIS.3",
+    "terms": [
+      "TRELLIS.3"
+    ],
+    "source_hash": "1a452485644e55d9fa0a956b",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-02T13:58:10+08:00"
+  },
+  "526f43594b8435b991dcb4e4": {
+    "title": "瓶颈会不会在软件需求，而非供给？",
+    "terms": [
+      "瓶颈",
+      "软件需求",
+      "软件供给"
+    ],
+    "source_hash": "93ad17b378e39594f2c33a2e",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-02T13:58:10+08:00"
+  },
+  "6eb3248358fcd894eff65ee1": {
+    "title": "Ask HN：如果 AI 取代开发者，你会转行做什么？",
+    "terms": [
+      "Ask HN",
+      "AI",
+      "开发者",
+      "职业转换",
+      "转行"
+    ],
+    "source_hash": "8537b1e0c5fb38b71890d803",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-02T13:58:10+08:00"
+  },
+  "0e36a018a7a9aecaa657cd60": {
+    "title": "Ask HN：你在用什么工具避免陷入 AI 锁定？",
+    "terms": [
+      "Ask HN",
+      "AI 锁定",
+      "工具",
+      "厂商锁定"
+    ],
+    "source_hash": "f805709abde84aec7543e709",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-02T13:58:10+08:00"
+  },
+  "a96bccb46a8cb911abdc88cb": {
+    "title": "Tell HN：Travis CI 最迟将于 2027 年 7 月关闭",
+    "terms": [
+      "Tell HN",
+      "Travis CI",
+      "关闭",
+      "2027 年 7 月"
+    ],
+    "source_hash": "c1203133f847a66c05a42f20",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-02T13:58:10+08:00"
+  },
+  "4db3c5b9931897c7165ace69": {
+    "title": "AI 时代 Show HN 的种种挫折",
+    "terms": [
+      "AI",
+      "人工智能",
+      "Show HN",
+      "挫折"
+    ],
+    "source_hash": "2be691765dd7217f65e848f6",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-02T13:58:10+08:00"
+  },
+  "b7c7ef1c4427efcfc26f6cdb": {
+    "title": "较新的 Claude 似乎更愿意实现用户跟踪功能",
+    "terms": [
+      "Claude",
+      "用户跟踪",
+      "用户追踪",
+      "AI"
+    ],
+    "source_hash": "12f410c66832547ddeb94ced",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-02T13:58:10+08:00"
+  },
+  "e12e668664ec8a6923e4a1c8": {
+    "title": "Cyberpunk 35mm 镜头下的重庆",
+    "terms": [
+      "重庆",
+      "Cyberpunk 35mm",
+      "赛博朋克",
+      "摄影"
+    ],
+    "source_hash": "bdfd0652f5c64119f4335875",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-02T13:58:10+08:00"
+  },
+  "7128eb069081aad5ad874804": {
+    "title": "Show HN：OoOpsie——乱序流水线模拟器与交互式探索器",
+    "terms": [
+      "Show HN",
+      "OoOpsie",
+      "乱序流水线",
+      "模拟器",
+      "交互式探索器"
+    ],
+    "source_hash": "e9c1fbfeb522aff0bf1cb7a5",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-02T13:58:10+08:00"
+  },
+  "aaa7647d93b3762029f3eeca": {
+    "title": "1931 年版 Joy of Cooking 的 ePub 已可供手机或电子阅读器使用",
+    "terms": [
+      "Joy of Cooking",
+      "1931 年版",
+      "ePub",
+      "手机",
+      "电子阅读器"
+    ],
+    "source_hash": "2beeb76d6efb1d2f89b785dd",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-02T13:58:10+08:00"
+  },
+  "0869366599d4b2be7335601e": {
+    "title": "仅用 18 KiB 的 C 代码检测语音，无需 AI",
+    "terms": [
+      "语音检测",
+      "C",
+      "18 KiB",
+      "AI"
+    ],
+    "source_hash": "d41fc8040123e32972172fa6",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-02T13:58:15+08:00"
+  },
+  "933b2206923fe266bfcb7839": {
+    "title": "Stewart Brand 去世",
+    "terms": [
+      "Stewart Brand",
+      "去世"
+    ],
+    "source_hash": "9be7ed4cc008e653fbe51bd8",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-02T13:58:15+08:00"
+  },
+  "ad467101d668c9315dd86476": {
+    "title": "伊朗遭打击前，174 个新 Polymarket 账户押注额达平常的 18.6 倍",
+    "terms": [
+      "伊朗",
+      "打击行动",
+      "Polymarket",
+      "新账户",
+      "押注",
+      "18.6 倍"
+    ],
+    "source_hash": "7f1ae3f8ef6a16a11610a817",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-02T13:58:15+08:00"
+  },
+  "53dd660ae5bb4fc7e4f2c417": {
+    "title": "Ask HN：你在 2026 年推出了哪些隐藏瑰宝？",
+    "terms": [
+      "Ask HN",
+      "2026 年",
+      "推出",
+      "隐藏瑰宝"
+    ],
+    "source_hash": "601094870e36d10dedd43a5a",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-02T13:58:15+08:00"
+  },
+  "94e48039f345ed88f2eb1f62": {
+    "title": "2027 年每位数据科学家都需要的 3 个 Claude 技能",
+    "terms": [
+      "数据科学家",
+      "Claude",
+      "技能",
+      "2027 年",
+      "3 个"
+    ],
+    "source_hash": "4b69625794531206fdf2e5ab",
+    "model": "gpt-6-luna",
+    "generated_at": "2027-01-02T13:58:15+08:00"
   }
 }
