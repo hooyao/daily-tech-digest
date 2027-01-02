@@ -529,8 +529,8 @@
       {
         "platform": "hn",
         "url": "https://news.ycombinator.com/item?id=51136885",
-        "points": 706,
-        "comments": 176
+        "points": 1090,
+        "comments": 265
       }
     ],
     "aliases": [
@@ -689,6 +689,667 @@
     "discussions": [],
     "aliases": [
       "f5b109e14ca7402ed884e940"
+    ]
+  },
+  {
+    "id": "48c651256a39aa02332e5237",
+    "date": "2027-01-02",
+    "feed_id": "simon-willison",
+    "source": "Simon Willison's Weblog",
+    "title": "2026 in LLMs: The year of tools in a loop",
+    "published_at": "2027-01-01T23:58:18.000Z",
+    "excerpt": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surpri",
+    "quality": "excerpt",
+    "truncated": true,
+    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51154827",
+        "points": 108,
+        "comments": 44
+      }
+    ],
+    "aliases": [
+      "bdb8c006a3571fece4cd1ee7",
+      "e7dda41794ff405b29c0a47c"
+    ]
+  },
+  {
+    "id": "71794e08255710c65d7ce08e",
+    "date": "2027-01-02",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Agents Don’t Hallucinate",
+    "published_at": "2027-01-01T15:22:21.000Z",
+    "excerpt": "I figured maybe lobsters would be interested in this. I had more than one discussion here and on hackernews over the last year where I hard some statements about how hallucinations are causing problems and I figured this post might be helpful. Comments",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/y8xygr/agents_don_t_hallucinate",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "9984e4046ef8128c955dc9ff"
+    ]
+  },
+  {
+    "id": "665d04f26c8f2cb56698521c",
+    "date": "2027-01-02",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Doing more with less in the age of AI",
+    "published_at": "2027-01-01T18:20:05.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/uhjlwk/doing_more_with_less_age_ai",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "96532b20ec6805a46e6d3bbe"
+    ]
+  },
+  {
+    "id": "7771ed0dd96b15007d7b3f3f",
+    "date": "2027-01-02",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Qubes virtio-gpu Technical Preview",
+    "published_at": "2027-01-01T15:49:15.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/gmvfn9/qubes_virtio_gpu_technical_preview",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "c1a9b2e6c48ef1426d3fa086"
+    ]
+  },
+  {
+    "id": "fb00ddea233d2ec673de73bf",
+    "date": "2027-01-02",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Functor, Applicative, Monad",
+    "published_at": "2027-01-01T14:13:39.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://vitez.me/functor-applicative-monad",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/m0faiw/functor_applicative_monad",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "d714e1e963f86a496b237fdb"
+    ]
+  },
+  {
+    "id": "c70ec139417a4a2ff8a636ea",
+    "date": "2027-01-02",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "What are you doing this weekend?",
+    "published_at": "2027-01-01T11:16:13.000Z",
+    "excerpt": "Feel free to tell what you plan on doing this weekend and even ask for help or feedback. Please keep in mind it’s more than OK to do nothing at all too!",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://lobste.rs/s/zremyf/what_are_you_doing_this_weekend",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/zremyf/what_are_you_doing_this_weekend",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "5b45296c2667f8e03e4fe37b"
+    ]
+  },
+  {
+    "id": "4dd7ed700a563401de254dda",
+    "date": "2027-01-02",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "meta: Add a neutral \"I disagree\" flag",
+    "published_at": "2027-01-02T03:37:00.000Z",
+    "excerpt": "I think in a lot of cases flags tend to be the only way some people can use to disagree with some point. I often do the opposite though - up vote something I disagree with and reply to it. This is in the interest of making discourse surface the ideas that are interesting event when you don't agree with their premise or",
+    "quality": "excerpt",
+    "truncated": true,
+    "url": "https://lobste.rs/s/plbpv3/meta_add_neutral_i_disagree_flag",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/plbpv3/meta_add_neutral_i_disagree_flag",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "c98c52f6e0e9cf7a99c00f45"
+    ]
+  },
+  {
+    "id": "7bfd8bb3d69d9466bb094494",
+    "date": "2027-01-02",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "The synthesis of algorithmic systems (1966)",
+    "published_at": "2027-01-02T00:23:53.000Z",
+    "excerpt": "The very first Turing Award lecture. (ACM open access) Comments",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://dl.acm.org/doi/10.1145/1283920.1283921",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/q122zg/synthesis_algorithmic_systems_1966",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "35e4344b1b62ddb1c0e01413"
+    ]
+  },
+  {
+    "id": "27309b4e658de7b64ad96947",
+    "date": "2027-01-02",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Lisp interpreter in SQL",
+    "published_at": "2027-01-01T18:54:41.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://explainextended.com/2025/12/31/happy-new-year-17/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/zautck/lisp_interpreter_sql",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "31a7a7b251703f13942acccd"
+    ]
+  },
+  {
+    "id": "fcac719b15c6297747e3bb38",
+    "date": "2027-01-02",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "A Lean introduction to dependent types",
+    "published_at": "2027-01-01T21:08:58.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/qnnvqr/lean_introduction_dependent_types",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "1c1c0e255f5952ea7480627f"
+    ]
+  },
+  {
+    "id": "c6de053b689316b0c931b9e5",
+    "date": "2027-01-02",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "How software development lost its way, and how we can continue to make serious software",
+    "published_at": "2027-01-01T08:33:43.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/wptag8/how_software_development_lost_its_way_how",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "9851c46ab64dc7fffe8e6e3b"
+    ]
+  },
+  {
+    "id": "1c4f45fedc0d3a4010794650",
+    "date": "2027-01-02",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "Solving Advent of Code “Amplification Circuit” in Co",
+    "published_at": "2027-01-01T11:47:46.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://abhinavsarkar.net/posts/solving-aoc19-amp-circuit/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/hfeqfj/solving_advent_code_amplification",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "2560de53b356cc76bf3e94b9"
+    ]
+  },
+  {
+    "id": "5bb8de96f5d9bb93b2d49553",
+    "date": "2027-01-02",
+    "feed_id": "lobsters",
+    "source": "Lobsters",
+    "title": "pg_statement_rollback v1.7 has been released",
+    "published_at": "2027-01-01T20:22:54.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.postgresql.org/about/news/pg_statement_rollback-v17-has-been-released-3509/",
+    "discussions": [
+      {
+        "platform": "lobsters",
+        "url": "https://lobste.rs/s/kffs8c/pg_statement_rollback_v1_7_has_been",
+        "points": null,
+        "comments": null
+      }
+    ],
+    "aliases": [
+      "e26e31718a731fea8382d564"
+    ]
+  },
+  {
+    "id": "228c3fd03993758a9f65574f",
+    "date": "2027-01-02",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "localhost has automatic subdomains",
+    "published_at": "2027-01-01T12:46:10.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51146184",
+        "points": 938,
+        "comments": 205
+      }
+    ],
+    "aliases": [
+      "2ba7383cb6b4c44c70a5460e"
+    ]
+  },
+  {
+    "id": "40df58faa15bc3a743bf8f6d",
+    "date": "2027-01-02",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "TRELLIS.3",
+    "published_at": "2027-01-01T17:06:58.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://microsoft.github.io/TRELLIS.3/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51148915",
+        "points": 737,
+        "comments": 243
+      }
+    ],
+    "aliases": [
+      "689656f6724107e03c9ebcc7"
+    ]
+  },
+  {
+    "id": "526f43594b8435b991dcb4e4",
+    "date": "2027-01-02",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "What if the bottleneck is software demand, not supply?",
+    "published_at": "2027-01-01T15:43:02.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51147917",
+        "points": 528,
+        "comments": 480
+      }
+    ],
+    "aliases": [
+      "c2cacb7aa130300081380c9b"
+    ]
+  },
+  {
+    "id": "6eb3248358fcd894eff65ee1",
+    "date": "2027-01-02",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Ask HN: What career will you switch to when AI replaces developers?",
+    "published_at": "2027-01-01T13:04:49.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://news.ycombinator.com/item?id=51146328",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51146328",
+        "points": 465,
+        "comments": 948
+      }
+    ],
+    "aliases": [
+      "495307de2410a14517a4ec29"
+    ]
+  },
+  {
+    "id": "0e36a018a7a9aecaa657cd60",
+    "date": "2027-01-02",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Ask HN: What tools are you using to avoid AI lock in?",
+    "published_at": "2027-01-01T14:12:19.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://news.ycombinator.com/item?id=51147014",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51147014",
+        "points": 401,
+        "comments": 356
+      }
+    ],
+    "aliases": [
+      "5e479ed7253bf0d0de66147d"
+    ]
+  },
+  {
+    "id": "a96bccb46a8cb911abdc88cb",
+    "date": "2027-01-02",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Tell HN: Travis CI shutting down by July 2027",
+    "published_at": "2027-01-01T18:48:35.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://news.ycombinator.com/item?id=51150413",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51150413",
+        "points": 358,
+        "comments": 93
+      }
+    ],
+    "aliases": [
+      "86f659bdc669a3b7695b5ae6"
+    ]
+  },
+  {
+    "id": "4db3c5b9931897c7165ace69",
+    "date": "2027-01-02",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "The frustrations of Show HN in the AI age",
+    "published_at": "2027-01-01T15:42:20.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://timjansen.id/p/feed/post/21",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51147905",
+        "points": 331,
+        "comments": 198
+      }
+    ],
+    "aliases": [
+      "e28d4891a339bb8b718d1e78"
+    ]
+  },
+  {
+    "id": "b7c7ef1c4427efcfc26f6cdb",
+    "date": "2027-01-02",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Newer Claude seems more willing to implement user tracking",
+    "published_at": "2027-01-01T16:38:30.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51148557",
+        "points": 281,
+        "comments": 100
+      }
+    ],
+    "aliases": [
+      "1b03498daebea0c294fd75dc"
+    ]
+  },
+  {
+    "id": "e12e668664ec8a6923e4a1c8",
+    "date": "2027-01-02",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Chongqing on Cyberpunk 35mm",
+    "published_at": "2027-01-01T16:32:13.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51148479",
+        "points": 216,
+        "comments": 57
+      }
+    ],
+    "aliases": [
+      "db3f4b6e922467ff9143afa5"
+    ]
+  },
+  {
+    "id": "7128eb069081aad5ad874804",
+    "date": "2027-01-02",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+    "published_at": "2027-01-01T13:29:19.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://ooopsie.dev/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51146566",
+        "points": 196,
+        "comments": 99
+      }
+    ],
+    "aliases": [
+      "57295df9887b93c7de735790"
+    ]
+  },
+  {
+    "id": "aaa7647d93b3762029f3eeca",
+    "date": "2027-01-02",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+    "published_at": "2027-01-01T20:14:16.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51151577",
+        "points": 190,
+        "comments": 61
+      }
+    ],
+    "aliases": [
+      "0e6c07276f8d7c6147234483"
+    ]
+  },
+  {
+    "id": "0869366599d4b2be7335601e",
+    "date": "2027-01-02",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Detecting speech without AI in just 18 KiB of C",
+    "published_at": "2027-01-01T20:54:03.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://arxiv.org/abs/2612.49265",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51152038",
+        "points": 178,
+        "comments": 31
+      }
+    ],
+    "aliases": [
+      "3ab0ef9d4206e96787741b87"
+    ]
+  },
+  {
+    "id": "933b2206923fe266bfcb7839",
+    "date": "2027-01-02",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Stewart Brand has died",
+    "published_at": "2027-01-02T02:42:33.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51155532",
+        "points": 174,
+        "comments": 34
+      }
+    ],
+    "aliases": [
+      "f961bc4a677dbcf01cf3771f"
+    ]
+  },
+  {
+    "id": "ad467101d668c9315dd86476",
+    "date": "2027-01-02",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+    "published_at": "2027-01-02T01:59:26.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://www.petervijeh.com/projects/iran-strike",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51155182",
+        "points": 170,
+        "comments": 81
+      }
+    ],
+    "aliases": [
+      "eb453241f3ca738479e73a5d"
+    ]
+  },
+  {
+    "id": "53dd660ae5bb4fc7e4f2c417",
+    "date": "2027-01-02",
+    "feed_id": "hn",
+    "source": "Hacker News",
+    "title": "Ask HN: What hidden gems did you ship in 2026?",
+    "published_at": "2027-01-01T10:08:26.000Z",
+    "excerpt": "",
+    "quality": "title_only",
+    "truncated": false,
+    "url": "https://news.ycombinator.com/item?id=51144935",
+    "discussions": [
+      {
+        "platform": "hn",
+        "url": "https://news.ycombinator.com/item?id=51144935",
+        "points": 119,
+        "comments": 284
+      }
+    ],
+    "aliases": [
+      "c87fd3206ee89e7b494148ae"
+    ]
+  },
+  {
+    "id": "94e48039f345ed88f2eb1f62",
+    "date": "2027-01-02",
+    "feed_id": "tds",
+    "source": "Towards Data Science",
+    "title": "3 Claude Skills Every Data Scientist Needs in 2027",
+    "published_at": "2027-01-01T12:00:00.000Z",
+    "excerpt": "A CLAUDE.md data dictionary, 100 hand-labeled comments scored on precision and recall, and a fresh-session review that hunts for leakage and bad splits. The post 3 Claude Skills Every Data Scientist Needs in 2027 appeared first on Towards Data Science.",
+    "quality": "excerpt",
+    "truncated": false,
+    "url": "https://towardsdatascience.com/3-claude-skills-every-data-scientist-needs-in-2027/",
+    "discussions": [],
+    "aliases": [
+      "927aa880333ea22772247861"
     ]
   }
 ]
